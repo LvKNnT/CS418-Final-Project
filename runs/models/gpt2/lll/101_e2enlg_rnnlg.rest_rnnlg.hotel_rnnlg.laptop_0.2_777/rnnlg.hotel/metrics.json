@@ -1,0 +1,1 @@
+[{"NULL_task": null, "e2enlg": {"bleu": 24.41}, "rnnlg.rest": {"bleu": 83.33}, "rnnlg.hotel": {"bleu": 84.28}, "rnnlg.laptop": null}]

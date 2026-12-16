@@ -1,0 +1,44 @@
+# Environments and caches
+.conda-safm/
+__pycache__/
+*.pyc
+
+# Upstream git metadata of the vendored SAFM/ and ACM/ clones (moved out so their files can be tracked here)
+.upstream/
+
+# Datasets (download from the L2KD / LAMOL release, see README)
+data/
+
+# Model weights and checkpoints; keep only small result files
+runs/backup/
+runs/models*/**
+!runs/models*/**/
+!runs/models*/**/adapter_list.npy
+!runs/models*/**/metrics.json
+!runs/models*/**/rst.json
+!runs/models*/**/qa_*.csv
+smoke_test/models*/
+*.pt
+model-finish
+model-*
+
+# Course material and the reference paper (not ours to redistribute)
+LM-code_requirements.pdf
+Project_List.xlsx
+2026.eacl-long.37.pdf
+
+# LaTeX build output
+latex/*.aux
+latex/*.bbl
+latex/*.blg
+latex/*.fdb_latexmk
+latex/*.fls
+latex/*.log
+latex/*.out
+latex/*.synctex.gz
+latex/build.log
+latex/main.pdf
+
+# Local / OS
+.claude/settings.local.json
+Thumbs.db

@@ -1,0 +1,245 @@
+% CS418 Final Project report -- topic LM46 (SAFM, EACL 2026).
+% ACL short-paper format. Needs acl.sty and acl_natbib.bst from https://github.com/acl-org/acl-style-files
+% placed next to this file (see README.md). Without them it falls back to a plain two-column layout
+% so the draft still compiles, but the page count is then NOT representative.
+\documentclass[11pt]{article}
+
+\IfFileExists{acl.sty}{%
+  \usepackage[final]{acl}%
+  \newcommand{\bibstyleused}{acl_natbib}%
+}{%
+  \usepackage[a4paper,margin=2.5cm,columnsep=0.6cm]{geometry}%
+  \usepackage[round]{natbib}%
+  \twocolumn%
+  \newcommand{\bibstyleused}{plainnat}%
+}
+
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{inconsolata}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{url}
+
+\definecolor{c1}{HTML}{9ecae1}
+\definecolor{c2}{HTML}{fdae6b}
+\definecolor{c3}{HTML}{a1d99b}
+\definecolor{c4}{HTML}{bcbddc}
+\newcommand{\safm}{\textsc{Safm}}
+\newcommand{\acm}{\textsc{Acm}}
+
+\title{Does Sparse Adapter Fusion Pay Off on a Short Task Sequence?\\
+A Small-Scale Replication on Continual Data-to-Text Generation}
+
+\author{Group XX \\
+  Faculty of Information Technology, University of Science, VNU-HCM \\
+  \texttt{\{member emails\}}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Continual learning (CL) asks a single model to learn a stream of tasks without forgetting earlier ones.
+Sparse Adapter Fusion (\safm{}; \citealp{zeng2026safm}) extends adaptive adapter reuse (\acm{}; \citealp{zhang2022acm}) with two ideas: a layer may receive \emph{no} adapter, and a layer-wise loss pushes adjacent adapters apart.
+We re-run \safm{} with the authors' code on a four-task data-to-text sequence (E2E, then the restaurant, hotel and laptop domains of RNNLG) using GPT-2 on a single 8\,GB consumer GPU, and compare it with \acm{} re-implemented inside the same code base under identical seeds and hyperparameters.
+\safm{} reaches an average BLEU of 68.11 with 2.98M adapter parameters, against 69.19 for \acm{} with 3.58M, so it saves 17\% of the parameters at a cost of about one BLEU point; both methods show slightly positive backward transfer.
+We do not reproduce the paper's claim that \safm{} also outperforms \acm{}, although our single seed and short sequence cannot rule it out.
+A slot-level error analysis shows where the two systems differ.
+We also contribute exact-resume checkpointing that made the 8--9 hour runs feasible on a laptop.
+\end{abstract}
+
+\section{Introduction}
+A deployed dialogue system keeps meeting new domains: a restaurant assistant later has to talk about hotels, then laptops.
+Retraining on all past data is often impossible, and naive fine-tuning on the new domain causes \emph{catastrophic forgetting} of the old ones \citep{kirkpatrick2017ewc}.
+Architecture-based CL methods freeze a pretrained language model and add small adapter modules \citep{houlsby2019adapters} per task \citep{madotto2021adaptercl}, which removes forgetting but makes parameters grow linearly with the number of tasks.
+\acm{} \citep{zhang2022acm} lets each layer \emph{reuse} an earlier task's adapter, and \safm{} \citep{zeng2026safm} additionally lets a layer use an \emph{empty} adapter, reporting both higher scores and under 60\% of the parameters of strong baselines on 14-task sequences.
+
+Our goal is to check these claims in a setting a student team can afford: a short sequence of four similar generation tasks, one GPU with 8\,GB of memory, and the official code.
+Our contributions are:
+(1) a controlled comparison of \safm{} and \acm{} that differs only in \safm{}'s two additions;
+(2) an analysis of per-task BLEU, transfer, parameter use, adapter allocation and slot errors;
+(3) engineering fixes to the released code (Windows support, a resume bug, and per-epoch checkpointing with exact resumption) that we release with the report.
+
+\section{Problem Description}
+\label{sec:problem}
+\paragraph{Task.} We study \emph{continual data-to-text generation}.
+The model receives tasks $\mathcal{T}_1,\dots,\mathcal{T}_N$ one after another; task $\mathcal{T}_n$ is a dataset $\mathcal{D}_n=\{(x_i,y_i)\}$ where $x$ is a meaning representation (MR), a list of slot--value pairs, and $y$ is a fluent English sentence that verbalises all of them.
+After training on $\mathcal{T}_n$ the model may no longer access $\mathcal{D}_1,\dots,\mathcal{D}_{n-1}$, yet it must still generate correct text for every task seen so far.
+Following LAMOL \citep{sun2020lamol}, every task is cast as language modelling: the input is the MR followed by a fixed question and a task-specific generation token, and the output is the sentence.
+
+\paragraph{Example.} Figure~\ref{fig:problem} shows the task stream and one laptop example.
+A good output mentions every slot value, adds no value that is not in the MR, and reads naturally.
+
+\begin{figure}[t]
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tikzpicture}[font=\footnotesize,
+  task/.style={draw,rounded corners,fill=#1,minimum width=1.55cm,minimum height=0.6cm,align=center}]
+\node[task=c1] (t1) at (0,0) {$\mathcal{T}_1$: E2E\\restaurants};
+\node[task=c2] (t2) at (2.1,0) {$\mathcal{T}_2$: RNNLG\\restaurant};
+\node[task=c3] (t3) at (4.2,0) {$\mathcal{T}_3$: RNNLG\\hotel};
+\node[task=c4] (t4) at (6.3,0) {$\mathcal{T}_4$: RNNLG\\laptop};
+\foreach \a/\b in {t1/t2,t2/t3,t3/t4} \draw[-latex,thick] (\a) -- (\b);
+\draw[-latex,gray] (-0.8,0.65) -- node[above,black] {time: data of earlier tasks is no longer available} (7.1,0.65);
+\node[draw,dashed,align=left,text width=7.6cm,anchor=north] at (3.15,-0.65) {%
+\textbf{Input $x$ (MR):} \texttt{inform\_all(type=laptop; batteryrating=standard; family=satellite pro)}\\[1pt]
+\textbf{Output $y$:} based on the criteria all laptops with a standard battery rating belong to the satellite pro family\\[1pt]
+\textbf{Evaluation:} after each $\mathcal{T}_n$, generate for the test sets of $\mathcal{T}_1,\dots,\mathcal{T}_n$ and score with BLEU.};
+\end{tikzpicture}}
+\caption{Continual data-to-text generation: one GPT-2 model learns four domains in sequence and must keep serving all of them.}
+\label{fig:problem}
+\end{figure}
+
+\paragraph{Scope.} We use the \emph{similar} scenario of \citet{zeng2026safm} (same task type, different domains), shortened to four tasks in the order E2E $\rightarrow$ restaurant $\rightarrow$ hotel $\rightarrow$ laptop, with GPT-2 small \citep{radford2019gpt2}.
+The 14-task sequences, the \emph{dissimilar} scenario (e.g.\ SQL generation, summarisation) and the paper's other baselines are out of scope because one run already takes 8--9 hours on our hardware.
+
+\section{Related Work}
+CL methods fall into three families.
+\emph{Regularisation} methods such as EWC \citep{kirkpatrick2017ewc} penalise changes to weights that matter for old tasks.
+\emph{Rehearsal} methods replay old data; LAMOL \citep{sun2020lamol} avoids storing it by letting the language model generate pseudo-samples of earlier tasks, and L2KD \citep{chuang2020l2kd} adds knowledge distillation and released the data we use.
+\emph{Architectural} methods give each task its own parameters: AdapterCL \citep{madotto2021adaptercl} trains one adapter per task, \acm{} \citep{zhang2022acm} decides per layer whether to reuse an old adapter or add a new one and protects reused adapters with pseudo-replay, and \safm{} \citep{zeng2026safm} adds the empty option and a layer-wise loss.
+
+\section{Method}
+\label{sec:method}
+Both systems freeze GPT-2 and insert Houlsby adapters (one after attention and one after the feed-forward block, about 0.149M parameters per layer) in each of the 12 layers.
+Each new task goes through two stages.
+
+\paragraph{Decision stage.} At layer $l$ the candidates are the empty adapter $A_e$, the $k$ distinct adapters $\mu^l_1,\dots,\mu^l_k$ learned for earlier tasks, and a fresh adapter $A^l_n$.
+The layer output is their softmax-weighted mixture, with logits initialised to $(\alpha,\beta,\dots,\beta,-\beta)$ for (empty, reused, new) \citep[Eq.~2]{zeng2026safm}.
+After 3 warm-up epochs that train only $A^l_n$, the mixture weights are trained for 3 epochs with an entropy penalty, and each layer keeps the candidate with the largest weight.
+The paper uses $\alpha=0.11$ and $\beta=0.08$, so the empty adapter starts as the favourite and a new adapter as the least favoured.
+
+\paragraph{Tuning stage.} The chosen architecture is trained for 12 epochs on the new data plus LAMOL pseudo-samples (20\% of the task size) of every earlier task that shares at least one adapter with the new task; each pseudo-sample is routed through, and updates, its own task's adapter path.
+\safm{} adds a layer-wise loss, the cosine similarity between the hidden states of adjacent adapters, weighted by 0.4, to make adjacent adapters learn different things.
+
+\paragraph{\acm{} baseline.} To make the comparison controlled, we obtain \acm{} by switching off \safm{}'s two additions in the same code instead of running \acm{}'s separate release:
+we set the empty adapter's logit to $-20$ (its weight is then about $10^{-9}$ and it is never chosen; a value such as $-10^4$ underflows to exactly 0 and makes the entropy term NaN), drop the layer-wise loss, and drop \safm{}'s rule that forces a new adapter in layer 5.
+Everything else (data order, seed 777, learning rate $1.75\times10^{-4}$, batch size 8, epochs, replay ratio) is identical, so any difference comes only from the two components under study.
+
+\paragraph{Changes to the released code.} (i) Data loading uses 0 workers on Windows. (ii) Resuming from a later task skipped the decision stage of \emph{every} later task instead of only the first; we fixed the condition. (iii) We added per-epoch checkpoints of model, optimiser, scheduler, all random-number-generator states and the generated pseudo-samples, written atomically, so a run can be paused and resumed with bit-identical results (verified: a run paused 10 times matched an uninterrupted run with a maximum weight difference of 0.0).
+
+\section{Experimental Setup}
+\paragraph{Data.} We use the preprocessed E2E \citep{novikova2017e2e} and RNNLG \citep{wen2015sclstm,wen2016multidomain} files released with L2KD \citep{chuang2020l2kd}.
+These files have no development split; as in the original code, the last epoch is evaluated on the test split.
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lrrcr}
+\toprule
+Task & Train & Test & Refs & Words \\
+\midrule
+E2E & 6{,}000 & 2{,}000 & 1 & 23.9 \\
+Restaurant & 6{,}228 & 1{,}039 & 2 & 9.2 \\
+Hotel & 6{,}446 & 1{,}075 & 2 & 9.2 \\
+Laptop & 7{,}944 & 2{,}649 & 2 & 23.2 \\
+\bottomrule
+\end{tabular}
+\caption{Data statistics. Refs: references per test input; Words: mean reference length. E2E repeats each of its 583 test MRs about 3.4 times with a \emph{single}, different reference each time.}
+\label{tab:data}
+\end{table}
+
+\paragraph{Metrics.} Each task is scored with corpus BLEU \citep{papineni2002bleu} computed by sacreBLEU \citep{post2018sacrebleu} on lower-cased text.
+Let $R_{i,j}$ be the BLEU on task $j$ of the model after task $i$.
+Following \citet{zeng2026safm}, the \textbf{average score} is $\mathrm{AVE}=\frac1N\sum_j R_{N,j}$ and backward transfer is $\mathrm{BWT}=\frac1{N-1}\sum_{i<N}(R_{N,i}-R_{i,i})$, where positive values mean later tasks \emph{improved} earlier ones.
+The code also reports $\mathrm{FWT}=\frac1{N-1}\sum_{i<N}R_{i,i+1}$, the zero-shot score on the next task (with no random-model baseline subtracted).
+We report the number of adapter parameters after the last task.
+
+\paragraph{Hardware.} One NVIDIA RTX 4060 Laptop GPU (8\,GB), PyTorch 2.2. One run (training and evaluation) takes about 8--9 hours.
+
+\section{Results and Analysis}
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llcccc}
+\toprule
+After & & E2E & Rest. & Hotel & Laptop \\
+\midrule
+\multirow{2}{*}{E2E} & \safm{} & 22.08 & \textit{4.96} & -- & -- \\
+ & \acm{} & 23.03 & \textit{5.37} & -- & -- \\
+\multirow{2}{*}{Rest.} & \safm{} & 24.18 & 82.06 & \textit{66.10} & -- \\
+ & \acm{} & 24.35 & 82.42 & \textit{66.54} & -- \\
+\multirow{2}{*}{Hotel} & \safm{} & 24.41 & 83.33 & 84.28 & \textit{17.31} \\
+ & \acm{} & 25.47 & 82.89 & 84.07 & \textit{22.96} \\
+\multirow{2}{*}{Laptop} & \safm{} & 24.18 & 81.17 & \textbf{85.32} & \textbf{81.79} \\
+ & \acm{} & \textbf{26.30} & \textbf{85.07} & 84.95 & 80.45 \\
+\bottomrule
+\end{tabular}
+\caption{BLEU $R_{i,j}$ of the model after task $i$ (rows) on task $j$ (columns). Italic: zero-shot score on the next, not yet trained, task. Bold: better final score.}
+\label{tab:matrix}
+\end{table}
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lcccc}
+\toprule
+Method & AVE$\uparrow$ & BWT$\uparrow$ & FWT$\uparrow$ & Adapter params$\downarrow$ \\
+\midrule
+\acm{} & \textbf{69.19} & \textbf{+2.27} & \textbf{31.62} & 3.58M (24 layers) \\
+\safm{} & 68.11 & +0.75 & 29.46 & \textbf{2.98M} (20 layers) \\
+\bottomrule
+\end{tabular}
+\caption{Final results after the four tasks (seed 777). The frozen GPT-2 backbone (124M) is shared and not counted.}
+\label{tab:main}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\resizebox{\columnwidth}{!}{\input{figures/adapters.tex}}
+\caption{Adapter chosen in each GPT-2 layer for each task. A number is an adapter ID (the task that created it); \textbf{bold} means a new adapter for this task, plain means reused, white means empty (no adapter).}
+\label{fig:adapters}
+\end{figure}
+
+\paragraph{Quantitative comparison.}
+Table~\ref{tab:main} shows that \safm{} delivers the parameter saving it promises: 20 layer-adapters instead of 24, i.e.\ 83\% of \acm{}'s adapter parameters.
+It does not deliver higher accuracy here: its average BLEU is 1.08 points lower than \acm{}'s.
+The paper reports the opposite ordering (44.55 vs.\ 41.84 average score on 14 similar tasks) with 59\% of \acm{}'s parameters \citep[Tables 1--2]{zeng2026safm}.
+Table~\ref{tab:matrix} locates the gap: \safm{} is better on the two newest tasks (+0.37 hotel, +1.34 laptop) but worse on the oldest two (E2E $-$2.12, restaurant $-$3.90).
+Its restaurant score \emph{drops} from 83.33 to 81.17 while learning laptop, whereas \acm{}'s rises from 82.89 to 85.07, which is why \safm{}'s BWT (+0.75) is a third of \acm{}'s (+2.27).
+Neither method forgets in the usual sense: all BWT values are positive, as expected for frozen adapters plus replay on closely related tasks.
+Because this is a single seed and a single task order, differences of 1--2 BLEU should be read as indicative only.
+
+\paragraph{Where the parameters go.}
+Figure~\ref{fig:adapters} shows that \safm{} never placed an adapter in layers 1--3 and created 6, 5, 3 and 6 new layer-adapters for the four tasks, while \acm{} created 12, 4, 0 and 8: it put adapter 1 in every layer for E2E, reused it in the lower layers afterwards, and gave hotel exactly the same adapter path as restaurant.
+Both methods add new adapters mostly in the upper layers (8--12), which suggests that domain-specific wording is handled there while lower layers can be shared or left out.
+Reading the code clarifies why BWT is positive for both: an old task is replayed when it shares at least one adapter with the new task, and a replay batch then updates \emph{every} adapter on that old task's path, not only the shared ones.
+For laptop, both methods share something with all three earlier tasks, so all old tasks keep training on pseudo-samples during 12 more epochs.
+Why \safm{}'s restaurant score still drops by 2.2 BLEU is not settled by one run.
+Two candidates are that restaurant's path in \safm{} has no adapters in layers 1--4, leaving less capacity to absorb replay that is mixed with laptop data, and that the layer-wise loss, which is applied to the new task's batches only, reshapes adapters shared with restaurant (layers 6--7).
+The ablation in Section~\ref{sec:conclusion} would separate the two.
+Overall, with four similar tasks there is little redundancy to remove, so the empty option saves parameters mainly by leaving the bottom layers unadapted.
+
+\paragraph{E2E scores are low for both methods.}
+E2E BLEU stays near 22--26 while RNNLG reaches 80--85.
+Table~\ref{tab:data} explains most of this: every RNNLG input has two references, but each E2E test row has one reference, and the same MR appears about 3.4 times with a different reference each time.
+A system that produces one good sentence per MR is therefore scored against references it cannot all match; the E2E challenge itself evaluates against all references of an MR together \citep{dusek2020e2e}.
+
+\paragraph{Qualitative and error analysis.}
+\textit{[Pending: filled in from the prediction dump.]}
+
+\section{Conclusion and Future Work}
+\label{sec:conclusion}
+On a four-task data-to-text sequence, \safm{} reproduced its efficiency claim (17\% fewer adapter parameters than \acm{}, no adapters in the bottom three layers) but not its accuracy claim (68.11 vs.\ 69.19 average BLEU), and both methods avoided forgetting.
+The main limitations are a single seed, a short sequence of very similar tasks, and an \acm{} baseline re-implemented inside the \safm{} code rather than taken from its own release.
+Future work follows from these observations:
+(1) run 3--5 seeds and the paper's 14-task orders to test whether the gap is noise;
+(2) evaluate E2E against all references per MR and add a slot error rate as a second metric, since BLEU hides missing or invented values;
+(3) ablate the layer-wise loss alone (\safm{} without it), which the paper reports as a separate gain;
+(4) apply the setup to Vietnamese data-to-text or dialogue data, where a backbone such as a Vietnamese GPT-2 would replace English GPT-2.
+
+\section{Summary of Our Changes}
+We do not propose a new CL method.
+Our additions are the controlled \acm{} baseline inside the \safm{} code (Section~\ref{sec:method}), a fix for resuming from a later task, and exact-resume per-epoch checkpointing, which make the method usable on consumer hardware.
+
+\section{Data, Source Code and Notebook}
+Code, run scripts, logs and result files: \url{https://drive.google.com/PLACEHOLDER}.
+
+\bibliography{references}
+\bibliographystyle{\bibstyleused}
+
+\end{document}

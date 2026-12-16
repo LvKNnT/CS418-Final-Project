@@ -1,0 +1,10 @@
+epoch 1/3 done , tot steps 12 , loss 96.05 , qa loss 79.96 , lm loss 16.01, val loss 106.02, vqa loss 89.34, vlm loss 16.69, avg batch size 4.0
+epoch 2/3 done , tot steps 24 , loss 94.47 , qa loss 78.69 , lm loss 15.70, val loss 103.07, vqa loss 86.77, vlm loss 16.30, avg batch size 4.0
+epoch 3/3 done , tot steps 36 , loss 90.20 , qa loss 74.87 , lm loss 15.25, val loss 97.71, vqa loss 82.07, vlm loss 15.64, avg batch size 4.0
+epoch 1/2 done , tot steps 12 , loss 95.02 , qa loss 79.03 , lm loss 15.60, val loss 102.49, vqa loss 86.31, vlm loss 16.18, avg batch size 4.0
+epoch 2/2 done , tot steps 24 , loss 91.11 , qa loss 75.68 , lm loss 15.04, val loss 97.69, vqa loss 82.04, vlm loss 15.65, avg batch size 4.0
+epoch 1/3 done , tot steps 12 , loss 102.90 , qa loss 86.48 , lm loss 16.33, val loss 109.01, vqa loss 92.26, vlm loss 16.75, avg batch size 4.0
+epoch 2/3 done , tot steps 24 , loss 101.78 , qa loss 85.65 , lm loss 16.04, val loss 106.61, vqa loss 90.19, vlm loss 16.41, avg batch size 4.0
+epoch 3/3 done , tot steps 36 , loss 99.30 , qa loss 83.47 , lm loss 15.74, val loss 102.88, vqa loss 86.99, vlm loss 15.89, avg batch size 4.0
+epoch 1/2 done , tot steps 12 , loss 106.28 , qa loss 88.98 , lm loss 16.90, val loss 110.88, vqa loss 93.78, vlm loss 17.10, avg batch size 4.0
+epoch 2/2 done , tot steps 24 , loss 102.88 , qa loss 86.21 , lm loss 16.28, val loss 106.91, vqa loss 90.27, vlm loss 16.64, avg batch size 4.0
