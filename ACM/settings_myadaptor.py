@@ -230,7 +230,8 @@ def parse_args():
                                        args.seq_train_type, "{}_{}_{}_{}".format(args.id, "_".join(args.tasks), args.gen_lm_sample_percentage, args.seed) if "lll" in args.seq_train_type or "finetune" in args.seq_train_type or "llewc" in args.seq_train_type else "_".join(args.tasks)+"_seed_%d"%args.seed)
     logger.info("DIR ROOT CHANGED! {}".format(args.model_dir_root))
 
-    args.device_ids = GPUtil.getAvailable(maxLoad=0.05, maxMemory=0.05, limit=args.n_gpus)
+    # Local patch: a single desktop GPU is never 'idle' (the display uses memory), so take GPUs 0..n-1.
+    args.device_ids = list(range(min(args.n_gpus, torch.cuda.device_count())))
     if len(args.device_ids) == 0:
         logger.error('No available GPUs!')
         raise NotImplementedError("No CPU mode available!")
@@ -262,10 +263,12 @@ def parse_args():
 
     for i in range(1, args.n_gpus):
         args.memory_sizes[i] = args.memory_sizes[i] * 1.04
+    # Local patch: fixed token budget per batch, the same value the SAFM code hard-codes, so batching
+    # matches our SAFM runs instead of depending on this GPU's memory size.
     if args.train_batch_size <= 0:
-        args.train_batch_size = [int(memory_size * MEMORY_FACTOR[args.seq_train_type]) for memory_size in args.memory_sizes]
+        args.train_batch_size = [28437]
     if args.test_batch_size <= 0:
-        args.test_batch_size = [int(memory_size * MEMORY_FACTOR[args.seq_train_type]) for memory_size in args.memory_sizes]
+        args.test_batch_size = [28437]
 
     special_tokens = {"ans_token":'__ans__', "pad_token":'__pad__', "unk_token":'__unk__', "eos_token": '<|endoftext|>'}
     if args.use_sep:

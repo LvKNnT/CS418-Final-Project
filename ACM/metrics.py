@@ -13,7 +13,7 @@ from subprocess import Popen, PIPE
 try:  # pyrouge is only needed for summarisation tasks (ROUGE); optional for NLG
     from pyrouge.rouge import Rouge155
 except ImportError:
-    Rouge155 = None
+    Rouge155 = object  # placeholder base class; ROUGE fails only if actually called
 from sacrebleu import corpus_bleu
 
 AGG_OPS = ['', 'MAX', 'MIN', 'COUNT', 'SUM', 'AVG']

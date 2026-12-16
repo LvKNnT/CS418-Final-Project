@@ -40,5 +40,12 @@ Runs 101 and 102 can be resumed: run the same script again after a crash, or cre
 
 ## Our changes to the ACM code
 
-- `metrics.py`: the `pyrouge` import is optional (ROUGE is only used for summarisation tasks).
 - `utils_myadaptor.py`: 0 data-loader workers on Windows.
+- `mytransformers/dependency_versions_check.py`: drop the `tokenizers` version check, whose pin string newer `packaging` rejects (the SAFM authors made the same change).
+- `settings_myadaptor.py`:
+  - Use GPU 0 directly; the original only accepted a GPU with under 5% memory in use, which fails on a desktop GPU.
+  - Fixed token budget per batch (28,437), the value the SAFM code hard-codes. The original derives it from GPU memory.
+- `test_myadaptor.py`: score NLG tasks with BLEU instead of ROUGE, as SAFM does; ROUGE needs the Perl ROUGE-1.5.5 toolkit. Training is unchanged.
+- `metrics.py`: the `pyrouge` import is optional.
+- The code loads GPT-2 from `ACM/PModel` (not in the repo). To create it, run inside `ACM/`:
+  `../.conda-safm/python.exe -c "from mytransformers import GPT2LMHeadModel as M; M.from_pretrained('gpt2').save_pretrained('PModel')"`

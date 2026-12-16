@@ -1,0 +1,48 @@
+2026-12-16 14:30:04,639 - 0:00:03 - 0.0s - INFO - __main__ - args = Namespace(adam_epsilon=0.0001, add_task_tokens=True, use_eos_as_sos=False, data_dir='E:/APCS/sem7/[CS418] Introduction to Natural Language Processing/Final_Project/smoke_test/data', debug=False, decay_style='linear', fp32=True, real_sample=False, unbound=0, gen_lm_sample_percentage=0.02, distil=False, learning_rate=0.0001, logging_steps=100, qa_theta=1.0, lm_lambda=0.25, lr_schedule='warmup_linear', max_grad_norm=1, max_n_epochs=9, min_batch_size=4, min_n_steps=1500, model_dir_root='E:/APCS/sem7/[CS418] Introduction to Natural Language Processing/Final_Project/smoke_test/models_acm\\gpt2\\lll\\40_e2enlg_rnnlg.rest_0.02_777', model_name='gpt2', n_gpus=1, n_train_epochs={'e2enlg': 15, 'rnnlg.rest': 15}, dynamic_epochs=False, n_warmup_ratio=0.005, n_workers=1, use_sep=False, reg_lambda=1.0, seed=777, test_all=False, test_training_set=False, round_robin=False, upsample_data=None, seq_distil=False, extra_e2e=False, ref1=False, multitask_specific=False, seq_train_type='lll', tasks=['e2enlg', 'rnnlg.rest'], skip_tasks=None, temperature_kd=2.0, temperature_lm=1.0, temperature_qa=1.0, test_batch_size=[28437], tokens_weight=5, top_k_lm=20, top_k_qa=20, top_p_lm=0.0, top_p_qa=0.0, train_batch_size=[28437], weight_decay=0.01, qp_margin=0.5, z_debug=False, z_debug_tsk_num=0, z_debug_dir='None', z_debug_model='None', ppl_thr=100.0, z_learning_rate=0.001, z_warmup_step=1000, z_step=300, preseqlen=10, mid_dim=256, gradient_block=False, mom=0.1, no_repara=False, imp_p=0.9, first_only=False, lamaml=False, second_order=False, learn_lr=False, sync_update=False, grad_clip_norm=1.0, opt_lr=0.001, opt_wt=0.001, alpha_init=0.001, glances=[1, 1, 1, 1, 1], pre_learning_rate=0.0001, pre_warmup_step=100, pre_start_from='None', pretrained_prefix='None', dump=False, z_max_batch_size=32, test_skip=0, meta_last=False, observe_type=1, rep_beta=0.1, half_assert=False, thr=[0, 0, 0, 0, 0], random_batch=False, replay_first=False, random_first=False, grad_coe=[1.0, 1.0], return_m_grads=False, last_half_is_whole=False, first_half_is_old=False, maml_qalm=False, block_first_meta=False, sync_dropout=False, same_pass=False, task_test=[1], grad_ob=False, z_debug_noshuff=False, mask_neg=False, mask_pos=False, tanh_trans=False, alpha_temp=1e-08, alpha_b=0.0, meta_block_emb=False, no_refresh=False, use_momentum=False, learn_lr_with_nomul=False, alpha_dropout=0.0, smooth=False, pretraining=False, prefix_dropout=0.0, set_p_drop=[0, 1, 0], use_autoM=False, lr_epoch=1, single_alpha=False, rev_gradient=False, lr_grad_norm=1.0, wt_op=[True, False, False, True], id=40, adapt_type='houlsby', constant_sch=False, top_two=False, entropy_coe=0.01, load_old=False, mix_ini=0.2, gradient_debug=False, whole_optim=False, clear_model=False, whole_mix_step=6, warm_mix_step=1, fit_epoch=0, last_dim_coe=0.0, select_temp=1.0, pretrain_adapter=False, mix_loss_norm=False, random_replay_batch=False, z_debug_start_from_trans=False, load_model_for_stage=False, fake_mix_debug=False, generate_after=False, mix_loss_coe=1.0, partial_transfer=False, z_train_epochs=[9, 9, 9, 9, 9], z_train_lrs=[0.000175, 0.000175, 0.000175, 0.000175, 0.000175], layer_debug=False, layer_debug_cnt=-1, adapterdrop=False, partial_learn=False, pseudo_ablation=False, device_ids=[0], memory_sizes=[8188.0], max_len=1014)
+2026-12-16 14:30:04,640 - 0:00:03 - 0.0s - INFO - __main__ - {'ans_token': 50257, 'pad_token': 50258, 'unk_token': 50259, 'eos_token': 50256, 'e2enlg': 50260, 'rnnlg.rest': 50261}
+2026-12-16 14:30:06,499 - 0:00:05 - 1.9s - INFO - __main__ - Missing : [], Unexpected: []
+2026-12-16 14:30:06,507 - 0:00:05 - 0.0s - INFO - __main__ - task: e2enlg, epoch: 15
+2026-12-16 14:30:06,507 - 0:00:05 - 0.0s - INFO - __main__ - start to test { task: e2enlg (load) e2enlg (eval), seq train type: lll }
+2026-12-16 14:30:09,736 - 0:00:08 - 3.2s - INFO - utils_myadaptor - Attention, no extra data detected by sampler
+2026-12-16 14:30:09,736 - 0:00:08 - 0.0s - INFO - utils_myadaptor - Dynamic sampler and collate for test
+2026-12-16 14:30:09,737 - 0:00:08 - 0.0s - INFO - __main__ - len of test dataset: 16
+2026-12-16 14:30:09,737 - 0:00:08 - 0.0s - INFO - __main__ - 0
+2026-12-16 14:30:10,476 - 0:00:09 - 0.7s - INFO - __main__ - score: {'e2enlg': OrderedDict([('em', 0.0), ('bleu', 0.10079732222604737), ('nf1', 0.0), ('nem', 0.0)]), 'rnnlg.rest': None}
+2026-12-16 14:30:10,476 - 0:00:09 - 0.0s - INFO - __main__ - score: {'e2enlg': OrderedDict([('em', 0.0), ('bleu', 0.10079732222604737), ('nf1', 0.0), ('nem', 0.0)]), 'rnnlg.rest': None}
+Layer:0
+['0']
+Layer:1
+['0']
+Layer:2
+['0']
+Layer:3
+['0']
+Layer:4
+['0']
+Layer:5
+['0']
+Layer:6
+['0']
+Layer:7
+['0']
+Layer:8
+['0']
+Layer:9
+['0']
+Layer:10
+['0']
+Layer:11
+['0']
+[['0']
+ ['0']
+ ['0']
+ ['0']
+ ['0']
+ ['0']
+ ['0']
+ ['0']
+ ['0']
+ ['0']
+ ['0']
+ ['0']]
+Stack[0]

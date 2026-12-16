@@ -23,7 +23,7 @@ from .utils.versions import require_version_core
 # order specific notes:
 # - tqdm must be checked before tokenizers
 
-pkgs_to_check_at_runtime = "python tqdm regex sacremoses requests packaging filelock numpy tokenizers".split()
+pkgs_to_check_at_runtime = "python tqdm regex sacremoses requests packaging filelock numpy".split()  # tokenizers check removed: its pin string breaks newer packaging (same fix as SAFM)
 if sys.version_info < (3, 7):
     pkgs_to_check_at_runtime.append("dataclasses")
 if sys.version_info < (3, 8):

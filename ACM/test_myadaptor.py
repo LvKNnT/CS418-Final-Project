@@ -138,12 +138,15 @@ def test_one_to_one(task_load, task_eval, model, score_dict):
 
 def get_test_score(task_eval, qa_results, score_dict):
 
+    # Local patch: score NLG tasks with BLEU (as the SAFM code and paper do) instead of ROUGE, which needs
+    # the Perl ROUGE-1.5.5 toolkit. Training is unchanged.
+    nlg = any(t in task_eval for t in ['e2enlg', 'rnnlg.tv', 'rnnlg.rest', 'rnnlg.hotel', 'rnnlg.laptop'])
     score = compute_metrics(
             qa_results,
-            bleu='iwslt.en.de' in task_eval or 'multinli.in.out' in task_eval, #or 'cnn_dailymail' in task_eval #or 'e2enlg' in task_eval or 'rnnlg.tv' in task_eval or 'rnnlg.rest' in task_eval or 'rnnlg.hotel' in task_eval or 'rnnlg.laptop' in task_eval,
+            bleu='iwslt.en.de' in task_eval or 'multinli.in.out' in task_eval or nlg, #or 'cnn_dailymail' in task_eval #or 'e2enlg' in task_eval or 'rnnlg.tv' in task_eval or 'rnnlg.rest' in task_eval or 'rnnlg.hotel' in task_eval or 'rnnlg.laptop' in task_eval,
             dialogue='woz.en' in task_eval,
             #rouge='cnn_dailymail' in task_eval,
-            rouge='cnn_dailymail' in task_eval or 'e2enlg' in task_eval or 'rnnlg.tv' in task_eval or 'rnnlg.rest' in task_eval or 'rnnlg.hotel' in task_eval or 'rnnlg.laptop' in task_eval,
+            rouge='cnn_dailymail' in task_eval,
             logical_form='wikisql' in task_eval,
             corpus_f1='zre' in task_eval
     )

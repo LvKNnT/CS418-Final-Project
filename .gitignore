@@ -42,3 +42,6 @@ latex/main.pdf
 # Local / OS
 .claude/settings.local.json
 Thumbs.db
+
+# GPT-2 weights exported locally for the ACM code (./PModel)
+ACM/PModel/

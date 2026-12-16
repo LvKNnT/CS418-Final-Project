@@ -6,7 +6,14 @@
 # Settings shared with our SAFM run: seed 777, lr 1.75e-4, batch 8, 12 tuning epochs per task,
 # decision stage 6 epochs (3 warm-up), pseudo-replay 0.2, entropy_coe 0.01.
 # ACM-specific: --mix_ini 0.15, the authors' recommended value for similar sequences (LAMOL_myadaptor.sh).
-# Local patches to ACM/ (see `git -C ACM diff`): optional pyrouge import, 0 data-loader workers on Windows.
+# Local patches to ACM/ (see `git --git-dir=.upstream/ACM.git --work-tree=ACM diff`):
+#   - Windows: 0 data-loader workers; skip the broken `tokenizers` version check (same fix as the SAFM code);
+#     use GPU 0 even though the display uses some of its memory.
+#   - Batching: fixed token budget 28437 per batch, the value the SAFM code hard-codes (ACM derives it from GPU memory).
+#   - Evaluation: BLEU for NLG tasks instead of ROUGE (as SAFM does; ROUGE needs Perl ROUGE-1.5.5). Training unchanged.
+#   - pyrouge import made optional.
+# Needs GPT-2 exported to ACM/PModel (the code loads it from there):
+#   cd ACM && ../.conda-safm/python.exe -c "from mytransformers import GPT2LMHeadModel as M; M.from_pretrained('gpt2').save_pretrained('PModel')"
 #
 # NOT resumable: the official code has no per-epoch checkpoints. If the run dies, delete the run folder
 # and start again.
