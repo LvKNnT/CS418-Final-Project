@@ -102,7 +102,7 @@ A good output mentions every slot value, adds no value that is not in the MR, an
 \end{figure}
 
 \paragraph{Scope.} We use the \emph{similar} scenario of \citet{zeng2026safm} (same task type, different domains), shortened to four tasks in the order E2E $\rightarrow$ restaurant $\rightarrow$ hotel $\rightarrow$ laptop, with GPT-2 small \citep{radford2019gpt2}.
-These are tasks 1, 2, 3 and 5 of the paper's Order~1; its task 4, SGD hotel, is not in the released data, so we rebuilt it and ran \safm{} once on the exact Order~1 prefix as a check (Section~\ref{sec:order1}).
+These are tasks 1, 2, 3 and 5 of the paper's Order~1; its task 4, SGD hotel, is not in the released data, so we rebuilt it and ran \safm{} and official \acm{} once each on the exact Order~1 prefix as a check (Section~\ref{sec:order1}).
 The 14-task sequences, the \emph{dissimilar} scenario (e.g.\ SQL generation, summarisation) and the paper's other baselines are out of scope because one run already takes 8--9 hours on our hardware.
 
 \section{Related Work}
@@ -236,6 +236,9 @@ With SGD hotel as the fourth task (E2E $\rightarrow$ restaurant $\rightarrow$ ho
 The low average comes from SGD hotel itself (22.14 BLEU, from 10.64 zero-shot): its replies are longer and conversational, so like E2E it scores far below RNNLG.
 \safm{} gave this task only two adapters, a new one in layer 5 (the layer the setup forces to be new) and E2E's in layer 6, and left the other ten layers empty; the empty option is thus at its most economical on a task from a different dataset, at the cost of little task-specific capacity.
 The old tasks all improved (hotel 84.28 $\rightarrow$ 87.14), so the different dataset caused no forgetting.
+Official \acm{} (run 105, tasks 1--3 from its main run) went the other way: it reused E2E's adapters in all twelve layers, so its whole model still holds only the twelve adapters trained on E2E (1.79M).
+Tuning this shared path gave SGD hotel 27.95 BLEU, 5.8 more than \safm{}, but cost restaurant 1.25 BLEU, so its average (54.09) ties \safm{}'s while its BWT is lower (+0.18).
+On a task from a new dataset, \safm{} thus traded accuracy on the new task for stability on the old ones, and \acm{} the reverse.
 
 \paragraph{E2E scores are low for all methods.}
 E2E BLEU stays near 22--26 while RNNLG reaches 80--85.
@@ -275,7 +278,7 @@ Inventing a venue name that is not in the MR is rare (0.46\% of \safm{}'s E2E ou
 \label{sec:conclusion}
 On a four-task data-to-text sequence, \safm{} used 17\% fewer adapter parameters than \acmre{}, but official \acm{}, which reuses aggressively, used 30\% fewer than \safm{}, and both \acm{} runs scored higher (68.95 and 69.19 vs.\ 68.11 average BLEU); no method forgot.
 \safm{}'s less shared adapter paths did however avoid the cross-domain leakage that both \acm{} runs showed when two domains shared one path.
-On the exact Order~1 prefix, \safm{} added a single layer-adapter for SGD hotel and again did not forget.
+On the exact Order~1 prefix the two tie on average BLEU (54.01 vs.\ 54.09): \safm{} added a single layer-adapter for SGD hotel and its old tasks improved, while \acm{} added none and scored higher on SGD hotel at a small cost to restaurant.
 The main limitations are a single seed and short sequences of similar tasks, which favours sharing.
 Future work follows from these observations:
 (1) run 3--5 seeds and the paper's 14-task orders, where tasks differ more and sharing is riskier, to test whether the gap is noise;

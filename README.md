@@ -28,6 +28,7 @@ Not in the repo: model weights, the dataset, and the conda env.
 | 102 | `runs/run_acm_4task.sh` | ACM re-implemented inside the SAFM code (SAFM with the empty adapter and the layer-wise loss off) |
 | 103 | `runs/run_acm_official_4task.sh` | ACM with the official code |
 | 104 | `runs/run_safm_order1_4task.sh` | SAFM on the exact first 4 tasks of the paper's Order 1 (4th task SGD_hotel_nlg, built with `runs/make_sgd_nlg.py`); reuses run 101's first 3 tasks |
+| 105 | `runs/run_acm_official_order1_4task.sh` | Official ACM on the same Order 1 prefix; reuses run 103's first 3 tasks |
 
 Results (seed 777, BLEU after the 4th task):
 
@@ -37,6 +38,7 @@ Results (seed 777, BLEU after the 4th task):
 | 102 ACM-re | 69.19 | +2.27 | 24 | 3.58M |
 | 103 ACM (official) | 68.95 | +2.87 | 14 | 2.09M |
 | 104 SAFM, Order 1 prefix | 54.01 | +1.83 | 15 | 2.24M |
+| 105 ACM (official), Order 1 prefix | 54.09 | +0.18 | 12 | 1.79M |
 
 Run 103 took about 13.5 hours and is not resumable. Its tester writes `metrics.json` and `qa_<task>_15.csv` (predictions) into each task folder under `runs/models_acm_official/`.
 

@@ -1,0 +1,1040 @@
+y,pred
+"['thank you', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['good bye', 'goodbye']",thank you and goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['thank you, goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['thank you goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",thank you. goodbye
+"['good bye', 'goodbye']",goodbye
+"['thank you goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye, have a great day', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['bye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['have a nice day', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']","thank you, goodbye"
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['thank you for calling. good bye', 'goodbye']",goodbye
+"['you are welcome, goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",thank you. goodbye
+"['goodbye', 'goodbye']",goodbye
+"['thank you', 'goodbye']",goodbye
+"['good bye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['good bye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['thank you', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['good bye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['bye bye', 'goodbye']",thank you goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['thank you and have a great time', 'goodbye']",goodbye
+"['thank you, have a great day', 'goodbye']",goodbye
+"['goodbye, thank you for choosing parlance dialogue system', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['okay goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['thank you', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['thank you for calling. good bye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['good bye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['thank you for calling. good bye', 'goodbye']",goodbye
+"['good bye', 'goodbye']",goodbye
+"['good bye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",thank you
+"['goodbye', 'goodbye']",thank you goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['thank you and have a great time', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['bye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['thank you for using parlance, goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['thank you', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['thank you goodbye', 'goodbye']",goodbye
+"['good bye', 'goodbye']",goodbye
+"['you are welcome bye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['good bye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['thank you, goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['thank you', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['enjoy your meal. thank you for calling. good bye', 'goodbye']",goodbye
+"['bye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['thank you', 'goodbye']",goodbye
+"['goodbye. thank you', 'goodbye']",goodbye
+"['you are welcome. goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['thank you goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['bye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['thank you and have a great time', 'goodbye']",goodbye
+"['bye', 'goodbye']",goodbye
+"['thank you and have a great time', 'goodbye']",goodbye
+"['goodbye', 'goodbye']","farewell, goodbye"
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['thank you. goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['thanks', 'goodbye']",thank you goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['thank you', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['good bye', 'goodbye']",goodbye
+"['good bye', 'goodbye']",goodbye
+"['good bye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['goodbye', 'goodbye']",goodbye
+"['bye bye', 'goodbye']",goodbye
+"['i am not sure', 'can i help you with anything else']",can i help you with anything else
+"['can i confirm you are requesting more information', 'can i help you with anything else']",can i help you with anything else
+"['what else can i help you with', 'can i help you with anything else']",can i help you with anything else
+"['is there anything that i can help you with', 'can i help you with anything else']",can i help you with anything else
+"['can i help you with anything else', 'can i help you with anything else']",can i help you with anything else
+"['can i help you with anything else', 'can i help you with anything else']",can i help you with anything else
+"['could you please add more info', 'can i help you with anything else']",can i help you with anything else
+"['may i help you with anything else', 'can i help you with anything else']",can i help you with anything else
+"['can i help you with anything else', 'can i help you with anything else']",can i help you with anything else
+"['what else can i help you with', 'can i help you with anything else']",is there anything else you need to be able to help with
+"['what area are you looking in', 'what area would you like']",what area would you like
+"['what type of food would you like to eat', 'what food would you like']",what kind of food would you like
+"['what area would you like to dine near', 'what area would you like']",what part of town do you have in mind
+"['what type of food are you looking for', 'what kind of food would you like']",what kind of food would you like
+"['what do you want to eat today', 'what food would you like']",what kind of food would you like
+"['what part of the city are you interested in', 'what area would you like']",what part of town do you have in mind
+"['which part of the city are you looking for', 'what area would you like']",what area are you looking for
+"['what do you want to eat today', 'what kind of food would you like']",what kind of food would you like
+"['what do you want the restaurant to be near', 'where would you like it to be near to']",where would you like it to be near to
+"['would you like a certain food type', 'what food would you like']",what type of food would you like
+"['a restaurant near you', 'what part of town do you have in mind']",what area would you like
+"['can i ask the area', 'what part of town do you have in mind']",what area would you like
+"['what type of food are you looking for', 'what kind of food would you like']",what type of food would you like
+"['what do you want the restaurant to be near', 'where would you like it to be near to']",where would you like the hotel to be near to
+"['what type of food are you looking for', 'what food would you like']",what kind of food would you like
+"['what do you want the restaurant to be near', 'where would you like it to be near to']",where do you need the hotel near
+"['what type of food do you want', 'what food would you like']",what kind of food would you like
+"['what do you want the restaurant to be near', 'where would you like it to be near to']",what would you like the hotel to be near
+"['what kind of food are you looking for', 'what kind of food would you like']",what kind of food would you like
+"['is there anything else i can help you with', 'what area would you like']",what part of town do you have in mind
+"['in what area would you like to search for a restaurant', 'what area would you like']",what part of town do you have in mind
+"['where is it near', 'where would you like it to be near to']",where would you like it to be near to
+"['what area are you looking for', 'what part of town do you have in mind']",what part of town do you have in mind
+"['where is it near', 'where would you like it to be near to']",what part of the city do you have in mind
+"['what type of food would you like to eat', 'what food would you like']",what kind of food would you like
+"['what type of food are you looking for', 'what kind of food would you like']",what type of food would you like
+"['what do you want to eat today', 'what kind of food would you like']",what type of food would you like
+"['what do you want to eat today', 'what kind of food would you like']",what kind of food do you want
+"['what area would you like', 'what part of town do you have in mind']",what area can i look for a hotel near
+"['what kind of food', 'what food would you like']",what kind of food would you like
+"['what area can i help you find a restaurant in', 'what part of town do you have in mind']",what part of town do you have in mind
+"['where is it near', 'where would you like it to be near to']",where would you like it to be near to
+"['where is it near by', 'where would you like it to be near to']",where would you like it to be near to
+"['what part of the city are you looking for', 'what area would you like']",what area would you like
+"['where is it near by', 'where would you like it to be near to']",where would you like it to be near to
+"['what kind of food are you looking for', 'what food would you like']",what kind of food would you like
+"['what area are you looking for', 'what area would you like']",what part of town do you have in mind
+"['what area are you searching for', 'what part of town do you have in mind']",what area would you like
+"['i can help you. what type of food would you like to eat', 'what kind of food would you like']",what kind of food would you like
+"['what type of food are you hungry for', 'what food would you like']",what kind of food would you like
+"['in which area are you looking for restaurant -s', 'what part of town do you have in mind']",what part of town do you have in mind
+"['where are you looking for near by', 'where would you like it to be near to']",where would you like it to be near to
+"['what is the area of the restaurant you are looking for', 'what area would you like']",what part of town do you have in mind
+"['what type of food do you want', 'what food would you like']",what kind of food would you like
+"['what type of food do you have in mind', 'what food would you like']",what kind of food would you like
+"['are you wondering about the food', 'what food would you like']",what kind of food would you like
+"['where is it near', 'where would you like it to be near to']",where would you like it to be near to
+"['in what area are you looking', 'what part of town do you have in mind']",what area do you wish to look for
+"['in what area are you looking for', 'what area would you like']",may i ask which area
+"['what kind of food are you searching for', 'what kind of food would you like']",what kind of food would you like
+"['what kind of food are you searching for', 'what kind of food would you like']",what kind of food are you searching for
+"['what kind of food are you searching for', 'what kind of food would you like']",what kind of food would you like
+"['what kind of food are you searching for', 'what kind of food would you like']",what type of food do you want
+"['what kind of food are you looking for', 'what food would you like']",what kind of food would you like
+"['what is the location of the restaurant you are looking for', 'where would you like it to be near to']",where would you like it to be near to
+"['what is the location of the restaurant you are looking for', 'where would you like it to be near to']",where would you like it to be near to
+"['what food are you looking for', 'what food would you like']",what kind of food would you like
+"['what area are you looking for', 'what area would you like']",what area would you like
+"['what is the location of the restaurant you are looking for', 'where would you like it to be near to']",where would you like it to be near to
+"['what kind of food would you like', 'what food would you like']",what kind of food would you like
+"['thank you good bye', 'what area would you like']",what part of town do you have in mind
+"['how much would you like to spend', 'what price range would you like']",may i ask which price range
+"['what is your price range', 'what price range would you like']","would you like something in the cheap, moderate, or expensive price range"
+"['please specify you price range', 'would you like something in the cheap, moderate, or expensive price range']",what price range are you interested in
+"['what is your price range', 'what price range would you like']","would you like something in the cheap, moderate, or expensive price range"
+"['what is your price range', 'what price range would you like']",what price range are you looking for
+"['can i confirm you are requesting price range -s', 'would you like something in the cheap, moderate, or expensive price range']","would you like something in the cheap, moderate, or expensive price range"
+"['what is your price range', 'would you like something in the cheap, moderate, or expensive price range']",what price range are you looking for
+"['what price range are you looking for', 'would you like something in the cheap, moderate, or expensive price range']","would you like something in the cheap, moderate, or expensive price range"
+"['please confirm your preferred price range', 'would you like something in the cheap, moderate, or expensive price range']",what price range are you looking for
+"['can i confirm you would like price range -s', 'would you like something in the cheap, moderate, or expensive price range']","would you like something in the cheap, moderate, or expensive price range"
+"['what price range are you looking for', 'would you like something in the cheap, moderate, or expensive price range']",what price range would you like
+"['what price range are you looking for', 'what price range would you like']","would you like something in the cheap, moderate, or expensive price range"
+"['are you looking for breakfast, lunch or dinner', 'what meal would you like']",what meal would you like
+"['breakfast, brunch, lunch or dinner', 'what meal would you like']",what meal would you like
+"['would you like breakfast, brunch, lunch, or dinner', 'what meal are you looking for']",what meal would you like
+"['what price range are you looking for', 'would you like something in the cheap, moderate, or expensive price range']",what price range are you looking for
+"['are you looking for a restaurant that serves breakfast, brunch, lunch or dinner', 'what meal would you like']",what meal would you like
+"['are you looking for a restaurant that serves breakfast, brunch, lunch or dinner', 'what meal would you like']",what meal would you like
+"['what is the price range you are looking for', 'would you like something in the cheap, moderate, or expensive price range']",what price range would you like
+"['are you looking for a restaurant that serves breakfast, lunch, or dinner', 'what meal are you looking for']",what meal would you like
+"['what price range are you looking for', 'would you like something in the cheap, moderate, or expensive price range']",what price range would you like
+"['what is the price range that you are looking for', 'would you like something in the cheap, moderate, or expensive price range']",what price range would you like
+"['is there a certain price range that you are looking for', 'would you like something in the cheap, moderate, or expensive price range']","would you like something in the cheap, moderate, or expensive price range"
+"['what price range are you interested in', 'would you like something in the cheap, moderate, or expensive price range']",what price range are you looking for
+"['what price range are you looking for', 'would you like something in the cheap, moderate, or expensive price range']",what price range are you interested in
+"['what price range are you looking for', 'would you like something in the cheap, moderate, or expensive price range']",what price range would you like
+"['are you looking for breakfast, brunch, lunch, or dinner', 'what meal are you looking for']",what meal would you like
+"['what price range are you looking for', 'would you like something in the cheap, moderate, or expensive price range']","would you like a hotel in the inexpensive, moderate, or pricey price range"
+"['are you looking for a restaurant that serves breakfast, brunch, lunch or dinner', 'what meal are you looking for']",what meal would you like
+"['how much are you willing to spend', 'what price range would you like']","would you like something in the cheap, moderate, or expensive price range"
+"['what is the price range you want', 'would you like something in the cheap, moderate, or expensive price range']","would you like something in the cheap, moderate, or expensive price range"
+"['would you like restaurant -s in a particular price range', 'would you like something in the cheap, moderate, or expensive price range']",what price range are you looking for
+"['what price range are you looking for', 'would you like something in the cheap, moderate, or expensive price range']",what price range are you looking for
+"['what price range are you looking for', 'what price range would you like']",what price range would you like
+"['please indicate a price range. thank you', 'would you like something in the cheap, moderate, or expensive price range']",what price range are you looking for
+"['what is your preferred price range', 'what price range would you like']","are you looking for something in the cheap, moderate, or expensive price range"
+"['are you looking for a restaurant that serves breakfast, brunch, lunch or dinner', 'what meal would you like']",what meal would you like
+"['what is the price range you are looking for', 'what price range would you like']",what price range are you searching for
+"['yes, what price range are you looking for', 'would you like something in the cheap, moderate, or expensive price range']",may i ask which price range
+"['are you looking for breakfast, brunch, lunch, or dinner', 'what meal are you looking for']",what meal would you like
+"['what price range of restaurant are you looking for', 'would you like something in the cheap, moderate, or expensive price range']",what price range do you prefer
+"['would you like a restaurant for breakfast, brunch, lunch or dinner', 'what meal are you looking for']",what meal would you like
+"['are you looking for breakfast, brunch, lunch or dinner', 'what meal are you looking for']",what meal would you like
+"['what meal are you looking for', 'what meal are you looking for']",what meal would you like
+"['what price range are you looking for', 'would you like something in the cheap, moderate, or expensive price range']","would you like something in the cheap, moderate, or expensive price range"
+"['what price range are you looking for', 'what price range would you like']",what price range are you looking for
+"['what is your desired price range', 'what price range would you like']","would you like something in the cheap, moderate, or expensive price range"
+"['can i help you find he price range', 'what price range would you like']",what price range would you like
+"['what price range are you looking for', 'what price range would you like']","would you like a hotel in the inexpensive, moderate, or pricey price range"
+"['what price range are you looking for', 'would you like something in the cheap, moderate, or expensive price range']",what price range would you like
+"['what price range are you looking for', 'would you like something in the cheap, moderate, or expensive price range']",what price range would you like
+"['are you looking for a restaurant serving breakfast, lunch or dinner', 'what meal are you looking for']",what meal would you like
+"['are you interested in breakfast, brunch, lunch, or dinner', 'what meal would you like']",what meal would you like
+"['what price range are you looking for', 'what price range would you like']",what price range would you like
+"['are you looking for breakfast, brunch, lunch, or dinner', 'what meal would you like']",what meal would you like
+"['are you looking for breakfast, brunch, lunch, or dinner', 'what meal would you like']",what meal would you like
+"['what kind of price range are you looking for', 'would you like something in the cheap, moderate, or expensive price range']",what price range are you looking for
+"['how much are you looking to spend', 'would you like something in the cheap, moderate, or expensive price range']",what price range are you looking for
+"['what price range are you looking for', 'would you like something in the cheap, moderate, or expensive price range']",what price range would you like
+"['are you looking for food by breakfast, brunch, lunch, or dinner type', 'what meal are you looking for']",what meal would you like
+"['what is your price range', 'would you like something in the cheap, moderate, or expensive price range']",what price range are you looking for
+"['what is the price range that you are looking for', 'would you like something in the cheap, moderate, or expensive price range']",what price range are you looking for
+"['what price range are you looking for', 'would you like something in the cheap, moderate, or expensive price range']",what price range are you looking for
+"['what price range are you looking for', 'would you like something in the cheap, moderate, or expensive price range']",what price range are you looking for
+"['can i confirm that you want a restaurant that does not allow child -s', 'let me confirm you want a venue that does not allow child -s, right']","let me confirm you want a restaurant that allows child -s, correct"
+"['is it the financial district', 'did you say you are looking for a restaurant in the area of financial district']",did you say you are looking for a hotel near financial district
+"['just to double check, you would like a restaurant that serves comfort food', 'you are looking for a comfort food restaurant right']","let me confirm you want a Comfort Food restaurant, right"
+"['kid -s allowed yes or no', 'let me confirm you want a venue that allows child -s, right']","let me confirm you want a restaurant where child -s are allowed, then you are looking for"
+"['can i confirm that you are looking for a restaurant that does not allow kid -s', 'let me confirm you want a venue that does not allow child -s, right']","let me confirm you want a restaurant where no child -s are allowed, right"
+"['are you looking for a restaurant in the expensive price range', 'let me confirm, you are looking for a restaurant in the expensive price range right']","let me confirm, you are looking for a hotel in the expensive price range right"
+"['you are looking in the little russia area correct', 'did you say you are looking for a restaurant in the area of little russia']",can i confirm your booking for the little russia area
+"['let me make sure, are you looking for a restaurant near inner richmond', 'did you say you are looking for a restaurant near inner richmond']",did you say you are looking for a hotel near inner richmond
+"['are you wondering if it is near potrero hill', 'did you say you are looking for a restaurant near potrero hill']",did you say you are looking for a hotel near potrero hill
+"['are you wondering if there is something else near potrero hill', 'did you say you are looking for a restaurant near potrero hill']",did you say you are looking for a hotel near potrero hill
+"['can i confirm you would like to find an expensive restaurant', 'let me confirm, you are looking for a restaurant in the expensive price range right']","let me confirm, you are looking for a hotel in the expensive price range right"
+"['are you sure that you want to look for restaurant -s serving food in the expensive price range', 'let me confirm, you are looking for a restaurant in the expensive price range right']","let me confirm, you are looking for a hotel in the expensive price range right"
+"['it is a cheap restaurant', 'let me confirm, you are looking for a restaurant in the cheap price range right']","let me confirm, you are looking for a restaurant in the cheap price range right"
+"['it is a cheap restaurant', 'let me confirm, you are looking for a restaurant in the cheap price range right']","let me confirm, you are looking for a restaurant in the cheap price range right"
+"['are you looking for and expensive or cheap restaurant', 'sorry would you like something in the expensive price range or in the cheap price range']",sorry would you like something in the expensive price range or in the cheap price range
+"['can i confirm that you do not care what area', 'ok, a restaurant in any part of town is that right']",did you say you do not care whether it is in the area of dontilly
+"['can i confirm that you do not care about the area', 'ok, a restaurant in any part of town is that right']",can i double check you do not care about area
+"['do you prefer chinese or singaporean', 'sorry would you like chinese or singaporean food']",sorry would you like chinese or singaporean food
+"['would you like a restaurant that is good for lunch or dinner', 'sorry would you like it to be good for lunch or dinner']",are you looking for a meal or dinner
+"['would you like to find a cheap or expensive restaurant', 'sorry would you like something in the cheap price range or in the expensive price range']",sorry would you like something in the cheap price range or in the expensive price range
+"['are you looking for new american or thai food', 'sorry would you like new american or thai food']",would you like new american or thai food
+"['so you do not care whether it allows child -s or not', 'let me confirm you do not care if it allows child -s']",let me confirm you do not care if it allows child -s
+"['are you looking for a restaurant that allows child -s', 'what is your preference as to whether it allows child -s']",what is your preference as to whether it allows child -s
+"['yes, child -s are allowed', 'what is your preference as to whether it allows child -s']",are you looking for a restaurant that allows child -s or is non accommodating
+"['do you care if kid -s are allowed', 'what is your preference as to whether it allows child -s']",what is your preference as to whether it allows child -s
+"['firefly does not allow kid -s', 'firefly is a nice place where no child -s are allowed']",firefly is a nice place where no child -s are allowed
+"['kid -s allowed yes or no', 'what is your preference as to whether it allows child -s']",i am sorry would you like to know if kid -s are allowed
+"['are you looking for a restaurant that allows kid -s', 'what is your preference as to whether it allows child -s']",what is your preference as to whether it allows child -s
+"['i have no information whether capital restaurant allows kid -s', 'capital restaurant is a nice place i do not know if it allows child -s']",capital restaurant is a nice place where no child -s are allowed
+"['a 16 is a pizza restaurant', 'a 16 is a nice place it serves pizza food']",a 16 is a nice place it serves pizza food
+"['are you wondering if kid -s are allowed', 'what is your preference as to whether it allows child -s']",what is your preference as to whether it allows child -s
+"['i am sorry, but there are no restaurant -s in bayview heights', 'i am sorry but there is no place in the area of bayview heights']",there are no hotel -s in the bayview heights area
+"['there are no restaurant -s in bayview heights. please try another location', 'i am sorry but there is no place in the area of bayview heights']",i am sorry but there is no place in the area of bayview heights
+"['there are no restaurant -s in bayview heights. please try another location', 'i am sorry but there is no place in the area of bayview heights']",i am sorry but there is no place in the area of bayview heights
+"['i regret that there are no restaurant -s in the bayview heights', 'i am sorry but there is no place in the area of bayview heights']","unfortunately, there are no hotel -s in the hayview heights area"
+"['i regret that there are no restaurant -s in the bayview heights', 'i am sorry but there is no place in the area of bayview heights']",i am sorry but there is no place in the area of bayview heights
+"['i am sorry, but there are no restaurant -s in bayview heights', 'i am sorry but there is no place in the area of bayview heights']",i am sorry but there is no place in the area of hayview heights
+"['there are no restaurant -s in the potrero hill area', 'i am sorry but there is no place in the area of potrero hill']",i am sorry but there is no place in the area of potrero hill
+"['should child -s be allowed? please say yes or no', 'what is your preference as to whether it allows child -s']",what is your preference as to whether it allows child -s
+"['kid -s allowed yes or no', 'sorry would you like a place where child -s are allowed or where child -s are not allowed']",what is your preference as to whether it allows child -s
+"['yes, chow allows child -s', 'chow is a nice place where child -s are allowed']",chow is a nice place where child -s are allowed
+"['would you like to know if kid -s are allowed', 'sorry would you like a place where child -s are allowed or where child -s are not allowed']",are you looking for a restaurant that allows child -s or is non accommodating
+"['please choose whether you would like kid -s to be allowed or no', 'what is your preference as to whether it allows child -s']",what is your preference as to whether it allows child -s
+"['chow is near castro', 'chow is a nice place it is near castro']",chow is a nice place it is near castro
+"['would you like to dine at a restaurant that allows child -s', 'what is your preference as to whether it allows child -s']",what is your preference as to whether it allows child -s
+"['range is a nice restaurant', 'range is a nice restaurant']",range is a nice restaurant
+"['are you looking for restaurant -s that are good for any meal', 'let me confirm you do not care about meal']","let me confirm, you are looking for a restaurant and are not looking for a restaurant and do not care about the meal"
+"['the address for source is 11 division street', 'source is a nice place their address is 11 division street']",the address of source is 11 division street
+"['fifth floor does not allow child -s', 'fifth floor is a nice place where no child -s are allowed']",the restaurant fifth floor does not allow child -s
+"['source is located at 11 division street', 'source is a nice place their address is 11 division street']",source is a nice place their address is 11 division street
+"['source is a good restaurant', 'source is a nice restaurant']",source is a nice restaurant
+"['so, you want a place good for any meal', 'let me confirm you do not care about meal']","let me confirm, you are looking for a restaurant and are good for any meal"
+"['are you looking for a restaurant that allows kid -s', 'what is your preference as to whether it allows child -s']",are you looking for a restaurant that allows child -s or is non accommodating
+"['would you like restaurant -s in the bay view hunters point or nopa area', 'sorry would you like it to be near bayviewhunters point or nopa']",sorry would you like it to be near bayview hunters point or nopa
+"['would you like to find restaurant -s in the mission bay or victoria mews area', 'sorry would you like something in the area of mission bay or victoria mews']",sorry would you like something in the area of mission bay or victoria mews
+"['are you looking for restaurant -s that allow child -s or one that do not allow child -s', 'sorry would you like a place where child -s are allowed or where child -s are not allowed']",what is your preference as to whether it allows child -s
+"['do you want kid -s allowed', 'what is your preference as to whether it allows child -s']",do you need to allow kid -s
+"['are you looking for a restaurant that does or does not allow kid -s', 'what is your preference as to whether it allows child -s']",what is your preference as to whether it allows child -s
+"['foreign cinema does not allow kid -s', 'foreign cinema is a nice place where no child -s are allowed']",the foreign cinema is a nice place where no child -s are allowed
+"['there are no restaurant -s in the potrero hill area', 'i am sorry but there is no place in the area of potrero hill']",i am sorry but there is no place in the area of potrero hill
+"['lavash is a recommended restaurant that serves persian food', 'lavash is a nice place it serves persian food']",lavash serves persian food
+"['chow serves comfort food', 'chow is a nice place it serves comfort food']",chow is a nice place it serves comfort food
+"[""chow's price is 22 euro"", 'chow is a nice place their price -s are 22 euro']",chow is a nice place their price -s are 22 euro
+"['can i confirm that the price does not matter to you', 'let me confirm, you are looking for a restaurant and you dont care about the price range right']",let's confirm that you are looking for a hotel in that price range right
+"['there are no restaurant -s in the area of tenderloin', 'i am sorry but there is no place in the area of tenderloin']",i am sorry but there is no place in the area of tenderloin
+"['i have found a restaurant called ploy 2', 'ploy 2 is a nice restaurant']",ploy 2 is a nice restaurant
+"['helmand palace serves afghan food', 'helmand palace is a nice place it serves afghan food']",the helmand palace serves afghan food
+"['child -s are allowed at the darbar restaurant', 'darbar restaurant is a nice place where child -s are allowed']",darbar restaurant is a nice restaurant where child -s are allowed
+"['fifth floor is a nice restaurant', 'fifth floor is a nice restaurant']",the restaurant is the fifth floor
+"['marlowe is near mission bay', 'marlowe is a nice place it is near mission bay']",marlowe is a nice place it is near mission bay
+"['fringale serves french food', 'fringale is a nice place it serves french food']",fringale serves french food
+"['franchino does not allow child -s', 'franchino is a nice place where no child -s are allowed']",franchino is a nice restaurant where no child -s are allowed
+"['there is a nice restaurant called spruce', 'spruce is a nice restaurant']",spruce is a nice restaurant
+"['there is a nice restaurant -s named spruce', 'spruce is a nice restaurant']",spruce is a nice restaurant
+"['aperto restaurant does allow kid -s', 'aperto restaurant is a nice place where child -s are allowed']",aperto restaurant is a nice place where child -s are allowed
+"['manna is a nice restaurant', 'manna is a nice restaurant']",manna is a nice restaurant
+"['capital restaurant is a nice restaurant', 'capital restaurant is a nice restaurant']",capital restaurant is a nice restaurant
+"['a 16 is the name of the restaurant', 'a 16 is a nice restaurant']",a 16 is a nice restaurant
+"['kiss seafood is a nice restaurant in the little osaka area', 'kiss seafood is a nice place it is in the area of little osaka']",the kiss seafood is in the little osaka area
+"['lavash is moderate -ly priced', 'lavash is a nice place it is in the moderate price range']",lavash is a nice place it is in the moderate price range
+"['benu is a nice restaurant', 'benu is a nice restaurant']",benu is a nice restaurant
+"['chouchou does not allow child -s', 'chouchou is a nice place where no child -s are allowed']",chouchou is a nice place where no child -s are allowed
+"['the seven hills is moderate -ly priced', 'seven hills is a nice place it is in the moderate price range']",seven hills is a nice place it is in the moderate price range
+"['chow is located at 215 church street', 'chow is a nice place their address is 215 church street']",the address for chow is 215 church street
+"['no, hakkasan does not allow child -s', 'hakkasan is a nice place where no child -s are allowed']",kakkasan is a nice restaurant where no child -s are allowed
+"['benu is a nice restaurant', 'benu is a nice restaurant']",benu is a nice restaurant
+"['spruce is in the expensive price range', 'spruce is a nice place it is in the expensive price range']",spruce is a nice place it is in the expensive price range
+"['yes, chenery park does allow child -s', 'chenery park is a nice place where child -s are allowed']",chenery park is a nice place where child -s are allowed
+"['the mochica does not allow child -s', 'mochica is a nice place where no child -s are allowed']",mochica is a nice place where no child -s are allowed
+"['helmand palace serves afghan food', 'helmand palace is a nice place it serves afghan food']",helmand palace serves afghan food
+"['the phone number for source is 4158649000', 'source is a nice place their phone number is 4158649000']",source is a nice place their phone number is 4158649000
+"['no, butterfly does not allow kid -s', 'butterfly is a nice place where no child -s are allowed']",butterfly is a nice restaurant where no child -s are allowed
+"['i cannot find any restaurant -s in the tenderloin area', 'i am sorry but there is no place in the area of tenderloin']",i am sorry but there is no place in the area of tenderloin
+"['there are no restaurant -s in the tenderloin area', 'i am sorry but there is no place in the area of tenderloin']",i am sorry but there is no place in the area of tenderloin
+"['i cannot find any restaurant -s near tenderloin area', 'i am sorry but there is no place in the area of tenderloin']","sorry, there are no hotel -s in the tenderloin area"
+"['there are no restaurant -s in the tenderloin area', 'i am sorry but there is no place in the area of tenderloin']",there are no hotels in tenderloin
+"['no there are no restaurant -s near the tenderloin area', 'i am sorry but there is no place in the area of tenderloin']",i am sorry but there is no place in the area of tenderloin
+"['i am sorry there are no restaurant -s in the tenderloin area', 'i am sorry but there is no place in the area of tenderloin']",i am sorry but there is no place in the area of tenderloin
+"['bar crudo serves raw food fits you', 'bar crudo is a nice place it serves raw food food']",bar crudo is a nice place it serves raw food
+"['there is a spanish restaurant named luella', 'luella is a nice place it serves spanish food']",luella is a nice place it serves spanish food
+"['there is a spanish restaurant called piperade that may interest you', 'piperade is a nice place it serves spanish food']",piperade is a nice place it serves spanish food
+"['beijing restaurant serves chinese food', 'beijing restaurant is a nice place it serves chinese food']",beijing restaurant is a nice place it serves chinese food
+"['kiss seafood is expensive', 'kiss seafood is a nice place it is in the expensive price range']",kiss seafood is an expensive restaurant
+"['amber india is a nice restaurant that serves indian food', 'amber india is a nice place it serves indian food']",the aroma of the indian is that there is a sala called caba india
+"['the great eastern restaurant is near chinatown', 'great eastern restaurant is a nice place it is near chinatown']",great eastern restaurant is a nice place it is near chinatown
+"['sanjalisco is near the mission', 'sanjalisco is a nice place it is near mission']",sanjalisco is a nice place it is near mission
+"[""skool's postcode is 94103"", 'skool is a nice place their postcode is 94103']",skool postcode is 94103
+"['frances is a nice restaurant in the hayes valley area', 'frances is a nice place it is in the area of hayes valley']",frances is a nice place it is in the area of hayes valley
+"['forbes island restaurant is located at pier 41', 'forbes island is a nice place their address is pier 41']",the location is forbes island and is located at pier 41
+"['house of nanking serves chinese food', 'house of nanking is a nice place it serves chinese food']",house of nanking serves chinese food
+"['i have found ploy 2, with a cheap price range', 'ploy 2 is a nice place it is in the cheap price range']",the lease is cheap and we seeploy 2
+"['helmand palace is a nice restaurant', 'helmand palace is a nice restaurant']",the restaurant helmand palace is a good restaurant
+"['fresca is a nice restaurant', 'fresca is a nice restaurant']",fresca is a nice restaurant
+"['fresca is a nice restaurant', 'fresca is a nice restaurant']",fresca is a nice restaurant
+"['spruce is good for dinner', 'spruce is a nice place it is good for dinner']",spruce is a nice place it is good for dinner
+"['udupi palace serves indian food', 'udupi palace is a nice place it serves indian food']",udupi palace is a nice place it serves indian food
+"['udupi palace does allow child -s', 'udupi palace is a nice place where child -s are allowed']",udupi palace is a nice place where child -s are allowed
+"['there is a malaysian restaurant called betelnut', 'betelnut is a nice place it serves malaysian food']",betelnut is a nice place it serves malaysian food
+"['aperto restaurant is near potrero hill', 'aperto restaurant is a nice place it is near potrero hill']",the aperto restaurant is near potrero hill
+"['the restaurant is named aperto restaurant', 'aperto restaurant is a nice restaurant']",aperto restaurant is a nice restaurant
+"['capital restaurant number is 4153976269', 'capital restaurant is a nice place their phone number is 4153976269']",capital restaurant is a nice place their phone number is 4153976269
+"['a restaurant called piperade', 'piperade is a nice restaurant']",piperade is a nice restaurant
+"['aux delices restaurant allows kid -s', 'aux delices restaurant is a nice place where child -s are allowed']",aux delices restaurant is a nice place where child -s are allowed
+"['marnee thai allows kid -s, yes', 'marnee thai is a nice place where child -s are allowed']",marnee thai is a nice place where child -s are allowed
+"['the phone number for eiji is 4155588149', 'eiji is a nice place their phone number is 4155588149']",eiji is a nice place their phone number is 4155588149
+"['thai house express serves thai food', 'thai house express is a nice place it serves thai food']",i found a thai house express
+"['great eastern restaurant is a nice restaurant', 'great eastern restaurant is a nice restaurant']",great eastern restaurant is a nice restaurant
+"['the phone number for benu is 4156854860', 'benu is a nice place their phone number is 4156854860']",benu's phone number is 4156854860
+"['piperade is a nice restaurant', 'piperade is a nice restaurant']",piperade is a nice restaurant
+"['hello, straits restaurant is a expensive restaurant', 'straits restaurant is a nice place it is in the expensive price range']",straits restaurant is a nice place it is in the expensive price range
+"['the phone number for eiji is 4155588149', 'eiji is a nice place their phone number is 4155588149']",eiji is a nice place their phone number is 4155588149
+"['the aperto restaurant has a moderate price range', 'aperto restaurant is a nice place it is in the moderate price range']",aperto restaurant is a nice place it is in the moderate price range
+"['the aperto restaurant is a nice restaurant', 'aperto restaurant is a nice restaurant']",it is a restaurant
+"['the phone number for spruce is 4159315100', 'spruce is a nice place their phone number is 4159315100']",the phone number from the spruce is 4159315100
+"['spruce is a good restaurant for dinner', 'spruce is a nice place it is good for dinner']",spruce is a nice place it is good for dinner
+"['nopa serves modern european', 'nopa is a nice place it serves modern european food']",nopa serves modern european food
+"['the name of the restaurant is hakkasan', 'hakkasan is a nice restaurant']",hakkasan is a nice restaurant
+"['the postcode for original us restaurant is 94133', 'original us restaurant is a nice place their postcode is 94133']",original us restaurant postcode is 94133
+"['there is a nice restaurant called zuni cafe in the expensive price range', 'zuni cafe is a nice place it is in the expensive price range']",zuni cafe is an expensive hotel
+"['it is called maverick and it is a nice restaurant', 'maverick is a nice restaurant']",maverick is a nice restaurant
+"['it is called maverick and it is a nice restaurant', 'maverick is a nice restaurant']",maverick is a nice restaurant
+"['spruce is near presidio heights', 'spruce is a nice place it is near presidio heights']",spruce is a nice place it is near presidio heights
+"['enjoy vegetarian restaurant allows kid -s', 'enjoy vegetarian restaurant is a nice place where child -s are allowed']",enjoy vegetarian restaurant is a nice place where child -s are allowed
+"['sorry would you like a restaurant near marina cow hollow or japantown', 'sorry would you like it to be near marina cow hollow or japantown']",sorry would you like a hotel near marina cow hollow or japantown
+"['chenery park is a nice restaurant in glen park', 'chenery park is a nice place, it is in the area of glen park']",chenery park is a nice place it is in the area of glen park
+"['chenery park is a restaurant in glen park', 'chenery park is a nice place, it is in the area of glen park']",chenery park is a nice place it is in the area of glen park
+"['chenery park is restaurant in the glen park area', 'chenery park is a nice place it is in the area of glen park']",chenery park is a nice place it is in the area of glen park
+"['chenery park is near glen park', 'chenery park is a nice place it is near glen park']",the chinery park is near glen park
+"['little delhi is a good restaurant', 'little delhi is a nice restaurant']",little delhi is a nice restaurant
+"['the old skool cafe allows child -s', 'old skool cafe is a nice place where child -s are allowed']",old skool cafe is a nice restaurant where child -s are allowed
+"['chaya brasserie is an asian restaurant', 'chaya brasserie is a nice place it serves asian food']",chaya brasserie serves asian food
+"['betelnut is a malaysian restaurant', 'betelnut is a nice place it serves malaysian food']",betelnut is a nice place it serves malaysian food
+"['marnee thai allows kid -s', 'marnee thai is a nice place where child -s are allowed']",marnee thai is a nice place where child -s are allowed
+"['a restaurant called piperade', 'piperade is a nice restaurant']",piperade is a nice restaurant
+"['the phone number for fifth floor is 4153481555', 'fifth floor is a nice place their phone number is 4153481555']",the phone number for fifth floor is 4153481555
+"['the restaurant is helmand palace', 'helmand palace is a nice restaurant']",the restaurant called helmand palace is a good restaurant
+"['vicoletto is the name of the restaurant', 'vicoletto is a nice restaurant']",vicoletto is a nice restaurant
+"['vicoletto is the name of the restaurant', 'vicoletto is a nice restaurant']",vicoletto is a nice restaurant
+"['i can recommend the marlowe which is a brasseries', 'marlowe is a nice place it serves brasseries food']",marlowe serves brasseries
+"['bar crudo price range is moderate', 'bar crudo is a nice place it is in the moderate price range']",bar crudo is a nice place it is in the moderate price range
+"['yes, the luella is a nice restaurant', 'luella is a nice restaurant']",luella is a nice restaurant
+"['there is also zarzuela that serves spanish food if you are looking for a put', 'zarzuela is a nice place it serves spanish food']",zarzuela is a nice place it serves spanish food
+"['the beijing restaurant is near to the mission terrace', 'beijing restaurant is a nice place it is near mission terrace']",beijing restaurant is a nice place it is near mission terrace
+"['the beijing restaurant is a nice restaurant', 'beijing restaurant is a nice restaurant']",beijing restaurant is a nice restaurant
+"['the phone number for eiji is 4155588149', 'eiji is a nice place their phone number is 4155588149']",eiji is a nice place their phone number is 4155588149
+"['the seoul garden is a nice restaurant in the moderate price range', 'seoul garden is a nice place it is in the moderate price range']",seoul garden has a moderate price range
+"['the price range of canteen is moderate', 'canteen is a nice place it is in the moderate price range']",canteen is a nice place it is in the moderate price range
+"['kiss seafood number is 4154742866', 'kiss seafood is a nice place their phone number is 4154742866']",kiss seafood is a nice place their phone number is 4154742866
+"['chouchou is of moderate price', 'chouchou is a nice place it is in the moderate price range']",chouchou is a nice place it is in the moderate price range
+"['the great eastern restaurant is a nice restaurant', 'great eastern restaurant is a nice restaurant']",i found the great eastern restaurant
+"['the great eastern restaurant is a nice restaurant', 'great eastern restaurant is a nice restaurant']",great eastern restaurant is a nice restaurant
+"['the great eastern restaurant is a nice restaurant', 'great eastern restaurant is a nice restaurant']",great eastern restaurant is a nice restaurant
+"['yes, sanjalisco allows kid -s', 'sanjalisco is a nice place where child -s are allowed']",sanjalisco is a nice place where child -s are allowed
+"[""chow's number is 4155522469"", 'chow is a nice place their phone number is 4155522469']",the phone number for chow is 4155522469
+"['aux delices restaurant allows kid -s', 'aux delices restaurant is a nice place where child -s are allowed']",aux delices restaurant allows kid -s
+"['franchino is a moderate priced restaurant', 'franchino is a nice place it is in the moderate price range']",franchino is a nice place it is in the moderate price range
+"['the restaurant is called fresca', 'fresca is a nice restaurant']",fresca is a nice restaurant
+"['i regret to inform you that there are no restaurant -s in the area of martin luther king square', 'i am sorry but there is no place in the area of martin luther king square']",there are no hotel -s in martin luther king square
+"['the address to red door cafe is 1608 bush street', 'red door cafe is a nice place their address is 1608 bush street']",red door cafe is a nice place their address is 1608 bush street
+"['the phone number to reach red door cafe is 4152828283', 'red door cafe is a nice place their phone number is 4152828283']",red door cafe is a nice place their phone number is 4152828283
+"['stroganoff restaurant is located at 418 beach street', 'stroganoff restaurant is a nice place their address is 418 beach street']",stroganoff restaurant is located at 418 beach street
+"['kiss seafood address is 1700 laguna street', 'kiss seafood is a nice place their address is 1700 laguna street']",kiss seafood is a nice place their address is 1700 laguna street
+"['house of nanking is a nice restaurant', 'house of nanking is a nice restaurant']",house of nanking is a nice restaurant
+"['house of nanking is a nice restaurant', 'house of nanking is a nice restaurant']",the restaurant's name is house of nanking
+"['taiwan restaurant is a nice restaurant', 'taiwan restaurant is a nice restaurant']",taiwan restaurant is a nice restaurant
+"['taiwan restaurant is a nice restaurant', 'taiwan restaurant is a nice restaurant']",taiwan restaurant is a nice restaurant
+"['taiwan restaurant is near inner richmond', 'taiwan restaurant is a nice place it is near inner richmond']",taiwan restaurant is a nice place it is near inner richmond
+"['the address for the red door cafe is 1608 bush street', 'red door cafe is a nice place their address is 1608 bush street']",red door cafe is a nice place their address is 1608 bush street
+"['the name is fresca, the phone number is 4154472668', 'fresca is a nice place their phone number is 4154472668']",fresca is a nice place their phone number is 4154472668
+"['fresca is good for dinner', 'fresca is a nice place it is good for dinner']",fresca is a nice place it is good for dinner
+"['the price of fifth floor is between 29 and 58 euro', 'fifth floor is a nice place their price -s are between 29 and 58 euro']",the price is between 29 and 58 euro.
+"['little nepal is located at 925 cortland avenue', 'little nepal is a nice place their address is 925 cortland avenue']",little nepal is a nice place their address is 925 cortland avenue
+"['taiwan restaurant is a nice restaurant', 'taiwan restaurant is a nice restaurant']",taiwan restaurant is a nice restaurant
+"['taiwan restaurant is a nice restaurant', 'taiwan restaurant is a nice restaurant']",taiwan restaurant is a nice restaurant
+"['the phone number for the burma superstar is 4153872147', 'burma superstar is a nice place their phone number is 4153872147']",burma superstar is a nice place their phone number is 4153872147
+"['la mediterranee is priced at 15 euro', 'la mediterranee is a nice place their price -s are 15 euro']",la mediterranee is a nice place their price -s are 15 euro
+"['ananda fuara is a good vegetarian restaurant', 'ananda fuara is a nice place it serves vegetarian food']",ananda fuara is a nice place it serves vegetarian food
+"['great eastern restaurant is located at 649 jackson street', 'great eastern restaurant is a nice place their address is 649 jackson street']",great eastern restaurant is a nice place their address is 649 jackson street
+"['great eastern restaurant -s phone number is 4159862500', 'great eastern restaurant is a nice place their phone number is 4159862500']",great eastern restaurant is a great place their phone number is 4159862500
+"['alamo square seafood grill serves sea food', 'alamo square seafood grill is a nice place it serves sea food']",alamo square seafood grill is a nice place it serves sea food
+"['the red door cafe is equally as good for brunch', 'red door cafe is a nice place it is good for brunch']",red door cafe is a nice place it is good for brunch
+"['chez maman is a nice restaurant', 'chez maman is a nice restaurant']",chez maman is a nice restaurant
+"['la mediterranee is priced around 15 euro', 'la mediterranee is a nice place their price -s are 15 euro']",the la mediterranee is worth 15 euro
+"['salt house serves modern european', 'salt house is a nice place it serves modern european food']",salt house is a nice place it serves modern european food
+"['the phone number for hakkasan is 4158298148', 'hakkasan is a nice place their phone number is 4158298148']",hakkasan is a nice place their phone number is 4158298148
+"['red door cafe is a good brunch place', 'red door cafe is a nice place it is good for brunch']",red door cafe is a nice place it is good for brunch
+"['benu is at 22 hawthorne street', 'benu is a nice place their address is 22 hawthorne street']",benu is a nice place their address is 22 hawthorne street
+"['darbar restaurant is in your cheap price range', 'darbar restaurant is a nice place it is in the cheap price range']",darbar restaurant is in the cheap price range
+"[""spruce's address is 3640 sacramento street"", 'spruce is a nice place their address is 3640 sacramento street']",the address for the swamp is 3640 sacramento street
+"['ananda fuara serves vegetarian food', 'ananda fuara is a nice place it serves vegetarian food']",ananda fuara is a nice place it serves vegetarian food
+"['la traviata is moderate -ly priced', 'la traviata is a nice place it is in the moderate price range']",la traviata is a nice place it is in the moderate price range
+"['a local restaurant is thai cottage restaurant', 'thai cottage restaurant is a nice restaurant']",thai cottage restaurant is a nice restaurant
+"['little delhi is in the cheap price range', 'little delhi is a nice place it is in the cheap price range']",little delhi is a nice place it is in the cheap price range
+"[""little delhi's address is 83 eddy street"", 'little delhi is a nice place their address is 83 eddy street']",little delhi is a nice place their address is 83 eddy street
+"['source is good for lunch or dinner', 'source is a nice place, it is good for lunch and it is good for dinner']","source is a nice place, it is good for lunch and it is in the area of laughter"
+"['fifth floor is near the financial district or union square', 'fifth floor is a nice place, it is near financial district and it is near union square']","fifth floor is a nice place, it is near financial district and it is near union square"
+"['lucky creation restaurant is a nice restaurant', 'lucky creation restaurant is a nice restaurant']",there is a restaurant named lucky creation restaurant
+"['i would recommend osha thai', 'osha thai is a nice restaurant']",ooshah haan is a nice restaurant
+"['i would recommend osha thai', 'osha thai is a nice restaurant']",osha thai is a nice restaurant
+"['vicoletto restaurant is in the cheap price range', 'vicoletto is a nice place it is in the cheap price range']",vicoletto is a nice place it is in the cheap price range
+"['thai time restaurant is a nice restaurant', 'thai time restaurant is a nice restaurant']",thai time restaurant is a nice restaurant
+"['bar crudo number is 4154090679', 'bar crudo is a nice place their phone number is 4154090679']",the phone number for bar crudo is 4154090679
+"['the postcode of the big 4 restaurant is 94108', 'the big 4 restaurant is a nice place their postcode is 94108']",the big 4 restaurant postcode is 94108
+"['i can recommend chez maman for creperies', 'chez maman is a nice place it serves creperies food']",chez maman is a nice place it serves creperies food
+"['the chez maman is a nice restaurant', 'chez maman is a nice restaurant']",chez maman is a nice restaurant
+"['red door cafes number is 4152828283', 'red door cafe is a nice place their phone number is 4152828283']",red door cafe is a nice place their phone number is 4152828283
+"['the beijing restaurant phone number is 4153338182', 'beijing restaurant is a nice place their phone number is 4153338182']",the phone number for the Beijing restaurant is 4153338182
+"['dosa on valencia serves indian food in the fenditton area', 'dosa on valencia is a nice place it serves indian food']",dosa on valencia is a nice place it serves indian food
+"['campton place restaurant is expensive', 'campton place restaurant is a nice place it is in the expensive price range']",campton place restaurant is a nice place it is in the expensive price range
+"['i know of a great eastern restaurant that is good for lunch', 'great eastern restaurant is a nice place it is good for lunch']",great eastern restaurant is a nice place it is good for lunch
+"['there is a vegetarian restaurant nearby called ananda fuara', 'ananda fuara is a nice place it serves vegetarian food']",ananda fuara is a nice place it serves vegetarian food
+"['red door cafe is at 1608 bush street', 'red door cafe is a nice place their address is 1608 bush street']",the address of red door cafe is 1608 bush street
+"['red door cafe can be called at 4152828283', 'red door cafe is a nice place their phone number is 4152828283']",red door cafe is a nice place their phone number is 4152828283
+"['the darbar restaurant is cheap', 'darbar restaurant is a nice place it is in the cheap price range']",darbar restaurant is a nice place it is in the cheap price range
+"['city view restaurant is in the price range of cheap', 'city view restaurant is a nice place it is in the cheap price range']",cityview restaurant is a nice place it is in the cheap price range
+"[""skool's address is 1725 alameda street"", 'skool is a nice place their address is 1725 alameda street']",skool is a nice place their address is 1725 alameda street
+"[""fresca's phone number is 4154472668"", 'fresca is a nice place their phone number is 4154472668']",fresca is a nice place their phone number is 4154472668
+"['the michael mina restaurant is near to union square', 'michael mina restaurant is a nice place it is near union square']",michael mina restaurant is near union square
+"['stroganoff restaurant is good for dinner', 'stroganoff restaurant is a nice place it is good for dinner']",stroganoff restaurant is a nice place it is good for dinner
+"['forbes island restaurant cost between 30 and 58 euro', 'forbes island is a nice place their price -s are between 30 and 58 euro']",the cost is between 30 and 58 euro forbes island
+"['the phone number of house of nanking is 4154211429', 'house of nanking is a nice place their phone number is 4154211429']",the phone number of the house of nanking is 4154211429
+"['canto do brasil restaurant does not allow child -s', 'canto do brasil restaurant is a nice place where no child -s are allowed']",canto do brasil restaurant is a nice place where no child -s are allowed
+"['the name of the restaurant is sushi bistro', 'sushi bistro is a nice restaurant']",sushi bistro is a nice restaurant
+"['the name of the restaurant is sushi bistro', 'sushi bistro is a nice restaurant']",sushi bistro is a nice restaurant
+"['atelier crenn is an expensive restaurant', 'atelier crenn is a nice place it is in the expensive price range']",the price range for the house is expensive and also called the adaiser crenn
+"['atelier crenn is a type of restaurant', 'atelier crenn is a nice restaurant']",atelier crenn is a nice restaurant
+"['the address for udupi palace is 1007 valencia street', 'udupi palace is a nice place their address is 1007 valencia street']",udupi palace is a nice place their address is1007 valencia street
+"[""chez maman's phone number is 4158247166"", 'chez maman is a nice place their phone number is 4158247166']",the phone number for chez maman is 4158247166
+"['crustacean restaurant is in the expensive price range', 'crustacean restaurant is a nice place it is in the expensive price range']",crustacean restaurant is a nice place it is in the expensive price range
+"['crustacean restaurant is in the expensive price range', 'crustacean restaurant is a nice place it is in the expensive price range']",crustacean restaurant is a nice place it is in the expensive price range
+"['unfortunately, there are 0 basque restaurant -s that allow kid -s', 'i am sorry but there is no place, where child -s are allowed and serving basque food']","i am sorry but there is no place, where child -s are allowed and serving basque food"
+"['marnee thai can be reached at 4157319999', 'marnee thai is a nice place, their phone number is 4157319999']",marnee thai's phone number is 4157319999
+"['taiwan restaurant -s number is 4153871789', 'taiwan restaurant is a nice place their phone number is 4153871789']",sure. the phone number for taiwan restaurant is 4153871789
+"['thai house express is near tenderloin', 'thai house express is a nice place it is near tenderloin']",thai house express is a nice place it is near tenderloin
+"['there are no basque restaurant -s that allow child -s', 'i am sorry but there is no place, where child -s are allowed and serving basque food']","i am sorry, there are no restaurant -s where child -s are allowed and serving basque food"
+"['chez maman number is 4158247166', 'chez maman is a nice place their phone number is 4158247166']",chez maman's phone number is 4158247166
+"['the address is 1 kearny street for hakkasan', 'hakkasan is a nice place their address is 1 kearny street']",the address for hakkasan is 1 kearny street
+"['crustacean restaurant is in that area it is expensive', 'crustacean restaurant is a nice place it is in the expensive price range']",crustacean restaurant is a nice place it is in the expensive price range
+"['crustacean restaurant is in that area it is expensive', 'crustacean restaurant is a nice place it is in the expensive price range']",crustacean restaurant is a nice place it is in the expensive price range
+"['the dosa on valencia restaurant', 'dosa on valencia is a nice restaurant']",dosa on valencia is a nice restaurant
+"['thai cottage restaurant is cheap', 'thai cottage restaurant is a nice place it is in the cheap price range']",thai cottage restaurant is a nice place it is in the cheap price range
+"['arabian nights restaurant serves arabian food', 'arabian nights restaurant is a nice place it serves arabian food']",arabian nights restaurant is a nice place it serves arabian food
+"['lime tree southeast asian kitchen is near inner sunset', 'lime tree southeast asian kitchen is a nice place it is near inner sunset']",lime tree southeast asian kitchen is a nice place it is near inner sunset
+"[""marnee thai's phone is 4157319999"", 'marnee thai is a nice place, their phone number is 4157319999']",marnee thai is a nice place their phone number is 4157319999
+"['there are 0 basque restaurant -s that allow kid -s', 'i am sorry but there is no place, where child -s are allowed and serving basque food']","i am sorry but there is no place, where child -s are allowed and serving basque food"
+"['there are 0 lounge restaurant -s that allow child -s', 'i am sorry but there is no place, where child -s are allowed and serving lounge food']","i am sorry but there is no place, where child -s are allowed and serving lounge food"
+"['lucky creation restaurant is an cheap restaurant', 'lucky creation restaurant is a nice place it is in the cheap price range']",the lucky creation restaurant is a nice place it is in the cheap price range
+"[""helmand palace's phone number is 4153450072"", 'helmand palace is a nice place their phone number is 4153450072']",the phone number to helmand palace is 4153450072
+"['i would recommend osha thai as a cheap restaurant', 'osha thai is a nice place it is in the cheap price range']",osha thai is a nice place it is in the cheap price range
+"['the phone number for osha thai is 4152789991', 'osha thai is a nice place, their phone number is 4152789991']",osha thai is a nice place their phone number is 4152789991
+"['i would recommend nicaragua restaurant as a cheap restaurant', 'nicaragua restaurant is a nice place it is in the cheap price range']",nicaragua restaurant is a nice place it is in the cheap price range
+"['there is borobudur restaurant -s that servers indonesian food', 'borobudur restaurant is a nice place it serves indonesian food']",borobudur restaurant is a nice place it serves indonesian food
+"['a restaurant called borobudur restaurant', 'borobudur restaurant is a nice restaurant']",borobudur restaurant is a nice restaurant
+"['jasmine garden is near duboce triangle', 'jasmine garden is a nice place it is near duboce triangle']",jasmine garden is near duboce triangle
+"['chai yo thai restaurant is near nob hill', 'chai yo thai restaurant is a nice place it is near nob hill']",chai yo thai restaurant is a nice place it is near nob hill
+"['the phone number of the big 4 restaurant is 4157711140', 'the big 4 restaurant is a nice place their phone number is 4157711140']",the phone number of the big 4 restaurant is 4157711140
+"['the phone number for chez maman is 4158247166', 'chez maman is a nice place their phone number is 4158247166']",the phone number for chez maman is 4158247166
+"['there is a nice restaurant named ristorante ideale. it is moderate price good restaurant', 'ristorante ideale is a nice place it is in the moderate price range']",ristorante ideale is a nice place it is in the moderate price range
+"['there is a nice restaurant named ristorante ideale', 'ristorante ideale is a nice restaurant']",ristorante ideale is a nice restaurant
+"['gracias madre is the name of the restaurant', 'gracias madre is a nice restaurant']",the restaurant gracias madre is a nice restaurant
+"['gracias madre is another restaurant', 'gracias madre is a nice restaurant']",gracias madre is a nice restaurant
+"[""campton place restaurant's phone number is 4157815555"", 'campton place restaurant is a nice place their phone number is 4157815555']",campton place restaurant's phone number is 4157815555
+"['arabian nights restaurant is a nice restaurant', 'arabian nights restaurant is a nice restaurant']",arabian nights restaurant is a nice restaurant
+"['arabian nights restaurant serves lebanese food', 'arabian nights restaurant is a nice place it serves lebanese food']",arabian nights restaurant is a nice place it serves lebanese food
+"['the restaurant is called arabian nights restaurant', 'arabian nights restaurant is a nice restaurant']",the arabian nights restaurant is a nice restaurant
+"['sanjalisco is a good breakfast restaurant', 'sanjalisco is a nice place it is good for breakfast']",sanjalisco is a nice place it is good for breakfast
+"['chow is good for lunch or dinner', 'chow is a nice place, it is good for dinner and it is good for lunch']","chow is a nice place, it is good for lunch and it is good for dinner"
+"['sorry but i could not find a french restaurant that allows kid -s', 'i am sorry but there is no place, serving french food and where child -s are allowed']",we do not allow child -s in our restaurant.
+"['fresca serves peruvian or tapas', 'fresca is a nice place, it serves peruvian food and it serves tapas food']","fresca is a nice place, it serves peruvian food and it serves tapas food"
+"['a la turca restaurant is a cheap restaurant', 'a la turca restaurant is a nice place it is in the cheap price range']",a la turca restaurant is a nice place it is in the cheap price range
+"['a la turca restaurant is near tenderloin', 'a la turca restaurant is a nice place it is near tenderloin']",a la turca restaurant is a nice place it is near tenderloin
+"['stroganoff restaurant serves ethnic food or russian', 'stroganoff restaurant is a nice place, it serves ethnic food food and it serves russian food']",the stroganoff restaurant serves ethnic food or russian food
+"['there are 0 restaurant -s where kid -s are allowed in the opera plaza area', 'i am sorry but there is no place, where no child -s are allowed and in the area of opera plaza']","i am sorry but there is no place, where no child -s are allowed and in the area of opera plaza"
+"['unfortunately there are 0 restaurant -s near chinatown in the opera plaza area', 'i am sorry but there is no place, near chinatown and in the area of opera plaza']",there are no hotel -s in chinatown with a restaurant -s near chinatown
+"['there are no restaurant -s serving ethnic food in the expensive price range', 'i am sorry but there is no place, serving ethnic food food and in the expensive price range']","i am sorry but there is no place, serving ethnic food and in the expensive price range"
+"['alborz persian cuisine is a nice restaurant', 'alborz persian cuisine is a nice restaurant']",alborz persian cuisine is a nice restaurant
+"['alborz persian cuisine has a moderate price range', 'alborz persian cuisine is a nice place it is in the moderate price range']",alborz persian cuisine is a nice place it is in the moderate price range
+"['canto do brasil restaurant serves brazilian food', 'canto do brasil restaurant is a nice place it serves brazilian food']",canto do brasil restaurant is a nice place it serves brazilian food
+"['there is a place called bund shanghai restaurant the serves shanghainese food', 'bund shanghai restaurant is a nice restaurant']",bund shanghai restaurant is a nice restaurant
+"['the best way to communicate with la mediterranee is by telephone, and their phone number is 4159212956', 'la mediterranee is a nice place their phone number is 4159212956']",la mediterranee is a nice place their phone number is 4159212956
+"['the phone number to crustacean restaurant is 4157762722', 'crustacean restaurant is a nice place their phone number is 4157762722']",crustacean restaurant is a nice place their phone number is 4157762722
+"['aux delices restaurant -s is located at 2327 polk street', 'aux delices restaurant is a nice place their address is 2327 polk street']",aux delices restaurant is a nice place their address is 2327 polk street
+"['dong baek restaurant is near tenderloin', 'dong baek restaurant is a nice place it is near tenderloin']",dong baek restaurant is a nice place it is near tenderloin
+"['there are 0 expensive restaurant -s near chinatown', 'i am sorry but there is no place, near chinatown and in the expensive price range']","i am sorry but there is no place, near chinatown and in the expensive price range"
+"['crustacean restaurant is also good for dinner', 'crustacean restaurant is a nice place it is good for dinner']",crustacean restaurant is a nice place it is good for dinner
+"['benu is a nice restaurant that serves asian food and does not allow child -s', 'benu is a nice place, it serves asian food and where no child -s are allowed']",benu serves asian food and does not allow child -s
+"['alamo square seafood grill address is 803 fillmore street', 'alamo square seafood grill is a nice place their address is 803 fillmore street']",alamo square seafood grill is a nice place their address is 803 fillmore st
+"['the delancey street restaurant serves a wonderful brunch', 'delancey street restaurant is a nice place it is good for brunch']",delancey street restaurant is a nice place it is good for brunch
+"['ristorante parma is near marina cow hollow', 'ristorante parma is a nice place it is near marina cow hollow']",theristorante parma is near marina cow hollow
+"['hakkasan is located in the financial district or hayes valley', 'hakkasan is a nice place, it is in the area of financial district and it is in the area of hayes valley']","hakkasan is a nice place, it is in the area of financial district and it is in the area of hayes valley"
+"['angkor borei restaurant would fit you', 'angkor borei restaurant is a nice restaurant']",angkor borei restaurant is a nice restaurant
+"['crustacean restaurant number is 4157762722', 'crustacean restaurant is a nice place their phone number is 4157762722']",crustacean restaurant's phone number is 4157762722
+"[""arabian nights restaurant's address is 2345 mission street"", 'arabian nights restaurant is a nice place their address is 2345 mission street']",arabian nights restaurant is a nice place their address is 23045 mission street
+"[""arabian nights restaurant's phone number is 4156481444"", 'arabian nights restaurant is a nice place their phone number is 4156481444']",arabian nights restaurant is a nice place their phone number is 4156481444
+"['dong baek restaurant is near tenderloin', 'dong baek restaurant is a nice place it is near tenderloin']",dong baek restaurant is a nice place it is near tenderloin
+"['the address for sushi bistro is 431 balboa street', 'sushi bistro is a nice place their address is 431 balboa street']",sushi bistro is a nice place their address is 441 balboa street
+"['the address of helmand palace is 2424 van ness avenue', 'helmand palace is a nice place their address is 2424 van ness avenue']",helmand palace is a nice place their address is 2424 van ness ave
+"['source is in hayes valley or showplace square', 'source is a nice place, it is in the area of hayes valley and it is in the area of showplace square']",source is located in hayes valley or showplace square
+"['bar crudo is on 655 divisadero street', 'bar crudo is a nice place their address is 655 divisadero street']",the bar crudo's address is 655 divisadero street
+"['shangri la vegetarian restaurant is a nice restaurant', 'shangri la vegetarian restaurant is a nice restaurant']",shangri la vegetarian restaurant is a nice restaurant
+"['marnee thai is located at 2225 irving street', 'marnee thai is a nice place their address is 2225 irving street']",marnee thai is a nice place their address is 225 irving street
+"['the beijing restaurant is located at 1801 alemany blvd', 'beijing restaurant is a nice place their address is 1801 alemany blvd']",beijing restaurant is a nice place their address is 1801 alemany blvd
+"['tanuki restaurant is located at 4419 california street', 'tanuki restaurant is a nice place their address is 4419 california street']",the tanuki restaurant is located at 4419 california street
+"['beijing restaurant is near mission terrace or outer mission', 'beijing restaurant is a nice place, it is near mission terrace and it is near outer mission']","beijing restaurant is a nice place, it is near mission terrace and it is near outer mission"
+"['sorry, there are no restaurant -s allowing kid -s and serving moroccan food', 'i am sorry but there is no place, where child -s are allowed and serving moroccan food']","i am sorry but there is no place, where child -s are allowed and serving moroccan food"
+"['the angkor borei restaurant is a nice restaurant', 'angkor borei restaurant is a nice restaurant']",angkor borei restaurant is a nice restaurant
+"[""aux delices restaurant's address is 2327 polk street"", 'aux delices restaurant is a nice place their address is 2327 polk street']",aux delices restaurant is a nice place their address is 2327 polk street
+"['the michael mina restaurant is located at 335 powell street', 'michael mina restaurant is a nice place their address is 335 powell street']",michael mina restaurant is a nice place their address is 335 powell street
+"['la mediterranee phone 4159212956', 'la mediterranee is a nice place their phone number is 4159212956']",la mediterranee is a nice place their phone number is 4159212956
+"['i would recommend source. child -s are allowed there and the food is cheap', 'source is a nice place, where child -s are allowed and it is in the cheap price range']","source is a nice place, where child -s are allowed and it is in the cheap price range"
+"['the fifth floor is located at hotel palomar 12 fourth street', 'fifth floor is a nice place their address is hotel palomar 12 fourth street']",the address for fifth floor is hotel palomar 12 fourth street
+"['atelier crenn is at 3127 fillmore street', 'atelier crenn is a nice place their address is 3127 fillmore street']",the address for the address for the adelaide crenn is 3127 fillmore street
+"['fringale is a nice restaurant near mission bay that does not allow child -s', 'fringale is a nice place, where no child -s are allowed and it is near mission bay']",fringale is near mission bay and where no child -s are allowed
+"['bund shanghai restaurant is located at 640 jackson street', 'bund shanghai restaurant is a nice place their address is 640 jackson street']",bund shanghai restaurant is a nice place their address is 640 jackson st
+"['bund shanghai restaurant is cheap', 'bund shanghai restaurant is a nice place it is in the cheap price range']",bund shanghai restaurant is a nice place it is in the cheap price range
+"['i am sorry. there are no cheap restaurant -s that serve steak', 'i am sorry but there is no place, serving steak food and in the cheap price range']","i am sorry but there is no place, serving steak food and in the cheap price range"
+"['amber india serves indpak food and kid -s are not allowed', 'amber india is a nice place, where no child -s are allowed and it serves indpak food']","amber india is a nice place, where no child -s are allowed and it serves indpak food"
+"['there are no restaurant -s in the pacific heights area in teh expensive price range', 'i am sorry but there is no place, in the area of pacific heights and in the expensive price range']","i am sorry but there is no place, in the area of pacific heights and in the expensive price range"
+"['there is a nice restaurant called piperade that serves basque food that does not allow kid -s', 'piperade is a nice place, it serves basque food and where no child -s are allowed']","piperade is a nice place, it serves basque food and where no child -s are allowed"
+"['the mozzeria pizza place definitely allows kid -s', 'mozzeria is a nice place, where child -s are allowed and it serves pizza food']","mozzeria is a nice place, where child -s are allowed and it serves pizza food"
+"['there are 0 restaurant -s that are cafes near russian hill', 'i am sorry but there is no place, serving cafes food and near russian hill']","i am sorry but there is no place, serving cafes and near russian hill"
+"['there are no restaurant -s good for lunch that serve afghan food', 'i am sorry but there is no place, good for lunch and serving afghan food']","i am sorry, there are no places good for lunch, serving afghan food"
+"['there are no restaurant -s that serve afghan food that are good for lunch', 'i am sorry but there is no place, serving afghan food and good for lunch']","i am sorry but there is no place, good for lunch serving Afghan food and serving an international food meal"
+"['frances is a moderate -ly priced restaurant that does not allow kid -s', 'frances is a nice place, it is in the moderate price range and where no child -s are allowed']","frances is a nice place, it is in the moderate price range and where no child -s are allowed"
+"['piperade serves basque food and does not allow child -s', 'piperade is a nice place, it serves basque food and where no child -s are allowed']","piperade is a nice place, it serves basque food and where no child -s are allowed"
+"['assab eritrean restaurant postcode is 94118', 'assab eritrean restaurant is a nice place their postcode is 94118']",assab eritrean restaurant postcode is 94118
+"[""ristorante parma's address is 3314 steiner street"", 'ristorante parma is a nice place their address is 3314 steiner street']",ristorante parma is a nice place their address is 3314 steiner st
+"['benu is located in the area of hayes valley or financial district south', 'benu is a nice place, it is in the area of hayes valley and it is in the area of financial district south']",the benu in hayes valley or financial district south
+"['there are no restaurant -s in the outer richmond area in the expensive price range', 'i am sorry but there is no place, in the area of outer richmond and in the expensive price range']","sorry but there is no place, in the area of outer richmond and in the expensive price range"
+"['i am sorry but there is no place other than spruce that is near presidio heights', 'i am sorry but there is no place other than spruce near presidio heights']",the only hotel near presidio heights is the spruce hotel
+"['chow is moderate -ly priced and allows kid -s', 'chow is a nice place, it is in the moderate price range and where child -s are allowed']","chow is a nice place, it is in the moderate price range and where child -s are allowed"
+"['zero restaurant -s in the pacific heights area that are expensive', 'i am sorry but there is no place, in the area of pacific heights and in the expensive price range']",there are no hotel -s in pacific heights in the expensive price range
+"['there are 0 restaurant -s that serve french food and are good for brunch', 'i am sorry but there is no place, serving french food and good for brunch']",there are no french food brunch villa locations
+"['unfortunately there are 0 asian restaurant -s that are good for lunch', 'i am sorry but there is no place, serving asian food and good for lunch']",there are no restaurant -s good for lunch serving asian food
+"['the phone number of lime tree southeast asian kitchen is 4156651415', 'lime tree southeast asian kitchen is a nice place their phone number is 4156651415']",lime tree southeast asian kitchen is a nice place their phone number is 4156651415
+"['there is a nice restaurant called piperade that serves basque food that does not allow kid -s', 'piperade is a nice place, it serves basque food and where no child -s are allowed']","piperade is a nice place, it serves basque food and where no child -s are allowed"
+"['fifth floor is an expensive lounge', 'fifth floor is a nice place, it serves lounge food and it is in the expensive price range']","fifth floor is a nice place, it serves lounge food and it is in the expensive price range"
+"['we do not have any thai restaurant -s listed that serve breakfast', 'i am sorry but there is no place, serving thai food and good for breakfast']","sorry, there is no place, good for breakfast serving thai food"
+"['we do not have any thai restaurant -s open for breakfast', 'i am sorry but there is no place, serving thai food and good for breakfast']","i am sorry but there is no place, good for breakfast serving thai food"
+"['shangri la vegetarian restaurant is a nice restaurant in the golden gate park area', 'shangri la vegetarian restaurant is a nice place it is in the area of golden gate park']",shangri la vegetarian restaurant is a nice place it is in the area of golden gate park
+"['skool is expensive and does not allow child -s', 'skool is a nice place, it is in the expensive price range and where no child -s are allowed']",skool is an expensive restaurant that does not allow child -s
+"['the beijing restaurant is the only place near the mission terrace', 'i am sorry but there is no place other than beijing restaurant near mission terrace']",beijing restaurant is a nice place it is near mission terrace
+"['the restaurant a 16 has a moderate price range and does not allow kid -s', 'a 16 is a nice place, it is in the moderate price range and where no child -s are allowed']","a 16 is a nice place, it is in the moderate price range and where no child -s are allowed"
+"['the phone number for shangri la vegetarian restaurant is 4157312548', 'shangri la vegetarian restaurant is a nice place their phone number is 4157312548']",shangri la vegetarian restaurant phone number is 4157312548
+"['there are no expensive restaurant -s in bernal heights', 'i am sorry but there is no place, in the expensive price range and in the area of bernal heights']","i am sorry but there is no place, in the expensive price range and in the area of bernal heights"
+"['the address for sanjalisco is 901 s van ness avenue', 'sanjalisco is a nice place their address is 901 s van ness avenue']",sanjalisco is a nice place their address is 901 s van ness ave
+"['red door cafe is located in the hayes valley or cathedral hill area', 'red door cafe is a nice place, it is in the area of hayes valley and it is in the area of cathedral hill']","red door cafe is a nice place, it is in the area of hayes valley and it is in the area of cathedral hill"
+"['0 restaurant -s close to russian hill that serve cafes food', 'i am sorry but there is no place, serving cafes food and near russian hill']",there are no cafes that serve Cafes near russian hill.
+"['chow food is located at 215 church street. it costs 22 euro', 'chow is a nice place, their address is 215 church street and their price -s are 22 euro']",the chow is located at 215 church street and the price will be 22 euro
+"['the address for source is 11 division street and the phone number is 4158649000', 'source is a nice place, their address is 11 division street and their phone number is 4158649000']","source is a nice place, their address is 11 division street and their phone number is 4158649000"
+"['helmand palace is in the expensive price range and allows child -s', 'helmand palace is a nice place, it is in the expensive price range and where child -s are allowed']",the helmand palace is expensive and allows kid -s
+"['unfortunately there is no cheap restaurant that serves gluten free food', 'i am sorry but there is no place, serving gluten free food and in the cheap price range']","i am sorry but there is no place, serving gluten free food and in the cheap price range"
+"['i have found the fifth floor. this restaurant is good for dinner and include lounge', 'fifth floor is a nice place, it serves lounge food and it is good for dinner']",the fifth floor is a nice lounge place it serves lounge food and it is good for dinner
+"['there are 3 restaurant -s near mission bay', 'there are 3 restaurant -s near mission bay']",there are 3 restaurant -s near mission bay
+"['there are 94 restaurant -s that allow kid -s in the area', 'there are 94 restaurant -s where child -s are allowed']",there are 94 restaurant -s where child -s are allowed
+"['there are 135 restaurant -s that do not allow child -s', 'there are 135 restaurant -s where no child -s are allowed']",135 restaurant -s are not kid friendly
+"['there are 0 restaurant -s that are cafes near presidio heights', 'i am sorry but there is no place, serving cafes food and in the area of presidio heights']",i am sorry but there are no hotels in presidio heights that serve cafes
+"['the richmond is near the inner richmond and does not allow kid -s', 'the richmond is a nice place, it is near inner richmond and where no child -s are allowed']",the richmond is near inner richmond and where no child -s are allowed
+"['there is a place called bund shanghai restaurant that serves shanghainese food', 'bund shanghai restaurant is a nice place it serves shanghainese food']",bund shanghai restaurant offers shanghainese food
+"['mangia tutti ristorante is a nice restaurant', 'mangia tutti ristorante is a nice restaurant']",mangia tutti ristorante is a nice restaurant
+"[""mangia tutti ristorante's address is 635 clay street"", 'mangia tutti ristorante is a nice place their address is 635 clay street']",mangia tutti ristorante is a nice place their address is 635 clay street
+"['la mediterranee is well known for its lunch and dinner', 'la mediterranee is a nice place, it is good for lunch and it is good for dinner']","la mediterranee is a nice place, it is good for lunch and it is good for dinner"
+"['there are no expensive restaurant -s in that price range that serve cambodian food', 'i am sorry but there is no place, in the expensive price range and serving cambodian food']","sorry, there are no expensive cambodian restaurant -s in the area"
+"['manna is a cheap restaurant where kid -s are allowed', 'manna is a nice place, it is in the cheap price range and where child -s are allowed']",manna is in the cheap price range and allows kid -s
+"['there are 4 restaurant -s that serve pizza', 'there are 4 restaurant -s serving pizza food']",there are 4 restaurant -s that serve pizza
+"['totally 4 restaurant -s serve pizza', 'there are 4 restaurant -s serving pizza food']",there are 4 restaurant -s good for pizza
+"['assab eritrean restaurant serves dinner', 'assab eritrean restaurant is a nice place it is good for dinner']",assab eritrean restaurant is a nice place it is good for dinner
+"['the restaurant burma superstar is moderate -ly priced and does not allow kid -s', 'burma superstar is a nice place, where no child -s are allowed and it is in the moderate price range']","burma superstar is a nice place, where no child -s are allowed and it is in the moderate price range"
+"['eiji is a cheap -ly priced restaurant which does not allow child -s', 'eiji is a nice place, where no child -s are allowed and it is in the cheap price range']","eiji is a nice place, where no child -s are allowed and it is in the cheap price range"
+"['marnee thai is near inner sunset and serves thai food', 'marnee thai is a nice place, it serves thai food and it is near inner sunset']",marnee thai serves thai food and is near inner sunset
+"['great eastern restaurant near chinatown is moderate -ly price -s', 'great eastern restaurant is a nice place, it is near chinatown and it is in the moderate price range']",there is a moderate -ly priced hotel near chinatown called the great eastern restaurant
+"['there is no restaurant near laurel heights offers expensive price range', 'i am sorry but there is no place, near laurel heights and in the expensive price range']",there are no expensive laurels located near laurel heights
+"['assab eritrean restaurant phone number is 4154417083', 'assab eritrean restaurant is a nice place their phone number is 4154417083']",the assab eritrean restaurant's phone number is 4154417083
+"['jasmine garden is expensive and allows child -s', 'jasmine garden is a nice place, it is in the expensive price range and where child -s are allowed']","jasmine garden is a nice place, it is in the expensive price range and where child -s are allowed"
+"['eiji is cheap and does not allow child -s', 'eiji is a nice place, where no child -s are allowed and it is in the cheap price range']","eiji is a nice place, where no child -s are allowed and it is in the cheap price range"
+"['there is a nice restaurant named spruce close to presidio heights that does not allow child -s', 'spruce is a nice place, where no child -s are allowed and it is near presidio heights']",the pine is near presidio heights and does not allow child -s
+"['thep phanom thai restaurant is near lower haight', 'thep phanom thai restaurant is a nice place it is near lower haight']",thep phanom thai restaurant is a nice place it is near lower haight
+"['thep phanom thai restaurant is a nice restaurant', 'thep phanom thai restaurant is a nice restaurant']",thep phanom thai restaurant is a nice restaurant
+"['the address of the red door cafe is 1608 bush street and the food type is unknown to me, sorry', 'red door cafe is a nice place, it serves none food and their address is 1608 bush street']","red door cafe is a nice place, it serves none food and their address is 1608 bush street"
+"['thep phanom thai restaurant is near lower haight', 'thep phanom thai restaurant is a nice place it is near lower haight']",thep phanom thai restaurant is a nice place it is near lower haight
+"['thep phanom thai restaurant is a nice restaurant', 'thep phanom thai restaurant is a nice restaurant']",thep phanom thai restaurant is a nice restaurant
+"['zadin restaurant offer gluten free food of moderate price -s', 'zadin is a nice place, it is in the moderate price range and it serves gluten free food']","zadin is a nice place, it is in the moderate price range and it serves gluten free food"
+"['udupi palace allows kid -s and is in mission district', 'udupi palace is a nice place, where child -s are allowed and it is in the area of mission district']","udupi palace is a nice place, where child -s are allowed and it is in the area of mission district"
+"['the address for the mangia tutti ristorante is 635 clay street', 'mangia tutti ristorante is a nice place their address is 635 clay street']",mangia tutti ristorante is located at 535 clay st
+"['the mangia tutti ristorante is moderate -ly priced', 'mangia tutti ristorante is a nice place it is in the moderate price range']",mangia tutti ristorante is a nice place it is in the moderate price range
+"['there are 17 restaurant -s that serve french food', 'there are 17 restaurant -s serving french food']",there are 17 french restaurant -s
+"['how about helmand palace, it fits your request where child -s are allowed with an expensive price range ', 'helmand palace is a nice place, it is in the expensive price range and where child -s are allowed']",helmand palace has expensive food and allows kid -s
+"['thai time restaurant allows kid -s and serves thai food', 'thai time restaurant is a nice place, where child -s are allowed and it serves thai food']","thai time restaurant is a nice place, where child -s are allowed and it serves thai food"
+"['eiji is located in mastro and is good for dinner', 'eiji is a nice place, it is in the area of mastro and it is good for dinner']",further information about eiji is available on mastro and the restaurant is good for dinner
+"['there are 11 restaurant -s that serve american food near nob hill', 'there are 11 restaurant -s near nob hill']",There are 11 restaurant -s near nob hill
+"[""there's no place serves expensive breakfast"", 'i am sorry but there is no place, in the expensive price range and good for breakfast']","sorry but there is no place, in the expensive price range and good for breakfast"
+"['tanuki restaurant is in the hayes valley or inner richmond area', 'tanuki restaurant is a nice place, it is in the area of hayes valley and it is in the area of inner richmond']",tanuki restaurant is in hayes valley or inner richmond
+"['the seoul garden is in the hayes valley or little osaka area', 'seoul garden is a nice place, it is in the area of hayes valley and it is in the area of little osaka']",seoul garden is in the hayes valley or little osaka area
+"['there are 135 restaurant -s that does not allow kid -s', 'there are 135 restaurant -s where no child -s are allowed']",135 restaurant -s are not kid friendly
+"['the address for shangri la vegetarian restaurant is 2026 irving street', 'shangri la vegetarian restaurant is a nice place their address is 2026 irving street']",shangri la vegetarian restaurant is located at 2030 irving st
+"['there are a total of 94 restaurant -s that allow kid -s', 'there are 94 restaurant -s where child -s are allowed']",there are 94 restaurant -s where child -s are allowed
+"['the price of alborz persian cuisine is between 9 and 13 dollar', 'alborz persian cuisine is a nice place their price -s are between 9 and 13 dollar']",alborz persian cuisine is a nice place the price -s are between 9 and 13 dollar
+"['bund shanghai restaurant serves shanghainese food', 'bund shanghai restaurant is a nice place it serves shanghainese food']",bund shanghai restaurant is a nice place it serves shanghainese food
+"['ozumo is an expensive japanese restaurant', 'ozumo is a nice place, it is in the expensive price range and it serves japanese food']",ozumo is in the expensive price range and serves japanese food
+"['i recommend chow. it serves comfort food and good for dinner', 'chow is a nice place, it serves comfort food and it is good for dinner']","chow is a nice place, it serves comfort food and it is good for dinner"
+"['piperade is good for dinner and serves basque', 'piperade is a nice place, it is good for dinner and it serves basque food']",there is a nice place called piperade which serves basque food and it is good for dinner
+"['forbes island is a nice restaurant in the hayes valley area no kid -s are allowed', 'forbes island is a nice place, it is in the area of hayes valley and where no child -s are allowed']",forbes island is by hayes valley and does not allow kid -s
+"['kiss seafood is an expensive restaurant close to lower pacific heights', 'kiss seafood is a nice place, it is in the expensive price range and it is near lower pacific heights']","kiss seafood is a nice place, it is in the expensive price range and it is near lower pacific heights"
+"['colibri mexican bistro is a moderate -ly priced restaurant', 'colibri mexican bistro is a nice place it is in the moderate price range']",colibri mexican bistro is a nice place it is in the moderate price range
+"['aperto restaurant is near potrero hill and is moderate -ly priced', 'aperto restaurant is a nice place, it is near potrero hill and it is in the moderate price range']","aperto restaurant is a nice place, it is near potrero hill and it is in the moderate price range"
+"['the phone number for aperto restaurant is 4152521625. the price is 22 euro', 'aperto restaurant is a nice place, their price -s are 22 euro and their phone number is 4152521625']","aperto restaurant is a nice place, their price -s are 22 euro and their phone number is 4152521625"
+"['the darbar restaurant serves indpak food and is good for lunch', 'darbar restaurant is a nice place, it serves indpak food and it is good for lunch']","darbar restaurant serves indpak food, is good for lunch and is located in the city center"
+"['there is a nice restaurant near mission bay named fringale, and is good for dinner', 'fringale is a nice place, it is near mission bay and it is good for dinner']","fringale is a nice place, it is near mission bay and it is good for dinner"
+"['there is a nice restaurant called spruce near presidio heights that is expensive', 'spruce is a nice place, it is in the area of presidio heights and it is in the expensive price range']","spruce is a nice place, it is in the area of presidio heights and it is in the expensive price range"
+"['chez maman is near potrero hill and does not allow kid -s in the restaurant', 'chez maman is a nice place, where no child -s are allowed and it is near potrero hill']",chez maman is near potrero hill and where no child -s are allowed
+"['there are 3 restaurant -s in teh pacific heights area', 'there are 3 restaurant -s in the area of pacific heights']",3 restaurant -s are available in the pacific heights area
+"['tanuki restaurant serves dinner and allows child -s', 'tanuki restaurant is a nice place, it is good for dinner and where child -s are allowed']","tanuki restaurant is a nice place, it is good for dinner and where child -s are allowed"
+"['little nepal is located in the hayes valley or bernal heights north area', 'little nepal is a nice place, it is in the area of hayes valley and it is in the area of bernal heights north']","little nepal is a nice place, it is in the area of hayes valley and it is in the area of bernal heights north"
+"['there is a place called red door cafe that does not allow kid -s and is good for breakfast', 'red door cafe is a nice place, where no child -s are allowed and it is good for breakfast']","red door cafe is a nice place, where no child -s are allowed and it is good for breakfast"
+"['thai time restaurant is a nice restaurant that allows child -s near inner richmond', 'thai time restaurant is a nice place, where child -s are allowed and it is near inner richmond']","thai time restaurant is a nice place, where child -s are allowed and it is near inner richmond"
+"['beijing restaurant is a cheap restaurant near outer mission', 'beijing restaurant is a nice place, it is in the cheap price range and it is near outer mission']","beijing restaurant is a nice place, it is in the cheap price range and it is near outer mission"
+"['beijing restaurant is a nice restaurant near outer mission, with cheap price -s', 'beijing restaurant is a nice place, it is near outer mission and it is in the cheap price range']","beijing restaurant is a nice place, it is near outer mission and it is in the cheap price range"
+"['beijing restaurant is near outer mission, and offers cheap price -s', 'beijing restaurant is a nice place, it is near outer mission and it is in the cheap price range']",beijing restaurant is a cheap restaurant near outer mission
+"['red door cafe is good for brunch and does not allow kid -s', 'red door cafe is a nice place, where no child -s are allowed and it is good for brunch']","red door cafe is a nice place, where no child -s are allowed and it is good for brunch"
+"['i would recommend hakkasan, as they serve cantonese food, allow child -s, and in the financial district', 'hakkasan is a nice place, it is in the area of financial district and it serves cantonese food']","hakkasan is a nice place, it is in the area of financial district and it serves cantonese food"
+"['the address for espetus churrascaria is 1686 market street', 'espetus churrascaria is a nice place their address is 1686 market street']",espetus churrascaria is located at 1686 market street
+"['the phone number for espetus churrascaria is 4155528792', 'espetus churrascaria is a nice place their phone number is 4155528792']","the phone number is 4155528792, espetus churrascaria."
+"['the restaurant espetus churrascaria is in hayes valley', 'espetus churrascaria is a nice place, it is in the area of hayes valley and it is in the area of hayes valley']",espetus churrascaria is a nice place it is in the area of hayes valley
+"['oyaji restaurant is in the cheap price range and does not allow child -s', 'oyaji restaurant is a nice place, it is in the cheap price range and where no child -s are allowed']",oyaji restaurant is a cheap restaurant that does not allow child -s
+"['red door cafe is in the cheap price range and does not allow child -s', 'red door cafe is a nice place, it is in the cheap price range and where no child -s are allowed']","red door cafe is a nice place, it is in the cheap price range and where no child -s are allowed"
+"['chows is located at 215 church street and the phone number is 4155522469', 'chow is a nice place, their address is 215 church street and their phone number is 4155522469']",the restaurant chow is located at 215 church street and the phone number is 4155522469
+"['there are 3 restaurant -s in the pacific heights area', 'there are 3 restaurant -s in the area of pacific heights']",there are 3 restaurant -s in the pacific heights area
+"['assab eritrean restaurant meal -s cost between 7 and 11 euro', 'assab eritrean restaurant is a nice place their price -s are between 7 and 11 euro']",assab eritrean restaurant is a nice place their price -s are between 7 and 11 euro
+"['arabian nights restaurant is in the hayes valley or noma area', 'arabian nights restaurant is a nice place, it is in the area of hayes valley and it is in the area of noma']",iriday nights restaurant is in hayes valley or noma
+"['the mochica serves peruvian food for dinner', 'mochica is a nice place, it serves peruvian food and it is good for dinner']","mochica is a nice place, it serves peruvian food and it is good for dinner"
+"['butterfly is an expensive vietnamese restaurant', 'butterfly is a nice place, it is in the expensive price range and it serves vietnamese food']","butterfly is a nice place, it is in the expensive price range and it serves vietnamese food"
+"['thai time restaurant is in hayes valley or inner richmond', 'thai time restaurant is a nice place, it is in the area of hayes valley and it is in the area of inner richmond']","thai time restaurant is a nice place, it is in the area of hayes valley and it is in the area of inner richmond"
+"['darbar restaurant has a cheap price range and is near nob hill', 'darbar restaurant is a nice place, it is in the cheap price range and it is near nob hill']",the darbar restaurant is in nob hill and has a cheap price range
+"['the big 4 restaurant is near nob hill and moderate -ly priced', 'the big 4 restaurant is a nice place, it is near nob hill and it is in the moderate price range']","the big 4 restaurant is a nice place, it is near nob hill and it is in the moderate price range"
+"['mochica is a good restaurant that serves peruvian food, especially for dinner', 'mochica is a nice place, it serves peruvian food and it is good for dinner']","mochica is a nice place, it serves peruvian food and it is good for dinner"
+"['fresca is a good restaurant for dinner that serves peruvian food', 'fresca is a nice place, it serves peruvian food and it is good for dinner']",fresca serves peruvian food for dinner
+"['marlowe serves dinner in the mission bay area', 'marlowe is a nice place, it is good for dinner and it is in the area of mission bay']","marlowe is a nice place, it is good for dinner and it is in the area of mission bay"
+"['0 restaurant -s in lower pacific heights are good for brunch', 'i am sorry but there is no place, in the area of lower pacific heights and good for brunch']","sorry, there is no place, in the area of lower pacific heights, good for brunch and in the area of lower pacific heights"
+"['little nepal is of moderate price and serves himalayan food', 'little nepal is a nice place, it is in the moderate price range and it serves himalayan food']","little nepal is a nice place, it is in the moderate price range and it serves halamya food"
+"['little delhi serves indian food and is good for dinner', 'little delhi is a nice place, it serves indian food and it is good for dinner']","little delhi serves indian food, is good for dinner and is located in the metro area"
+"['poc chuc is a nice restaurant that serves mexican food and allows kid -s', 'poc chuc is a nice place, it serves mexican food and where child -s are allowed']","poc chuc is a nice place, it serves mexican food and where child -s are allowed"
+"['red door cafe serves breakfast and does not allow kid -s', 'red door cafe is a nice place, where no child -s are allowed and it is good for breakfast']","red door cafe is a nice place, where no child -s are allowed and it is good for breakfast"
+"['house of nanking is a nice restaurant in the cheap price range that does not allow child -s', 'house of nanking is a nice place, where no child -s are allowed and it is in the cheap price range']",the house of nanking is cheap and does not allow child -s
+"['there are 38 restaurant -s that are good for lunch', 'there are 38 restaurant -s good for lunch']",there are 38 restaurant -s good for lunch
+"['i see 2 restaurant -s that serve brunch', 'there are 2 restaurant -s good for brunch']",there are 2 restaurant -s good for brunch
+"['fringale is located at 570 fourth street, the phone number is 4155430573', 'fringale is a nice place, their address is 570 fourth street and their phone number is 4155430573']","fringale is located at 570 fourth street, and is the phone number for the hotel 4155430573"
+"['there are no restaurant -s serving shanghainese food for breakfast', 'i am sorry but there is no place, good for breakfast and serving shanghainese food']","i am sorry but there is no place, good for breakfast, serving shanghainese food and in the area of no other than rugby"
+"['jasmine garden is an expensive restaurant that is good for lunch', 'jasmine garden is a nice place, it is in the expensive price range and it is good for lunch']",jasmine garden is an expensive restaurant that is good for lunch
+"[""amber india's phone number is 4157770500. their postcode is 94103"", 'amber india is a nice place, their phone number is 4157770500 and their postcode is 94103']","amber india is a nice place, their phone number is 4157770500 and their postcode is 94103"
+"['capital restaurant is cheap and good for lunch', 'capital restaurant is a nice place, it is in the cheap price range and it is good for lunch']","capital restaurant is a nice place, it is in the cheap price range and it is good for lunch"
+"['there is a place called aux delices restaurant that serves vietnamese food near russian hill', 'aux delices restaurant is a nice place, it serves vietnamese food and it is near russian hill']","aux delices restaurant is a nice place, it serves vietnamese food and it is near russian hill"
+"['taiwan restaurant is cheap and allows kid -s', 'taiwan restaurant is a nice place, it is in the cheap price range and where child -s are allowed']","taiwan restaurant is a nice place, it is in the cheap price range and where child -s are allowed"
+"['marlowe is good for dinner and serves brasseries food', 'marlowe is a nice place, it is good for dinner and it serves brasseries food']","marlowe is a nice place, it is good for dinner and it serves brasseries food"
+"[""benu's address is 22 hawthorne street. it is postcode is 94105"", 'benu is a nice place, their address is 22 hawthorne street and their postcode is 94105']",the address of benu is 22 hawthorne street 94105
+"[""assab eritrean restaurant's address is at 2845 geary blvd"", 'assab eritrean restaurant is a nice place their address is 2845 geary blvd']",assab eritrean restaurant is a nice place their address is 2845 geary blvd
+"['chez maman is in the area of hayes valley or victoria mews', 'chez maman is a nice place, it is in the area of hayes valley and it is in the area of victoria mews']","chez maman is a nice place, it is in the area of hayes valley and it is in the area of victoria mews"
+"['there is a nice restaurant called maverick in the hayes valley area that serves new american', 'maverick is a nice place, it is in the area of hayes valley and it serves new american food']","maverick is a nice place, it is in the area of hayes valley and it serves new american food"
+"['spruce is good for dinner and it is near presidio heights', 'spruce is a nice place, it is good for dinner and it is near presidio heights']","spruce is a nice place, it is good for dinner and it is near presidio heights"
+"['sotto mare is a cheap sea food restaurant', 'sotto mare is a nice place, it is in the cheap price range and it serves sea food']","sotto mare is a nice place, it is in the cheap price range and it serves sea food"
+"['dosa on valencia is near mission, phone number is 4156423672', 'dosa on valencia is a nice place, it is near mission and their phone number is 4156423672']","dosa on valencia is a nice place, it is near mission and their phone number is 4156423672"
+"['assab eritrean restaurant is on 2845 geary blvd', 'assab eritrean restaurant is a nice place their address is 2845 geary blvd']",assab eritrean restaurant is a nice place their address is 2845 geary blvd
+"['i have found 239 restaurant -s around if the area does not matter', 'there are 239 restaurant -s in all parts of town']",we have 239 restaurant -s if you do not care about the area
+"['there are 2 restaurant -s that are good for brunch', 'there are 2 restaurant -s good for brunch']",there are 2 restaurant -s good for brunch
+"['pad thai restaurant allows kid -s and is good for dinner', 'pad thai restaurant is a nice place, where child -s are allowed and it is good for dinner']","pad thai restaurant is a nice place, where child -s are allowed and it is good for dinner"
+"[""eiji's address is 317 sanchez street and the phone number is 4155588149"", 'eiji is a nice place, their address is 317 sanchez street and their phone number is 4155588149']","eiji is a nice place, their address is 317 sanchez street and their phone number is 4155588149"
+"['chez maman is located in hayes valley or victoria mews', 'chez maman is a nice place, it is in the area of hayes valley and it is in the area of victoria mews']",chez maman is in the hayes valley or victoria mews area
+"['i know of 2 restaurant -s it he golden gate park area', 'there are 2 restaurant -s in the area of golden gate park']",there are 2 restaurant -s in the golden gate park area
+"['there are 2 restaurant -s that are good for brunch', 'there are 2 restaurant -s good for brunch']",there are 2 restaurant -s good for brunch
+"['specchio ristorante does not allow kid -s and it is expensive', 'specchio ristorante is a nice place, where no child -s are allowed and it is in the expensive price range']",specchio ristorante is an expensive restaurant that does not allow child -s
+"['la ciccia is a moderate price restaurant in bernal heights', 'la ciccia is a nice place, it is in the area of bernal heights and it is in the moderate price range']",la ciccia is in the area of bernal heights and is moderate -ly priced
+"['shangri la vegetarian restaurant is near outer sunset and it serves chinese food', 'shangri la vegetarian restaurant is a nice place, it is near outer sunset and it serves chinese food']","shangri la vegetarian restaurant is a nice place, it is near outer sunset and it serves chinese food"
+"['zare at fly trap is a moderate -ly priced persian restaurant', 'zare at fly trap is a nice place, it is in the moderate price range and it serves persian food']","zare at fly trap is a nice place, it is in the moderate price range and it serves persian food"
+"['there are 0 shanghainese restaurant -s serving dinner', 'i am sorry but there is no place, good for dinner and serving shanghainese food']","i am sorry but there is no place, good for dinner, serving shanghainese food and in the area of inner city"
+"['aux delices restaurant serves vietnamese food near russian hill', 'aux delices restaurant is a nice place, it serves vietnamese food and it is near russian hill']","yes, there is a vietnamese restaurant near russian hill called aux delices restaurant"
+"['house of nanking is good for lunch and does not allow child -s', 'house of nanking is a nice place, it is good for lunch and where no child -s are allowed']",the house of nanking is good for lunch and does not allow child -s
+"['franchino is located at 347 columbus avenue and costs around 22 euro', 'franchino is a nice place, their address is 347 columbus avenue and their price -s are 22 euro']",franchino is located at 347 columbus avenue and costs 22 euro
+"['the red door cafe serves brunch and the price range is cheap', 'red door cafe is a nice place, it is in the cheap price range and it is good for brunch']","red door cafe is a nice place, it is in the cheap price range and it is good for brunch"
+"['the phone number to helmand palace is 4153450072 and the postcode is 94109', 'helmand palace is a nice place, their phone number is 4153450072 and their postcode is 94109']",the phone number of the helmand palace is 4153450072 and the postcode is 94109
+"['franciscan crab restaurant is an expensive restaurant that allows child -s', 'franciscan crab restaurant is a nice place, it is in the expensive price range and where child -s are allowed']",franciscan crab restaurant is an expensive restaurant that allows kid -s
+"['minami restaurant is located on 1900 clement street and their phone number is 4153875913', 'minami restaurant is a nice place, their address is 1900 clement street and their phone number is 4153875913']","minami restaurant is located at 1900 clement street, phone number 4153875913"
+"['spruce is located at 3640 sacramento street and their phone number is 4159315100', 'spruce is a nice place, their address is 3640 sacramento street and their phone number is 4159315100']",the address for the pine home is 3640 sacramento street. the phone number is 4159315100
+"['mangia tutti ristorante is in financial district or hayes valley', 'mangia tutti ristorante is a nice place, it is in the area of financial district and it is in the area of hayes valley']","mangia tutti ristorante is a nice place, it is in the area of financial district and it is in the area of hayes valley"
+"['there are no moderate -ly priced chinese restaurant -s near chinatown', 'i am sorry but there is no place, near chinatown, in the moderate price range and serving chinese food']","there is no place, serving chinese food, in the moderate price range and near chinatown"
+"['thanh long is located at 4101 judah street. the postcode is 94122', 'thanh long is a nice place, their address is 4101 judah street and their postcode is 94122']",the address for Thanh long is 4101 judah street 94122
+"['the restaurant burma superstar is near inner richmond and is priced between 15 and 22 euro', 'burma superstar is a nice place, it is near inner richmond and their price -s are between 15 and 22 euro']",burma superstar is on inner richmond and costs between 15 and 22 euro
+"['lucky creation restaurant is a good vegetarian restaurant in cheap price range', 'lucky creation restaurant is a nice place, it is in the cheap price range and it serves vegetarian food']","lucky creation restaurant is a nice place, it is in the cheap price range and it serves vegetarian food"
+"['the red door cafe is cheap. their phone number is 4152828283', 'red door cafe is a nice place, it is in the cheap price range and their phone number is 4152828283']","red door cafe is a nice place, it is in the cheap price range and their phone number is 4152828283"
+"['chez maman serves creperies and is good for dinner', 'chez maman is a nice place, it serves creperies food and it is good for dinner']",chez maman serves creperies food for dinner
+"['the franciscan crab restaurant is in the expensive price range that allows child -s', 'franciscan crab restaurant is a nice place, it is in the expensive price range and where child -s are allowed']","franciscan crab restaurant is a nice place, it is in the expensive price range and where child -s are allowed"
+"['there are 229 restaurant -s do not have any policy about child -s', 'there are 229 restaurant -s if you do not care whether child -s are allowed']",229 is a restaurant where no child -s are allowed
+"[""sotto mare's phone number is 4153983181 and the postcode is 94133"", 'sotto mare is a nice place, their phone number is 4153983181 and their postcode is 94133']","sure, the phone number is 4153983181 and the postcode is 94133"
+"['lucky creation restaurant has cheap vegetarian food', 'lucky creation restaurant is a nice place, it is in the cheap price range and it serves vegetarian food']","lucky creation restaurant is a nice place, it is in the cheap price range and it serves vegetarian food"
+"['you can go to dosa on valencia also providing gluten free food but with moderate price -s', 'dosa on valencia is a nice place, it is in the moderate price range and it serves gluten free food']","dosa on valencia is a nice place, it is in the moderate price range and it serves gluten free food"
+"['i have found muguboka restaurant in hayes valley that serves korean food', 'muguboka restaurant is a nice place, it is in the area of hayes valley and it serves korean food']","mugoka restaurant is a nice place, it is in the area of hayes valley and it serves korean food"
+"['the old skool cafe offers soul food for dinner -s', 'old skool cafe is a nice place, it serves soul food food and it is good for dinner']","old skool cafe is a nice place, it serves soul food and it is good for dinner"
+"['the sushi bistro is an cheap restaurant that does not allow child -s', 'sushi bistro is a nice place, it is in the cheap price range and where no child -s are allowed']","sushi bistro is a nice place, it is in the cheap price range and where no child -s are allowed"
+"['jasmine garden is at 708 1fourth street and the phone number is 4158612682', 'jasmine garden is a nice place, their address is 708 1fourth street and their phone number is 4158612682']","jasmine garden is a nice place, their address is 708 1fourth street and their phone number is 4158612682"
+"['there are 0 restaurant -s near inner richmond that serve thai and do not allow child -s', 'i am sorry but there is no place, near inner richmond, where no child -s are allowed and serving thai food']","i am sorry but there is no place, near inner richmond, where no child -s are allowed"
+"['franciscan crab restaurant is an expensive restaurant that allows child -s', 'franciscan crab restaurant is a nice place, it is in the expensive price range and where child -s are allowed']",franciscan crab restaurant is an expensive restaurant that allows kid -s
+"['red door cafe is cheap and good for brunch', 'red door cafe is a nice place, it is in the cheap price range and it is good for brunch']","red door cafe is a nice place, it is in the cheap price range and it is good for brunch"
+"['there is another vegetarian restaurant nearby called lucky creation restaurant and it is fairly cheap', 'lucky creation restaurant is a nice place, it is in the cheap price range and it serves vegetarian food']","lucky creation restaurant is a nice place, it is in the cheap price range and it serves vegetarian food"
+"['alborz persian cuisine serving good persian food is a moderate priced restaurant', 'alborz persian cuisine is a nice place, it is in the moderate price range and it serves persian food']",alborz persian cuisine is a moderate -ly priced persian restaurant
+"['dosa on fillmore is an expensive restaurant near lower pacific heights', 'dosa on fillmore is a nice place, it is in the expensive price range and it is near lower pacific heights']",dosa on fillmore is an expensive restaurant near lower pacific heights
+"['dosa on fillmore is an expensive restaurant -s near lower pacific heights', 'dosa on fillmore is a nice place, it is in the expensive price range and it is near lower pacific heights']","dosa on fillmore is a nice place, it is in the expensive price range and it is near lower pacific heights"
+"['there are 239 restaurant -s that are great for any meal', 'there are 239 restaurant -s if you do not care which meal it is good for']",there are 239 restaurant -s if you do not care which meal it is good for
+"['there are 239 restaurant -s that are great for any meal', 'there are 239 restaurant -s if you do not care which meal it is good for']",there are 239 restaurant -s if you do not care whether it is good for all meal -s
+"['alborz persian cuisine is a persian restaurant that is suitable for dinner', 'alborz persian cuisine is a nice place, it serves persian food and it is good for dinner']","alborz persian cuisine is a nice place, it serves persian food and it is good for dinner"
+"['i have found 239 restaurant -s in various price range -s', 'there are 239 restaurant -s if you do not care about the price range']",239 is a restaurant that is available if you do not care about the price range
+"['bund shanghai restaurant is the only place serving shanghainese food', 'i am sorry but there is no place other than bund shanghai restaurant serving shanghainese food']",bund shanghai restaurant is a nice place it serves shanghainese food
+"['mangia tutti ristorante is in financial district and allows kid -s', 'mangia tutti ristorante is a nice place, it is in the area of financial district and where child -s are allowed']","mangia tutti ristorante is a nice place, it is in the area of financial district and where child -s are allowed"
+"['the crustacean restaurant is expensive and is good for dinner', 'crustacean restaurant is a nice place, it is in the expensive price range and it is good for dinner']",crustacean restaurant is expensive and it is good for dinner
+"['dong baek restaurant is moderate -ly priced and good for dinner', 'dong baek restaurant is a nice place, it is in the moderate price range and it is good for dinner']","dong baek restaurant is a nice place, it is in the moderate price range and it is good for dinner"
+"['the address for taiwan restaurant is 445 clement street. the phone number is 4153871789', 'taiwan restaurant is a nice place, their address is 445 clement street and their phone number is 4153871789']","taiwan restaurant is a nice place, their address is 445 clement street and their phone number is 4153871789"
+"['the seven hills is located at 1550 hyde street their phone number is 4157751550', 'seven hills is a nice place, their address is 1550 hyde street and their phone number is 4157751550']","seven hills is a nice place, their address is 1550 hyde street and their phone number is 4157751550"
+"['there are 239 restaurant -s available in any price range', 'there are 239 restaurant -s if you do not care about the price range']",There are 239 restaurant -s if you do not care about the price range
+"['benu has an expensive price range. it is close to the financial district and serves asian food', 'benu is a nice place, it is near financial district, it serves asian food and it is in the expensive price range']","benu is a nice place, it is in the expensive price range, it serves asian food and it is near financial district"
+"['the address for original us restaurant is 515 columbus avenue, and the phone number is 4153975200', 'original us restaurant is a nice place, their address is 515 columbus avenue and their phone number is 4153975200']","the original us restaurant is located at 515 columbus avenue, its phone number is 4153975200"
+"['la traviata is on 2854 mission street, number is 4152820500', 'la traviata is a nice place, their address is 2854 mission street and their phone number is 4152820500']",la traviata is located at 2854 mission street and the phone number is 4152820500
+"['the address for chenery park is 683 chenery street, the phone number is 4153378537', 'chenery park is a nice place, their address is 683 chenery street and their phone number is 4153378537']","chenery park is a nice place, their address is 653 chenery street and their phone number is 4153378537"
+"['dong baek restaurant is moderate -ly priced and good for dinner', 'dong baek restaurant is a nice place, it is in the moderate price range and it is good for dinner']",there is a moderate -ly priced dong baek restaurant in the area of lobster king
+"['the postcode for sushi bistro is 94118 and their phone number is 4159337100', 'sushi bistro is a nice place, their phone number is 4159337100 and their postcode is 94118']",sure. the phone number for sushi bistro is 4159337100 and the postcode is 94118
+"['pad thai restaurant has cheap price -s and the phone number is 4152854210', 'pad thai restaurant is a nice place, it is in the cheap price range and their phone number is 4152854210']","pad thai restaurant is a nice place, it is in the cheap price range and their phone number is 4152854210"
+"['source is a cheap pizza place that allows child -s', 'source is a nice place, it serves pizza food, where child -s are allowed and it is in the cheap price range']","source is a nice place, it serves pizza food, where child -s are allowed and it is in the cheap price range"
+"['there are 239 restaurant -s that are good for any meal', 'there are 239 restaurant -s if you do not care which meal it is good for']",there are 239 restaurant -s if you do not care whether it is good for dinner
+"['there are 239 restaurant -s available serving any meal', 'there are 239 restaurant -s if you do not care which meal it is good for']",there are 239 restaurant -s if you do not care about the meal
+"['there are 239 good restaurant -s for any meal', 'there are 239 restaurant -s if you do not care which meal it is good for']",there are 239 restaurant -s if you do not care which meal it is good for
+"['there are 239 good restaurant -s for any meal', 'there are 239 restaurant -s if you do not care which meal it is good for']",there are 239 restaurant -s if you do not care whether it is good for dinner
+"['kappa japanese restaurant is the lower pacific heights area does not allow kid -s', 'kappa japanese restaurant is a nice place, it is in the area of lower pacific heights and where no child -s are allowed']","kappa japanese restaurant is a nice place, it is in the area of lower pacific heights, where no child -s are allowed and it is near lower pacific heights"
+"['arabian nights restaurant serves arabian and is good for dinner', 'arabian nights restaurant is a nice place, it serves arabian food and it is good for dinner']","arabian nights restaurant is a nice place, it serves arabian food and it is good for dinner"
+"['there is 239 good restaurant -s if you do not care about the price', 'there are 239 restaurant -s if you do not care about the price range']",there are 239 restaurant -s if you do not care about the price range
+"['there are 239 restaurant -s which include all price range -s', 'there are 239 restaurant -s if you do not care about the price range']",there are 239 restaurant -s if you do not care about the price range
+"['there are 239 restaurant -s which include all price range -s', 'there are 239 restaurant -s if you do not care about the price range']",there are 239 restaurant -s if you do not care about the price range
+"['there are 239 restaurant -s which include all price range -s', 'there are 239 restaurant -s if you do not care about the price range']",there are 239 restaurant -s if you do not care about the price range
+"['there are 239 restaurant -s which include all price range -s', 'there are 239 restaurant -s if you do not care about the price range']",there are 239 restaurant -s if you do not care about the price range
+"['there are 239 restaurant -s good for any meal', 'there are 239 restaurant -s if you do not care which meal it is good for']",there are 239 restaurant -s if you do not care whether it is good for lunch
+"['la mediterranee near pacific heights good for lunch', 'la mediterranee is a nice place, it is near pacific heights and it is good for lunch']",la mediterranee is near pacific heights and is good for lunch
+"['stroganoff restaurant is cheap and near fishermans wharf', 'stroganoff restaurant is a nice place, it is in the cheap price range and it is near fishermans wharf']",stroganoff restaurant is located near fishermans wharf and has a cheap price range
+"['fresca serves tapas, is moderate -ly priced and does not allow child -s', 'fresca is a nice place, where no child -s are allowed, it serves tapas food and it is in the moderate price range']","fresca is a nice place, where no child -s are allowed, it serves tapas food and it is in the moderate price range"
+"['hong kong clay pot restaurant is cheap and allows kid -s', 'hong kong clay pot restaurant is a nice place, it is in the cheap price range and where child -s are allowed']","hong kong clay pot restaurant is a nice place, it is in the cheap price range and where child -s are allowed"
+"['restaurant ducroix serves french food and is good for lunch', 'restaurant ducroix is a nice place, it serves french food and it is good for lunch']","restaurant ducroix serves french food, is good for lunch and is located in the metro area"
+"['i am sorry i did not find any restaurant -s near inner richmond and good for lunch with kid -s not allowed', 'i am sorry but there is no place, good for lunch, where no child -s are allowed and near inner richmond']","there are 0 restaurant -s near inner richmond, where no child -s are allowed and good for lunch"
+"['shangri la vegetarian restaurant is a cheap vegetarian restaurant', 'shangri la vegetarian restaurant is a nice place, it is in the cheap price range and it serves vegetarian food']","shangri la vegetarian restaurant is a nice place, it is in the cheap price range and it serves vegetarian food"
+"['there are no expensive restaurant -s that allow child -s near the embarcadero', 'i am sorry but there is no place, where child -s are allowed, in the expensive price range and in the area of embarcadero']","embarcadero is a nice place, where child -s are allowed, it is in the expensive price range and it is in the area of embarcadero"
+"['there is a nice restaurant named fresca that serves peruvian food near the pacific heights area that does not allow kid -s', 'fresca is a nice place, it is in the area of pacific heights, where no child -s are allowed and it serves peruvian food']",fresca serves peruvian food and is in the pacific heights area but does not allow kid -s
+"['ristorante parma is in the cheap price range and it is near marina cow hollow', 'ristorante parma is a nice place, it is in the cheap price range and it is near marina cow hollow']","ristorante parma is a nice place, it is in the cheap price range and it is near marina cow hollow"
+"['there is a nice restaurant called chow near castro, which serves comfort food and is good for dinner', 'chow is a nice place, it is good for dinner, it is near castro and it serves comfort food']","chow is a nice place, it is good for dinner, it is near castro and it serves comfort food"
+"['orexi is a new american restaurant in the moderate price range that allows kid -s', 'orexi is a nice place, where child -s are allowed, it serves new american food and it is in the moderate price range']","orexi has a moderate price range, allows child -s and serves new american food"
+"['shangri la vegetarian restaurant has cheap vegetarian food', 'shangri la vegetarian restaurant is a nice place, it is in the cheap price range and it serves vegetarian food']",shangri la vegetarian restaurant offers vegetarian food in the cheap price range
+"['udupi palace is good for dinner and serves indpak or indian food', 'udupi palace is a nice place, it serves indpak food, it serves indian food and it is good for dinner']","udupi palace is a nice place, it is good for dinner, it serves indpak food and it is good for dinner"
+"['singapore malaysian restaurant is in the cheap price range serving malaysian', 'singapore malaysian restaurant is a nice place, it is in the cheap price range and it serves malaysian food']",the singapore malaysian restaurant is cheap and serves malaysian food
+"['lime tree southeast asian kitchen is a malaysian restaurant that is good for lunch', 'lime tree southeast asian kitchen is a nice place, it is good for lunch and it serves malaysian food']",the lime tree southeast asian kitchen is good for lunch and serves malaysian food
+"['pera is near potrero hill, allows kid -s, and is moderate -ly priced', 'pera is a nice place, where child -s are allowed, it is in the moderate price range and it is near potrero hill']","pera is a nice place, where child -s are allowed, it is in the moderate price range and it is near potrero hill"
+"['canto do brasil restaurant serves cheap brazilian food', 'canto do brasil restaurant is a nice place, it is in the cheap price range and it serves brazilian food']","canto do brasil restaurant is a nice place, it is in the cheap price range and it serves brazilian food"
+"['there are 2 restaurant -s that serve pizza and allow kid -s', 'there are 2 restaurant -s serving pizza food and where child -s are allowed']",there are 2 restaurant -s where child -s are allowed and serving pizzas
+"['the address to borobudur restaurant is 700 post street and their number is 4157751512', 'borobudur restaurant is a nice place, their address is 700 post street and their phone number is 4157751512']",borobudur restaurant is located at 700 post street. phone number is 4157751512
+"['betelnut is an expensive restaurant that does not allow kid -s in the cow hollow area', 'betelnut is a nice place, where no child -s are allowed, it is in the expensive price range and it is in the area of cow hollow']","betelnut is a nice place, where no child -s are allowed, it is in the expensive price range and it is in the area of cow hollow"
+"['address of restaurant la ciccia, 291 30th street. price range between 15 and 22 euro', 'la ciccia is a nice place, their address is 291 30th street and their price -s are between 15 and 22 euro']","la ciccia is a nice place, their address is 291 30th street and their price -s are between 15 and 22 euro"
+"['eiji is a nice restaurant in the mastro area that allows child -s and is good for dinner', 'eiji is a nice place, where no child -s are allowed, it is good for dinner and it is in the area of mastro']","eiji is a nice place, where no child -s are allowed, it is good for dinner and it is in the area of mastro"
+"['the phone number of canteen is 4159288870 and the price for meal -s range between 23 and 29 euro', 'canteen is a nice place, their price -s are between 23 and 29 euro and their phone number is 4159288870']","canteen is a nice place, their price -s are between 23 and 29 euro and their phone number is 4159288870"
+"['gracias madre is a cheap place in mission dolores', 'gracias madre is a nice place, it is in the area of mission dolores and it is in the cheap price range']",gracias madre is located in mission dolores and has a cheap price range
+"['there is another vegetarian restaurant nearby called shangri la vegetarian restaurant and it is also cheap', 'shangri la vegetarian restaurant is a nice place, it is in the cheap price range and it serves vegetarian food']","shangri la vegetarian restaurant is a nice place, it is in the cheap price range and it serves vegetarian food"
+"['arabian nights restaurant is located at 2345 mission street and can be reached by phone at 4156481444', 'arabian nights restaurant is a nice place, their address is 2345 mission street and their phone number is 4156481444']","arabian nights restaurant is a nice place, their address is 2345 mission street and their phone number is 4156481444"
+"['the phone number for canto do brasil restaurant is 4156268727, its postcode is 94102', 'canto do brasil restaurant is a nice place, their phone number is 4156268727 and their postcode is 94102']","canto do brasil restaurant is a nice place, their phone number is 4156268727 and their postcode is 94102"
+"['i have a restaurant for you. it is named chenery park, it is close to the glen park area, child -s are allowed and it is moderate -ly priced', 'chenery park is a nice place, where child -s are allowed, it is in the moderate price range and it is near glen park']","chenery park is a nice place, where child -s are allowed, it is in the moderate price range and it is near glen park"
+"['manna is in hayes valley or inset. it is located at 845 irving street', 'manna is a nice place, it is in the area of inset, their address is 845 irving street and it is in the area of hayes valley']","the address to manna is 845 irving street, hayes valley or inset"
+"['there is zarzuela that has a moderate price range, serves basque food and does not allow kid -s', 'zarzuela is a nice place, it serves basque food, where no child -s are allowed and it is in the moderate price range']","zarzuela is a nice place, it serves basque food, where no child -s are allowed and it is in the moderate price range"
+"['little nepal is a moderate -ly priced himalayan food restaurant that allows kid -s', 'little nepal is a nice place, it serves himalayan food, where child -s are allowed and it is in the moderate price range']","little nepal is a nice place, where child -s are allowed, it serves hialayan food and it is in the moderate price range"
+"['red door cafe is near hayes valley or cathedral hill and their number is 4152828283', 'red door cafe is a nice place, it is in the area of cathedral hill, their phone number is 4152828283 and it is in the area of hayes valley']","red door cafe is located in hayes valley or cathedral hill, its phone number is 4152828283"
+"['darbar restaurant serves good pakistani food for lunch that allows child -s', 'darbar restaurant is a nice place, it serves pakistani food, it is good for lunch and where child -s are allowed']","darbar restaurant is a nice place, it serves pakistani food, it is good for lunch and where child -s are allowed"
+"['there are 77 restaurant -s with a moderate price range that do not allow kid -s', 'there are 77 restaurant -s where no child -s are allowed and in the moderate price range']",77 restaurant -s are moderate -ly priced and do not allow kid -s
+"['there are 77 restaurant -s that have a moderate price range and do not allow kid -s', 'there are 77 restaurant -s where no child -s are allowed and in the moderate price range']",77 is a nice restaurant that is moderate -ly priced and does not allow child -s
+"['zarzuela serves basque food, is in the moderate price range and does not allow child -s', 'zarzuela is a nice place, it serves basque food, where no child -s are allowed and it is in the moderate price range']",zarzuela has a moderate price range and serves basque food and does not allow kid -s
+"['there are 4 restaurant -s that are expensive and allow child -s', 'there are 4 restaurant -s where child -s are allowed and in the expensive price range']",there are 4 restaurant -s where child -s are allowed and in the expensive price range
+"['the red door cafe has 2 branches, in hayes valley or cathedral hill. their phone number is 4152828283. enjoy', 'red door cafe is a nice place, it is in the area of cathedral hill, their phone number is 4152828283 and it is in the area of hayes valley']",red door cafe is in hayes valley or cathedral hill and its phone number is 4152828283
+"['i found 2 restaurant -s that do not allow kid -s in the pacific heights area', 'there are 2 restaurant -s where no child -s are allowed and in the area of pacific heights']",there are 2 restaurant -s where no child -s are allowed and in the area of pacific heights
+"['there are 2 restaurant -s that serve chinese and are expensive -ly priced', 'there are 2 restaurant -s serving chinese food and in the expensive price range']",there are 2 restaurant -s serving chinese food in the expensive price range
+"['the restaurant mission chinese food serves chinese, is expensive -ly priced and does not allow child -s', 'mission chinese food is a nice place, it serves chinese food, it is in the expensive price range and where no child -s are allowed']","mission chinese food is a nice place, it serves chinese food, it is in the expensive price range and where no child -s are allowed"
+"['the address for red door cafe is 1608 bush street. it is in the hayes valley or cathedral hill area', 'red door cafe is a nice place, it is in the area of cathedral hill, their address is 1608 bush street and it is in the area of hayes valley']","red door cafe is located in hayes valley or cathedral hill, address is 1608 bush street"
+"['the aperto restaurant is moderate -ly priced, is near potrero hill, and allows kid -s', 'aperto restaurant is a nice place, it is in the moderate price range, it is near potrero hill and where child -s are allowed']","aperto restaurant is a nice place, it is in the moderate price range, it is near Potrero hill and where child -s are allowed"
+"['the address for canto do brasil restaurant s 41 franklin street, in the hayes valley area', 'canto do brasil restaurant is a nice place, it is in the area of hayes valley, their address is 41 franklin street and it is in the area of hayes valley']","canto do brasil restaurant is a nice place, it is in the area of hayes valley and their address is 41 franklin street"
+"['there is zarzuela that has a moderate price range, serves basque food and does not allow kid -s', 'zarzuela is a nice place, it serves basque food, where no child -s are allowed and it is in the moderate price range']",zarzuela has moderate prices and does not allow child -s. It serves basque food
+"['jasmine garden is an expensive vietnamese restaurant that allows kid -s', 'jasmine garden is a nice place, it is in the expensive price range, it serves vietnamese food and where child -s are allowed']","jasmine garden is a nice place, it serves vietnamese food, it is in the expensive price range and where child -s are allowed"
+"['the marlowe is in the hayes valley or mission bay area. the phone number is 4159745599', 'marlowe is a nice place, it is in the area of mission bay, their phone number is 4159745599 and it is in the area of hayes valley']",marlowe is in the hayes valley or mission bay area and its phone number is 4159745599
+"['kiss seafood is located in little osaka that is good for dinner. childe-s are not admitted', 'kiss seafood is a nice place, where no child -s are allowed, it is good for dinner and it is in the area of little osaka']","kiss seafood is a nice place, where no child -s are allowed, it is good for dinner and it is in the area of little osaka"
+"['i found 4 expensive restaurant -s that allow child -s', 'there are 4 restaurant -s where child -s are allowed and in the expensive price range']",there are 4 restaurant -s where child -s are allowed and in the expensive price range
+"['i have found 3 other restaurant -s that serve mexican food and allow kid -s', 'there are 3 restaurant -s serving mexican food and where child -s are allowed']",there are 3 restaurant -s where child -s are allowed and serving mexican food
+"['the restaurant i recommend is fresca. it is moderate -ly priced, does not allow kid -s, and is near pacific heights', 'fresca is a nice place, it is in the moderate price range, it is near pacific heights and where no child -s are allowed']","fresca is a nice place, it is in the moderate price range, it is near pacific heights and where no child -s are allowed"
+"[""la mediterranee's address is 2210 fillmore street and phone is 4159212956"", 'la mediterranee is a nice place, their address is 2210 fillmore street and their phone number is 4159212956']","la mediterranee is a nice place, their address is 2210 fillmore street and their phone number is 4159212956"
+"['piperade is in the area of hayes valley or telegraph hill. its address is 1015 battery street', 'piperade is a nice place, it is in the area of telegraph hill, their address is 1015 battery street and it is in the area of hayes valley']","piperade is a nice place, it is in the address of 1015 battery street, it is in the area of hayes valley and their address is 1015 battery st"
+"['red door cafe is in the area of cathedral hill and serves breakfast but does not allow kid -s', 'red door cafe is a nice place, it is in the area of cathedral hill, where no child -s are allowed and it is good for breakfast']","red door cafe is a nice place, it is in the area of cathedral hill, where no child -s are allowed and it is good for breakfast"
+"['there are no other restaurant -s besides the red door cafe that serve brunch in your cheap price range', 'i am sorry but there is no place other than red door cafe in the cheap price range and good for brunch']","red door cafe is a nice place, it is in the cheap price range and it is good for brunch"
+"['i apologize, the red door cafe is the only available restaurant that serves brunch in your cheap price range', 'i am sorry but there is no place other than red door cafe in the cheap price range and good for brunch']","red door cafe is a nice place, it is in the cheap price range and it is good for brunch"
+"['the darbar restaurant is located in hayes valley or lower nob hill their phone number is 4153591236', 'darbar restaurant is a nice place, it is in the area of lower nob hill, their phone number is 4153591236 and it is in the area of hayes valley']","darbar restaurant is a nice place, it is in the area of lower nob hill, their phone number is 4153591236, it is in the area of hayes valley and it is in the area of hayes valley"
+"['there are 3 restaurant -s near mission bay that are good for dinner', 'there are 3 restaurant -s good for dinner and near mission bay']",there are 3 restaurant -s good for dinner and near mission bay
+"['la briciola is near mission bay, allows child -s and is a good for dinner', 'la briciola is a nice place, it is near mission bay, it is good for dinner and where no child -s are allowed']",la briciola is near mission bay and serves dinner. it does not allow child -s and is good for dinner
+"['la briciola is located in the hayes valley or financial district south and the address is 489 third street', 'la briciola is a nice place, it is in the area of financial district south, their address is 489 third street and it is in the area of hayes valley']","la briciola is a nice place, their address is 589 third street, it is in the area of hayes valley and it is in the area of financial district south"
+"['sushi bistro is a sushi or japanese restaurant. the phone number is 4159337100', 'sushi bistro is a nice place, it serves japanese food, their phone number is 4159337100 and it serves sushi food']",sushi bistro serves sushi or japanese food and their phone number is 4159337100
+"['burgers or creperies are served at chez maman which is located at 1453 18th street', 'chez maman is a nice place, it serves creperies food, their address is 1453 18th street and it serves burgers food']","chez maman serves burgers or creperies food, their address is 1453 18th street"
+"['there are 89 restaurant -s that allow child -s for dinner', 'there are 89 restaurant -s good for dinner and where child -s are allowed']",89 is a nice restaurant good for dinner and where child -s are allowed
+"['old jerusalem restaurant offers middle eastern food for dinner and allows child -s', 'old jerusalem restaurant is a nice place, it is good for dinner, where child -s are allowed and it serves middle eastern food']","old jerusalem restaurant serves middle eastern food, allows kid -s and is good for dinner"
+"['the thanh long is a moderate -ly priced restaurant near outer sunset that is a good restaurant for dinner', 'thanh long is a nice place, it is near outer sunset, it is good for dinner and it is in the moderate price range']",the more I can tell you is tha ash long and is near outer sunset and is good for dinner
+"['assab eritrean restaurant is a cheap restaurant near laurel heights', 'assab eritrean restaurant is a nice place, it is in the cheap price range and it is near laurel heights']",the assab eritrean restaurant is in laurel heights and the price range is cheap
+"['fresca is in the pacific heights or hayes valley area. the address is 2114 fillmore street', 'fresca is a nice place, it is in the area of hayes valley, their address is 2114 fillmore street and it is in the area of pacific heights']","fresca is in pacific heights or hayes valley, the address is 2114 fillmore st"
+"['there are 54 cheap restaurant -s where kid -s are allowed', 'there are 54 restaurant -s where child -s are allowed and in the cheap price range']",54 restaurant -s are cheap and allow child -s
+"['yes, espetus churrascaria serves brazilian food for dinner', 'espetus churrascaria is a nice place, it serves brazilian food and it is good for dinner']","espetus churrascaria is a nice place, it serves brazilian food and it is good for dinner"
+"['sanjalisco is in the hayes valley or cathedral hill and the phone number is 4156488383', 'sanjalisco is a nice place, it is in the area of cathedral hill, their phone number is 4156488383 and it is in the area of hayes valley']","sanjalisco is in hayes valley or cathedral hill, its phone number is 4156488383"
+"['the franciscan crab restaurant price range is between 29 and 44 euro and their phone number is 4153627733', 'franciscan crab restaurant is a nice place, their price -s are between 29 and 44 euro and their phone number is 4153627733']","franciscan crab restaurant is a nice place, their price -s are between 29 and 44 euro and their phone number is 4153627733"
+"['la traviata allows kid -s and is good for dinner on mission district', 'la traviata is a nice place, it is good for dinner, it is in the area of mission district and where child -s are allowed']","la traviata is a nice place, it is good for dinner, it is in the area of mission district and where child -s are allowed"
+"['you could try the assab eritrean restaurant which is cheap and near laurel heights', 'assab eritrean restaurant is a nice place, it is near laurel heights and it is in the cheap price range']",the assab eritrean restaurant is located near laurel heights and has cheap prices
+"['the mochica is located in the hayes valley or financial district south area. their phone number is 4152780480', 'mochica is a nice place, it is in the area of financial district south, their phone number is 4152780480 and it is in the area of hayes valley']","mochica is a nice place, it is in the area of financial district south, their phone number is 4152780480, it is in the area of hayes valley and it is in the area of hayes valley"
+"['in franciscan crab restaurant price -s range between between 29 and 44 euro and the phone number is 4153627733', 'franciscan crab restaurant is a nice place, their price -s are between 29 and 44 euro and their phone number is 4153627733']","franciscan crab restaurant is a nice place, their price -s are between 29 and 44 euro and their phone number is 4153627733"
+"['lucky creation restaurant is in hayes valley or chinatown. they are phone number is 4159890818', 'lucky creation restaurant is a nice place, it is in the area of chinatown, their phone number is 4159890818 and it is in the area of hayes valley']",the lucky creation restaurant is in hayes valley or chinatown and the phone number is 4159890818
+"['there are 89 restaurant -s that allow kid -s and are good for dinner', 'there are 89 restaurant -s good for dinner and where child -s are allowed']",89 is a nice restaurant good for dinner that allows kid -s
+"['there are 2 restaurant -s that serve good peruvian food for dinner', 'there are 2 restaurant -s good for dinner and serving peruvian food']",there are 2 restaurant -s good for dinner serving peruvian food
+"['marnee thai is a thai restaurant in golden gate park that allows kid -s', 'marnee thai is a nice place, where child -s are allowed, it is in the area of golden gate park and it serves thai food']","marnee thai serves thai food, allows kid -s and is in golden gate park"
+"['the phone number for sanjalisco, located in the hayes valley or cathedral hill area, is 4156488383', 'sanjalisco is a nice place, it is in the area of cathedral hill, their phone number is 4156488383 and it is in the area of hayes valley']","sanjalisco is in the hayes valley or cathedral hill area, its phone number is 4156488383"
+"['campton place restaurant a good downtown place for an indian dinner', 'campton place restaurant is a nice place, it serves indian food, it is good for dinner and it is in the area of downtown']","campton place restaurant serves indian food, is good for dinner and is in the area of downtown"
+"['arabian nights restaurant has moderate price -s and is in hayes valley or noma', 'arabian nights restaurant is a nice place, it is in the area of hayes valley, it is in the area of noma and it is in the moderate price range']","arabian nights restaurant is a nice place, it's in the moderate price range, it's in the area of hayes valley and it's in the area of noma"
+"['city view restaurant serves dim sum. address is 662 commercial street and phone number 4153982838', 'city view restaurant is a nice place, their address is 662 commercial street, their phone number is 4153982838 and it serves dim sum food']","the city view restaurant is at 662 commercial street, the contact number is 4153982838"
+"['there are 4 other restaurant -s that are expensive japanese restaurant -s', 'there are 4 restaurant -s serving japanese food and in the expensive price range']",there are 4 restaurant -s serving japanese food in the expensive price range
+"['skool is an expensive japanese restaurant in hayes valley', 'skool is a nice place, it is in the expensive price range, it serves japanese food and it is in the area of hayes valley']","skool is a nice place, it serves japanese food, it is in the expensive price range and it is in the area of hayes valley"
+"['chenery park is in the hayes valley and glen park area and it is address is 683 chenery street', 'chenery park is a nice place, it is in the area of glen park, their address is 683 chenery street and it is in the area of hayes valley']","chenery park is a nice place, it's in the area of glen park, their address is 663 chenery street and it's in the area of hayes valley"
+"['i have just the restaurant for you. it is called la mediterranee, it serves cheap middle eastern food and child -s are not allowed', 'la mediterranee is a nice place, where no child -s are allowed, it is in the cheap price range and it serves middle eastern food']","la mediterranee serves middle eastern food, is cheap and does not allow child -s"
+"['the address to crustacean restaurant is 1475 polk street suite 6 and the phone number is 4157762722', 'crustacean restaurant is a nice place, their address is 1475 polk street suite 6 and their phone number is 4157762722']",the address for crustacean restaurant is 1475 polk street suite 6. the phone number is 4157762722
+"['marnee thai is near outer sunset, with a moderate price for dinner', 'marnee thai is a nice place, it is in the moderate price range, it is good for dinner and it is near outer sunset']","marnee thai is a nice place, it is in the moderate price range, it is good for dinner, it is near outer sunset and it is near outer sunset"
+"['marlowe near hayes valley or mission bay is at 330 townsend street suite 101', 'marlowe is a nice place, it is in the area of mission bay, their address is 330 townsend street suite 101 and it is in the area of hayes valley']","marlowe is a nice place, their address is 330 townsend street suite 101, it is in the area of mission bay and it is in the area of hayes valley"
+"['marnee thai is a moderate -ly priced restaurant near outer sunset that is a good restaurant for dinner', 'marnee thai is a nice place, it is near outer sunset, it is good for dinner and it is in the moderate price range']","marnee thai is a nice place, it is in the moderate price range, it is good for dinner and it is near outer sunset"
+"['taiwan restaurant is a good lunch place that allows kid -s near inner richmond', 'taiwan restaurant is a nice place, where child -s are allowed, it is near inner richmond and it is good for lunch']",taiwan restaurant is good for lunch and allows kid -s
+"['you might enjoy the red door cafe. it does not allow child -s. it is good for brunch and it is near the lower pacific heights', 'red door cafe is a nice place, it is good for brunch, it is near lower pacific heights and where no child -s are allowed']","red door cafe is a nice place, it is good for brunch, it is near lower pacific heights, where no child -s are allowed"
+"['marnee thai is near outer sunset with a price range of moderate and good for dinner', 'marnee thai is a nice place, it is in the moderate price range, it is good for dinner and it is near outer sunset']","marnee thai is a nice place, it is in the moderate price range, it is good for dinner and it is near outer sunset"
+"['there are 7 restaurant -s serve japanese and cheap -ly priced', 'there are 7 restaurant -s serving japanese food and in the cheap price range']",there are 7 restaurant -s where the food type is served and in the cheap price range
+"['little nepal is located in hayes valley or bernal heights north. its address is 925 cortland avenue', 'little nepal is a nice place, it is in the area of bernal heights north, their address is 925 cortland avenue and it is in the area of hayes valley']","little nepal is a nice place, their address is 925 cortland avenue, it is in the area of hayes valley and it is in the area of bernal heights north"
+"['i see. sanjalisco is a mexican restaurant that allows kid -s and is good for breakfast', 'sanjalisco is a nice place, it serves mexican food, where child -s are allowed and it is good for breakfast']","sanjalisco is a nice place, where child -s are allowed, it serves mexican food and it is good for breakfast"
+"['there are 51 expensive restaurant -s serving dinner', 'there are 51 restaurant -s good for dinner and in the expensive price range']",there are 51 restaurant -s good for dinner and in the expensive price range
+"['chez maman is a dinner restaurant near potrero hill with a moderate price range', 'chez maman is a nice place, it is near potrero hill, it is in the moderate price range and it is good for dinner']","chez maman is a nice place, it is in the moderate price range, it is near potrero hill and it is good for dinner"
+"['there are 36 restaurant -s that are good for lunch with any kind of food', 'there are 36 restaurant -s good for lunch and if you do not care about the food']","there are 36 restaurant -s good for lunch, serving any food and in all parts of town"
+"['there are 36 restaurant -s that are good for lunch with any kind of food', 'there are 36 restaurant -s good for lunch and if you do not care about the food']","there are 36 restaurant -s good for lunch, serve all food and if you do not care about the food"
+"['i have found da flora a venetian osteria, where the price range is cheap, and they serve dinner', 'da flora a venetian osteria is a nice place, it is in the cheap price range and it is good for dinner']","da flora a venetian osteria is a nice place, it is in the cheap price range and it is good for dinner"
+"['sushi bistro is a cheap restaurant near inner richmond where no kid -s are allowed', 'sushi bistro is a nice place, it is near inner richmond, where no child -s are allowed and it is in the cheap price range']","sushi bistro is a nice place, it is near inner richmond, where no child -s are allowed and it is in the cheap price range"
+"['the address for franciscan crab restaurant is pier 43 fishermans wharf. the phone number is 4153627733', 'franciscan crab restaurant is a nice place, their address is pier 43 fishermans wharf and their phone number is 4153627733']","franciscan crab restaurant is a nice place, their address is pier 43 fishermans wharf and their phone number is 4153627733"
+"['minami restaurant is located in little russia, has a cheap price range and is good for dinner', 'minami restaurant is a nice place, it is in the cheap price range, it is good for dinner and it is in the area of little russia']","minami restaurant is a nice place, it is good for dinner, it is in the cheap price range and it is in the area of little russia"
+"['assab eritrean restaurant is cheap and the address is 2845 geary blvd', 'assab eritrean restaurant is a nice place, it is in the cheap price range and their address is 2845 geary blvd']","assab eritrean restaurant is a nice place, it is in the cheap price range and their address is 2845 geary blvd"
+"['alamo square seafood grill is near alamo square does not allow kid -s and is good for dinner', 'alamo square seafood grill is a nice place, where no child -s are allowed, it is good for dinner and it is near alamo square']",alamo square seafood grill is near alamo square and does not allow kid -s and is good for dinner
+"['sanjalisco is a nice restaurant that allows child -s in the cheap price range that is good for breakfast', 'sanjalisco is a nice place, it is in the cheap price range, it is good for breakfast and where child -s are allowed']",sanjalisco is cheap and allows kid -s and is good for breakfast
+"['fujiyama ya japanese restaurant is in the golden gate heights area and is cheap', 'fujiyama ya japanese restaurant is a nice place, it is in the area of golden gate heights and it is in the cheap price range']","fujiyama ya japanese restaurant is a nice place, it is in the area of golden gate heights and it is in the cheap price range"
+"['pera is at 1457 18th street, phone 4157963812, postal code 94107', 'pera is a nice place, their phone number is 4157963812, their postcode is 94107 and their address is 1457 18th street']",pera is at 1457 18th street 94107 and the phone number is 4157963812
+"['sanjalisco is a good restaurant for breakfast that is kid friendly and serves cheap food', 'sanjalisco is a nice place, it is in the cheap price range, it is good for breakfast and where child -s are allowed']",sanjalisco is cheap and allows child -s and is good for breakfast
+"['tanuki restaurant serves cheap japanese dinner', 'tanuki restaurant is a nice place, it is in the cheap price range, it serves japanese food and it is good for dinner']","tanuki restaurant is a nice place, it is good for dinner, it serves japanese food and it is in the cheap price range"
+"['2 restaurant -s  are listed as cheap in the area of mission dolores', 'there are 2 restaurant -s in the cheap price range and in the area of mission dolores']",there are 2 restaurant -s in the market city of mission dolores
+"['i have 2 restaurant -s listed in the cheap range in mission dolores', 'there are 2 restaurant -s in the cheap price range and in the area of mission dolores']",there are 2 restaurant -s in the market dolores area that are cheap
+"['there are 2 cheap restaurant -s in mission dolores', 'there are 2 restaurant -s in the cheap price range and in the area of mission dolores']",there are 2 restaurant -s in mission dolores that are in the cheap price range and are good for your stay
+"['michael mina restaurant serves expensive burgers for dinner', 'michael mina restaurant is a nice place, it is in the expensive price range, it is good for dinner and it serves burgers food']","michael mina restaurant is a nice place, it is in the expensive price range, it is good for dinner and it serves burgers food"
+"['mozzeria is in the moderate range and is located at 3228 16th street. the phone number is 4154890963', 'mozzeria is a nice place, their address is 3228 16th street, their phone number is 4154890963 and it is in the moderate price range']","mozzeria is a nice place, their address is 3228 16th street, their phone number is 4154890963 and it is in the moderate price range"
+"['la mediterranee is a nice restaurant that is good for lunch, does not allow child -s and is cheap -ly priced', 'la mediterranee is a nice place, where no child -s are allowed, it is in the cheap price range and it is good for lunch']",la mediterranee is cheap and no child -s are allowed and it is good for lunch
+"['the phone number of shangri la vegetarian restaurant in the area of hayes valley or golden gate park is 4157312548', 'shangri la vegetarian restaurant is a nice place, it is in the area of golden gate park, their phone number is 4157312548 and it is in the area of hayes valley']","shangri la vegetarian restaurant is a nice place, it is in the area of golden gate park, their phone number is 4157312548, it is in the area of hayes valley and it is in the area of hayes valley"
+"['la mediterranee is cheap, does not allow child -s, and is good for lunch', 'la mediterranee is a nice place, where no child -s are allowed, it is in the cheap price range and it is good for lunch']",la mediterranee is cheap and does not allow child -s and is good for lunch
+"['fujiyama ya japanese restaurant serves japanese or sushi, the phone number is 4156651772', 'fujiyama ya japanese restaurant is a nice place, it serves sushi food, their phone number is 4156651772 and it serves japanese food']","fujiyama ya japanese restaurant is a nice place, it serves japanese food, their phone number is 4156651772 and it serves japanese food"
+"['shangri la vegetarian restaurant is in hayes valley or golden gate park, number is 4157312548', 'shangri la vegetarian restaurant is a nice place, it is in the area of golden gate park, their phone number is 4157312548 and it is in the area of hayes valley']","shangri la vegetarian restaurant is a nice place, it is in the area of golden gate park, their phone number is 4157312548, it is in the area of hayes valley and it is in the area of hayes valley"
+"['singapore malaysian restaurant is in the hayes valley or richmond district. the phone number is 4157509518', 'singapore malaysian restaurant is a nice place, it is in the area of richmond district, their phone number is 4157509518 and it is in the area of hayes valley']","the Singapore malaysian restaurant is in the hayes valley or richmond district, the phone number is 4157509518"
+"['franciscan crab restaurant has expensive price -s range and it allows kid -s and it is good for dinner', 'franciscan crab restaurant is a nice place, where child -s are allowed, it is good for dinner and it is in the expensive price range']",franciscan crab restaurant is expensive and allows kid -s and is good for dinner
+"['jasmine garden is the only expensive vietnamese restaurant that allows kid -s', 'i am sorry but there is no place other than jasmine garden in the expensive price range, serving vietnamese food and where child -s are allowed']",jasmine garden is an expensive vietnamese restaurant that allows child -s
+"['i know of 2 restaurant -s in the golden gate park area if you do not care whether kid -s are allowed or not', 'there are 2 restaurant -s if you do not care whether child -s are allowed and in the area of golden gate park']",there are 2 restaurant -s where no child -s are allowed and in general area of golden gate park
+"['sure, the phone number to shangri la vegetarian restaurant is 4157312548 and the restaurant has too location -s in hayes valley and golden gate park', 'shangri la vegetarian restaurant is a nice place, it is in the area of golden gate park, their phone number is 4157312548 and it is in the area of hayes valley']","shangri la vegetarian restaurant is a nice place, it is in the area of golden gate park, their phone number is 4157312548, it is in the area of hayes valley and it is in the area of hayes valley"
+"['i apologize, dosa on fillmore and kiss seafood are the only expensive restaurant -s near lower pacific heights', 'i am sorry but there is no place other than dosa on fillmore and kiss seafood in the expensive price range and near lower pacific heights']",there is no expensive dosa on fillmore and kiss seafood restaurant near lower pacific heights
+"['taiwan restaurant is a cheap restaurant with taiwanese food that is good for lunch', 'taiwan restaurant is a nice place, it serves taiwanese food, it is good for lunch and it is in the cheap price range']",the taiwan restaurant serves cheap taiwanese food and is good for lunch
+"['there are 2 restaurant -s that serve basque food, does not allow kid -s, and has a moderate price range', 'there are 2 restaurant -s where no child -s are allowed in the moderate price range and serving basque food']",there are 2 restaurant -s where no child -s are allowed that serve basque food and are moderate -ly priced
+"['the address to marnee thai is 2225 irving street and the phone number is 4157319999. postcode is 94122', 'marnee thai is a nice place, their phone number is 4156659500 and their address is 2225 irving street']","marnee thai is a nice place, their phone number is 4157319999, their postcode is 94122 and their address is 2265 irving st"
+"['2 moderate -ly priced restaurant -s were found that serve basque but not allow child -s', 'there are 2 restaurant -s where no child -s are allowed in the moderate price range and serving basque food']",there are 2 restaurant -s where no child -s are allowed and serving basque food
+"['the phone number for angkor borei restaurant is 4155508417 and is located in hayes valley or bernal heights', 'angkor borei restaurant is a nice place, it is in the area of bernal heights, their phone number is 4155508417 and it is in the area of hayes valley']","angkor borei restaurant is a nice place, it is in the area of bernal heights, their phone number is 4155508417 and it is in the area of hayes valley"
+"['i am sorry but there is no place other than spruce that does not allow child -s, is good for dinner, and is near presidio heights', 'i am sorry but there is no place other than spruce good for dinner, near presidio heights and where no child -s are allowed']",spruce is the only hotel near presidio heights that does not allow kid -s and is good for dinner
+"['the address of muguboka restaurant is 401 balboa street 94118 and the phone number is 4156686007', 'muguboka restaurant is a nice place, their phone number is 4156686007, their postcode is 94118 and their address is 401 balboa street']","mugoka restaurant is a nice place, their phone number is 4156686007 and their postcode is 94118"
+"['there is a nice restaurant called mangia tutti ristorante near the financial district that allows kid -s and is good for dinner', 'mangia tutti ristorante is a nice place, where child -s are allowed, it is good for dinner and it is near financial district']",mangia tutti ristorante is near financial district and allows kid -s and is good for dinner
+"['source is good for lunch in the cheap price range and allows child -s, that serves pizza', 'source is a nice place, where child -s are allowed, it serves pizza food, it is in the cheap price range and it is good for lunch']",source is a cheap pizzeria where child -s are allowed and it is good for lunch
+"['there are 2 restaurant -s that serve basque food, does not allow kid -s, and has a moderate price range', 'there are 2 restaurant -s where no child -s are allowed in the moderate price range and serving basque food']","there are 2 restaurant -s where no children -s are allowed, in the moderate price range and serving basque food"
+"['there are 239 place -s serve meal food if the food type is not an issue', 'there are 239 restaurant -s if you do not care which meal it is good for and if you do not care about the food']",there are 239 restaurant -s if you do not care about the food and if you do not care about the food
+"['la ciccia is the only restaurant of moderate -ly priced where kid -s are allowed located in the bernal heights area', 'i am sorry but there is no place other than la ciccia in the area of bernal heights, in the moderate price range and where no child -s are allowed']","la ciccia is a nice place, it is in the moderate price range, it is in the area of bernal heights, where no child -s are allowed and it is in the area of bernal heights"
+"['the angkor borei restaurant is located in the hayes valley or bernal heights area. their phone number is 4155508417', 'angkor borei restaurant is a nice place, it is in the area of bernal heights, their phone number is 4155508417 and it is in the area of hayes valley']",the angkor borei restaurant is in the hayes valley or bernal heights area. the phone number is 4155508417
+"['i have found the kappa japanese restaurant that is good for dinner and is located in the lower pacific heights as well as being priced moderate -ly', 'kappa japanese restaurant is a nice place, it is in the area of lower pacific heights, it is in the moderate price range and it is good for dinner']","kappa japanese restaurant is a nice place, it is in the moderate price range, it is in the area of lower pacific heights, it is in the area of lower pacific heights and it is good for dinner"
+"['enjoy vegetarian restaurant serves chinese food for dinner and allows kid -s. it is near to chinatown', 'enjoy vegetarian restaurant is a nice place, it is good for dinner, where child -s are allowed, it is near chinatown and it serves chinese food']","enjoy vegetarian restaurant is a nice place, it is good for dinner, where child -s are allowed, it is near chinatown and it serves chinese food"
+"['we have 2 child friendly restaurant -s that are in the moderate price range and serve new american food', 'there are 2 restaurant -s where child -s are allowed in the moderate price range and serving new american food']",there are 2 restaurant -s where child -s are allowed and in the moderate price range
+"['original us restaurant is in nearby russian hill, it is new american food in the moderate price range and allows kid -s', 'original us restaurant is a nice place, it is in the moderate price range, it serves new american food, where child -s are allowed and it is near russian hill']","original us restaurant is a nice place, it serves new american food, it is in the moderate price range and where child -s are allowed"
+"['angkor borei restaurant is good dinner choice for your cheap range in bernal heights', 'angkor borei restaurant is a nice place, it is in the area of bernal heights, it is in the cheap price range and it is good for dinner']","angkor borei restaurant is a nice place, it is in the cheap price range, it is in the area of bernal heights, it is in the area of bernal heights and it is good for dinner"
+"['there are 239 restaurant -s that are good for any meal if you do not care whether child -s are allowed', 'there are 239 restaurant -s if you do not care whether child -s are allowed and if you do not care which meal it is good for']",there are 239 restaurant -s if you do not care whether child -s are allowed and if you do not care which meal it is good for
+"['the angkor borei restaurant offers cheap dinner -s near to bernal heights', 'angkor borei restaurant is a nice place, it is in the cheap price range, it is near bernal heights and it is good for dinner']","angkor borei restaurant is a nice place, it is in the cheap price range, it is near bernal heights, it is near bernal heights and it is good for dinner"
+"['just aperto restaurant and pera near potrero hill that allow kid -s and are moderate -ly priced', 'i am sorry but there is no place other than aperto restaurant and pera where child -s are allowed, in the moderate price range and near potrero hill']","i am sorry but there is no place other than aperto restaurant and pera, where child -s are allowed, in the moderate price range and near potrero hill"
+"['betelnut is near the marina cow hollow and in the cow hollow or hayes valley area. the phone number is 4159298855', 'betelnut is a nice place, it is in the area of hayes valley, their phone number is 4159298855, it is in the area of cow hollow and it is near marina cow hollow']","betelnut is in cow hollow, western, near marina cow hollow, its phone number is 4159298855 and it is near cow hollow"
+"['i found 4 restaurant -s that is moderate -ly priced, near potrero hill and good for dinner', 'there are 4 restaurant -s near potrero hill in the moderate price range and good for dinner']",there are 4 restaurant -s good for dinner serving moderate price range and near potrero hill
+"['the address of da flora a venetian osteria is 701 columbus avenue and they are located in hayes valley or little italy', 'da flora a venetian osteria is a nice place, it is in the area of little italy, their address is 701 columbus avenue and it is in the area of hayes valley']","da flora a venetian osteria is a nice place, it is in the area of little italy, their address is 701 columbus avenue and it is in the area of hayes valley"
+"['the richmond is in hayes valley or inner richmond. the address is 615 balboa street and the phone number is 4153798988', 'the richmond is a nice place, their address is 615 balboa street, their phone number is 4153798988, it is in the area of inner richmond and it is in the area of hayes valley']","the richmond is a nice place, their address is 615 balboa street, their phone number is 4153798988, it is in the area of inner richmond and it is in the area of hayes valley"
+"['there are 6 restaurant -s that serves korean food, allows kid -s and is in various price range -s', 'there are 6 restaurant -s where child -s are allowed if you do not care about the price range and serving korean food']",there are 6 restaurant -s if you do not care whether kid -s are allowed and in the moderate price range
+"['no place except for restaurant ducroix does not allow child -s and serves french food good for lunch', 'i am sorry but there is no place other than restaurant ducroix serving french food, good for lunch and where no child -s are allowed']",i am sorry but there is no place other than restaurant ducroix good for lunch serving french food and where no child -s are allowed
+"[""thep phanom thai restaurant's address is 400 waller street, its phone number is 4154312526, and the postcode is 94117"", 'thep phanom thai restaurant is a nice place, their phone number is 4154312526, their postcode is 94117 and their address is 400 waller street']",thep phanom thai restaurant is located at 400 waller street on 94117. it phone number is 4154312526
+"['the address for thep phanom thai restaurant is 400 waller street. the postcode is 94117. the phone number is 4154312526', 'thep phanom thai restaurant is a nice place, their phone number is 4154312526, their postcode is 94117 and their address is 400 waller street']","thep phanom thai restaurant is a nice place, their phone number is 4154312526, their postcode is 94117 and their address is 400 waller st"
+"['there are 2 restaurant -s that serve pizza and allow kid -s if you do not mind what meal the serve', 'there are 2 restaurant -s serving pizza food where child -s are allowed and if you do not care which meal it is good for']",there are 2 restaurant -s which serve pizzas if you do not care whether kid -s are allowed and if you do not care about the food
+"['franciscan crab restaurant is in the hayes valley or fishermans wharf area located at pier 43 fishermans wharf', 'franciscan crab restaurant is a nice place, it is in the area of fishermans wharf, their address is pier 43 fishermans wharf and it is in the area of hayes valley']",franciscan crab restaurant is in the hayes valley or fishermans wharf area and its address is pier 43 fishermans wharf
+"['hong kong clay pot restaurant serves chinese for dinner and allows kid -s. it is near to chinatown', 'hong kong clay pot restaurant is a nice place, it is good for dinner, where child -s are allowed, it is near chinatown and it serves chinese food']","hong kong clay pot restaurant offers Chinese food, is good for dinner, where child -s are allowed and is near chinatown"
+"['enjoy vegetarian restaurant is located at 839 kearny street their phone number is 4159567868. the postcode is 94108 or 94122', 'enjoy vegetarian restaurant is a nice place, their postcode is 94108, their postcode is 94122, their phone number is 4156820826 and their address is 839 kearny street']","enjoy vegetarian restaurant is located at 839 kearny street, postcode 94108 or 94122."
+"['darbar restaurant is located in hayes valley and lower nob hill. the address is 1412 polk street and the phone number is 4153591236', 'darbar restaurant is a nice place, their address is 1412 polk street, their phone number is 4153591236, it is in the area of lower nob hill and it is in the area of hayes valley']","darbar restaurant is a nice place, their address is 1412 polk street, their phone number is 4153591236, it is in the area of hayes valley and it is in the area of lower nob hill"
+"['kiss seafood is near the lower pacific heights and japantown area -s. the address is 1700 laguna street. the phone number is 4154742866', 'kiss seafood is a nice place, their address is 1700 laguna street, their phone number is 4154742866, it is near japantown and it is near lower pacific heights']",kiss seafood is near lower pacific heights or japantown and its phone number is 4154742866
+"['there are 4 expensive restaurant -s that allows child -s if you do not mind what meal they serve', 'there are 4 restaurant -s where child -s are allowed in the expensive price range and if you do not care which meal it is good for']",there are 4 restaurant -s good for all day breakfast and where child -s are allowed
+"['fresca is in hayes valley or pacific heights, with price -s between 15 and 26 euro. their phone number is 4154472668', 'fresca is a nice place, their price -s are between 15 and 26 euro, their phone number is 4154472668, it is in the area of pacific heights and it is in the area of hayes valley']","fresca is in hayes valley or pacific heights, its price is between 15 and 26 euro, and its phone number is 4154472668"
+"['arabian nights restaurant is in hayes valley or noma at 2345 mission street, you can call at 4156481444', 'arabian nights restaurant is a nice place, their address is 2345 mission street, their phone number is 4156481444, it is in the area of noma and it is in the area of hayes valley']","the arabian nights restaurant is at 2345 mission street, its address is 2345 mission street, its phone number is 4156481444 and it is in the area of hayes valley"
+"['marnee thai and thanh long are the only 2 moderate -ly priced restaurant -s near outer sunset that are good for dinner', 'i am sorry but there is no place other than marnee thai and thanh long near outer sunset, good for dinner and in the moderate price range']","marnee thai and thanh long is a nice place, it is in the moderate price range, it is near outer sunset and it is good for dinner"
+"['i am sorry but there is no place other than thep phanom thai restaurant that is good for dinner, does not allow child -s, and is near lower haight', 'i am sorry but there is no place other than thep phanom thai restaurant near lower haight, where no child -s are allowed and good for dinner']","thep phanom thai restaurant is a nice place, it is good for dinner, where no child -s are allowed, it is near lower haight and it is near lower haight"
+"['thep phanom thai restaurant is the only restaurant good for dinner and is located near lower haight. it does not allow child -s', 'i am sorry but there is no place other than thep phanom thai restaurant near lower haight, where no child -s are allowed and good for dinner']",i am sorry but there is no place other than thep phanom thai restaurant good for dinner and where no child -s are allowed near lower haight and good for dinner
+"['there are 2 restaurant -s that have a cheap price range in little russia if you do not mind what meal they serve', 'there are 2 restaurant -s in the cheap price range in the area of little russia and if you do not care which meal it is good for']",there are 2 restaurant -s if you do not care about the price range and in the area of little russia
+"['restaurant ducroix does not allow kid -s and their address is 690 sacramento street, their phone number is 4153917195 and their postcode is 94111', 'restaurant ducroix is a nice place, their phone number is 4153917195, their postcode is 94111, their address is 690 sacramento street and where no child -s are allowed']",the restaurant ducroix is located at 650 sacramento street on 94111. i do not know if it allows kid -s and the post code is 94111
+"['the address to the kappa japanese restaurant near the lower pacific heights or japantown is 1700 post street suite k and the phone number is 4156736004', 'kappa japanese restaurant is a nice place, their address is 1700 post street suite k, their phone number is 4156736004, it is near japantown and it is near lower pacific heights']","kappa japanese restaurant is a nice place, their address is 1700 post street suite k, their phone number is 4156736004, it is near lower pacific heights and it is near lower pacific heights"

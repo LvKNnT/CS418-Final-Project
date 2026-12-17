@@ -1,0 +1,904 @@
+2026-12-17 18:54:15,899 - 0:00:04 - 0.0s - INFO - __main__ - args = Namespace(adam_epsilon=1e-06, add_task_tokens=True, use_eos_as_sos=False, data_dir='E:/APCS/sem7/[CS418] Introduction to Natural Language Processing/Final_Project/data/l2kd_data', debug=False, decay_style='linear', fp32=True, real_sample=False, unbound=0, gen_lm_sample_percentage=0.2, distil=False, learning_rate=0.000175, logging_steps=100, qa_theta=1.0, lm_lambda=0.25, lr_schedule='warmup_linear', max_grad_norm=1, max_n_epochs=9, min_batch_size=4, min_n_steps=1500, model_dir_root='E:/APCS/sem7/[CS418] Introduction to Natural Language Processing/Final_Project/runs/models_acm_official\\gpt2\\lll\\105_e2enlg_rnnlg.rest_rnnlg.hotel_SGD.hotel.nlg_0.2_777', model_name='gpt2', n_gpus=1, n_train_epochs={'e2enlg': 15, 'rnnlg.rest': 15, 'rnnlg.hotel': 15, 'SGD.hotel.nlg': 15}, dynamic_epochs=False, n_warmup_ratio=0.005, n_workers=1, use_sep=False, reg_lambda=1.0, seed=777, test_all=False, test_training_set=False, round_robin=False, upsample_data=None, seq_distil=False, extra_e2e=False, ref1=False, multitask_specific=False, seq_train_type='lll', tasks=['e2enlg', 'rnnlg.rest', 'rnnlg.hotel', 'SGD.hotel.nlg'], skip_tasks=None, temperature_kd=2.0, temperature_lm=1.0, temperature_qa=1.0, test_batch_size=[28437], tokens_weight=5, top_k_lm=20, top_k_qa=20, top_p_lm=0.0, top_p_qa=0.0, train_batch_size=[28437], weight_decay=0.01, qp_margin=0.5, z_debug=True, z_debug_tsk_num=3, z_debug_dir='None', z_debug_model='None', ppl_thr=100.0, z_learning_rate=0.001, z_warmup_step=1000, z_step=300, preseqlen=10, mid_dim=256, gradient_block=False, mom=0.1, no_repara=False, imp_p=0.9, first_only=False, lamaml=True, second_order=False, learn_lr=False, sync_update=False, grad_clip_norm=1.0, opt_lr=0.001, opt_wt=0.001, alpha_init=0.001, glances=[1, 1, 1, 1, 1], pre_learning_rate=0.0001, pre_warmup_step=100, pre_start_from='None', pretrained_prefix='None', dump=False, z_max_batch_size=8, test_skip=0, meta_last=False, observe_type=1, rep_beta=0.1, half_assert=False, thr=[0, 0, 0, 0, 0], random_batch=False, replay_first=False, random_first=False, grad_coe=[1.0, 1.0], return_m_grads=False, last_half_is_whole=False, first_half_is_old=False, maml_qalm=False, block_first_meta=False, sync_dropout=False, same_pass=False, task_test=[1, 2, 3, 4, 5], grad_ob=False, z_debug_noshuff=False, mask_neg=False, mask_pos=False, tanh_trans=False, alpha_temp=1e-08, alpha_b=0.0, meta_block_emb=False, no_refresh=False, use_momentum=False, learn_lr_with_nomul=False, alpha_dropout=0.0, smooth=False, pretraining=False, prefix_dropout=0.0, set_p_drop=[0, 1, 0], use_autoM=False, lr_epoch=1, single_alpha=False, rev_gradient=False, lr_grad_norm=1.0, wt_op=[True, False, False, True], id=105, adapt_type='houlsby', constant_sch=False, top_two=False, entropy_coe=0.01, load_old=False, mix_ini=0.15, gradient_debug=False, whole_optim=False, clear_model=True, whole_mix_step=6, warm_mix_step=3, fit_epoch=0, last_dim_coe=0.0, select_temp=1.0, pretrain_adapter=False, mix_loss_norm=False, random_replay_batch=True, z_debug_start_from_trans=False, load_model_for_stage=False, fake_mix_debug=False, generate_after=False, mix_loss_coe=1.0, partial_transfer=False, z_train_epochs=[12, 12, 12, 12], z_train_lrs=[0.000175, 0.000175, 0.000175, 0.000175], layer_debug=False, layer_debug_cnt=-1, adapterdrop=False, partial_learn=False, pseudo_ablation=False, device_ids=[0], memory_sizes=[8188.0], max_len=1014, REG_TYPE_KEYS=['mas', 'ewc', 'llewc'])
+2026-12-17 18:54:17,985 - 0:00:06 - 2.1s - INFO - __main__ - Missing : [], Unexpected: []
+2026-12-17 18:54:18,085 - 0:00:06 - 0.1s - INFO - __main__ - Add one dim weight!
+2026-12-17 18:54:18,085 - 0:00:06 - 0.0s - INFO - __main__ - start to Mix { task: ['SGD.hotel.nlg'], seq train type: lll }
+2026-12-17 18:54:20,867 - 0:00:09 - 2.8s - INFO - __main__ - Missing : [], Unexpected: []
+2026-12-17 18:54:21,124 - 0:00:09 - 0.3s - INFO - __main__ - Para requries gradient...
+2026-12-17 18:54:21,124 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:54:21,124 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.3.adapter_down.0.bias
+2026-12-17 18:54:21,124 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.3.adapter_up.weight
+2026-12-17 18:54:21,124 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.3.adapter_up.bias
+2026-12-17 18:54:21,124 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.0.output_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:54:21,124 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.0.output_adapters.adapters.3.adapter_down.0.bias
+2026-12-17 18:54:21,125 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.0.output_adapters.adapters.3.adapter_up.weight
+2026-12-17 18:54:21,125 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.0.output_adapters.adapters.3.adapter_up.bias
+2026-12-17 18:54:21,125 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.1.attention_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:54:21,125 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.1.attention_adapters.adapters.3.adapter_down.0.bias
+2026-12-17 18:54:21,125 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.1.attention_adapters.adapters.3.adapter_up.weight
+2026-12-17 18:54:21,125 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.1.attention_adapters.adapters.3.adapter_up.bias
+2026-12-17 18:54:21,125 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.1.output_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:54:21,125 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.1.output_adapters.adapters.3.adapter_down.0.bias
+2026-12-17 18:54:21,125 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.1.output_adapters.adapters.3.adapter_up.weight
+2026-12-17 18:54:21,125 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.1.output_adapters.adapters.3.adapter_up.bias
+2026-12-17 18:54:21,125 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.2.attention_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:54:21,126 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.2.attention_adapters.adapters.3.adapter_down.0.bias
+2026-12-17 18:54:21,126 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.2.attention_adapters.adapters.3.adapter_up.weight
+2026-12-17 18:54:21,126 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.2.attention_adapters.adapters.3.adapter_up.bias
+2026-12-17 18:54:21,126 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.2.output_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:54:21,126 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.2.output_adapters.adapters.3.adapter_down.0.bias
+2026-12-17 18:54:21,126 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.2.output_adapters.adapters.3.adapter_up.weight
+2026-12-17 18:54:21,126 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.2.output_adapters.adapters.3.adapter_up.bias
+2026-12-17 18:54:21,126 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.3.attention_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:54:21,126 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.3.attention_adapters.adapters.3.adapter_down.0.bias
+2026-12-17 18:54:21,126 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.3.attention_adapters.adapters.3.adapter_up.weight
+2026-12-17 18:54:21,126 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.3.attention_adapters.adapters.3.adapter_up.bias
+2026-12-17 18:54:21,126 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.3.output_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:54:21,126 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.3.output_adapters.adapters.3.adapter_down.0.bias
+2026-12-17 18:54:21,127 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.3.output_adapters.adapters.3.adapter_up.weight
+2026-12-17 18:54:21,127 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.3.output_adapters.adapters.3.adapter_up.bias
+2026-12-17 18:54:21,127 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.4.attention_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:54:21,127 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.4.attention_adapters.adapters.3.adapter_down.0.bias
+2026-12-17 18:54:21,127 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.4.attention_adapters.adapters.3.adapter_up.weight
+2026-12-17 18:54:21,127 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.4.attention_adapters.adapters.3.adapter_up.bias
+2026-12-17 18:54:21,127 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.4.output_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:54:21,127 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.4.output_adapters.adapters.3.adapter_down.0.bias
+2026-12-17 18:54:21,127 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.4.output_adapters.adapters.3.adapter_up.weight
+2026-12-17 18:54:21,127 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.4.output_adapters.adapters.3.adapter_up.bias
+2026-12-17 18:54:21,127 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.5.attention_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:54:21,127 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.5.attention_adapters.adapters.3.adapter_down.0.bias
+2026-12-17 18:54:21,127 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.5.attention_adapters.adapters.3.adapter_up.weight
+2026-12-17 18:54:21,127 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.5.attention_adapters.adapters.3.adapter_up.bias
+2026-12-17 18:54:21,127 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.5.output_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:54:21,127 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.5.output_adapters.adapters.3.adapter_down.0.bias
+2026-12-17 18:54:21,127 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.5.output_adapters.adapters.3.adapter_up.weight
+2026-12-17 18:54:21,127 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.5.output_adapters.adapters.3.adapter_up.bias
+2026-12-17 18:54:21,129 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.6.attention_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:54:21,129 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.6.attention_adapters.adapters.3.adapter_down.0.bias
+2026-12-17 18:54:21,129 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.6.attention_adapters.adapters.3.adapter_up.weight
+2026-12-17 18:54:21,129 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.6.attention_adapters.adapters.3.adapter_up.bias
+2026-12-17 18:54:21,129 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.6.output_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:54:21,129 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.6.output_adapters.adapters.3.adapter_down.0.bias
+2026-12-17 18:54:21,129 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.6.output_adapters.adapters.3.adapter_up.weight
+2026-12-17 18:54:21,129 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.6.output_adapters.adapters.3.adapter_up.bias
+2026-12-17 18:54:21,129 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.7.attention_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:54:21,129 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.7.attention_adapters.adapters.3.adapter_down.0.bias
+2026-12-17 18:54:21,129 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.7.attention_adapters.adapters.3.adapter_up.weight
+2026-12-17 18:54:21,129 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.7.attention_adapters.adapters.3.adapter_up.bias
+2026-12-17 18:54:21,129 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.7.output_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:54:21,130 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.7.output_adapters.adapters.3.adapter_down.0.bias
+2026-12-17 18:54:21,130 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.7.output_adapters.adapters.3.adapter_up.weight
+2026-12-17 18:54:21,130 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.7.output_adapters.adapters.3.adapter_up.bias
+2026-12-17 18:54:21,130 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.8.attention_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:54:21,130 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.8.attention_adapters.adapters.3.adapter_down.0.bias
+2026-12-17 18:54:21,130 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.8.attention_adapters.adapters.3.adapter_up.weight
+2026-12-17 18:54:21,130 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.8.attention_adapters.adapters.3.adapter_up.bias
+2026-12-17 18:54:21,130 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.8.output_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:54:21,130 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.8.output_adapters.adapters.3.adapter_down.0.bias
+2026-12-17 18:54:21,130 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.8.output_adapters.adapters.3.adapter_up.weight
+2026-12-17 18:54:21,130 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.8.output_adapters.adapters.3.adapter_up.bias
+2026-12-17 18:54:21,131 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.9.attention_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:54:21,131 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.9.attention_adapters.adapters.3.adapter_down.0.bias
+2026-12-17 18:54:21,131 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.9.attention_adapters.adapters.3.adapter_up.weight
+2026-12-17 18:54:21,131 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.9.attention_adapters.adapters.3.adapter_up.bias
+2026-12-17 18:54:21,131 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.9.output_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:54:21,131 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.9.output_adapters.adapters.3.adapter_down.0.bias
+2026-12-17 18:54:21,131 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.9.output_adapters.adapters.3.adapter_up.weight
+2026-12-17 18:54:21,131 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.9.output_adapters.adapters.3.adapter_up.bias
+2026-12-17 18:54:21,131 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.10.attention_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:54:21,131 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.10.attention_adapters.adapters.3.adapter_down.0.bias
+2026-12-17 18:54:21,131 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.10.attention_adapters.adapters.3.adapter_up.weight
+2026-12-17 18:54:21,131 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.10.attention_adapters.adapters.3.adapter_up.bias
+2026-12-17 18:54:21,132 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.10.output_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:54:21,132 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.10.output_adapters.adapters.3.adapter_down.0.bias
+2026-12-17 18:54:21,132 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.10.output_adapters.adapters.3.adapter_up.weight
+2026-12-17 18:54:21,132 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.10.output_adapters.adapters.3.adapter_up.bias
+2026-12-17 18:54:21,132 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.11.attention_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:54:21,132 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.11.attention_adapters.adapters.3.adapter_down.0.bias
+2026-12-17 18:54:21,132 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.11.attention_adapters.adapters.3.adapter_up.weight
+2026-12-17 18:54:21,132 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.11.attention_adapters.adapters.3.adapter_up.bias
+2026-12-17 18:54:21,132 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.11.output_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:54:21,132 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.11.output_adapters.adapters.3.adapter_down.0.bias
+2026-12-17 18:54:21,132 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.11.output_adapters.adapters.3.adapter_up.weight
+2026-12-17 18:54:21,132 - 0:00:09 - 0.0s - INFO - __main__ - transformer.h.11.output_adapters.adapters.3.adapter_up.bias
+2026-12-17 18:54:21,133 - 0:00:09 - 0.0s - INFO - __main__ - whole Number of learned parameter: 1.79M
+2026-12-17 18:54:21,134 - 0:00:09 - 0.0s - INFO - __main__ - whole Number of else parameter: 126.23M
+2026-12-17 18:54:21,134 - 0:00:09 - 0.0s - INFO - __main__ - whole Ratio: 1.0141725070777932
+2026-12-17 18:54:21,258 - 0:00:09 - 0.1s - INFO - __main__ - gen token = __SGD.hotel.nlg__ , gen token id = 50263
+2026-12-17 18:54:21,259 - 0:00:09 - 0.0s - WARNING - __main__ - Adapter Mix test, not using extra data now...
+2026-12-17 18:54:34,859 - 0:00:23 - 13.6s - INFO - utils_myadaptor - Attention, no extra data detected by sampler
+2026-12-17 18:54:34,859 - 0:00:23 - 0.0s - INFO - utils_myadaptor - Dynamic sampler and collate for train
+2026-12-17 18:54:34,859 - 0:00:23 - 0.0s - INFO - utils_myadaptor - Attention, no extra data detected by sampler
+2026-12-17 18:54:34,859 - 0:00:23 - 0.0s - INFO - utils_myadaptor - Dynamic sampler and collate for test
+2026-12-17 18:54:34,859 - 0:00:23 - 0.0s - INFO - __main__ - len of train dataset: 1997 , max train batch size 8 , num of opt steps: 11982
+2026-12-17 18:54:34,859 - 0:00:23 - 0.0s - INFO - __main__ - USE ARGS.ADAM_EPSILON NOW.....
+E:\APCS\sem7\[CS418] Introduction to Natural Language Processing\Final_Project\.conda-safm\lib\site-packages\torch\optim\lr_scheduler.py:271: UserWarning: To get the last learning rate computed by the scheduler, please use `get_last_lr()`.
+  warnings.warn("To get the last learning rate computed by the scheduler, "
+2026-12-17 18:55:00,477 - 0:00:48 - 25.6s - INFO - __main__ - progress 0.401 , lr 1.4E-04 , loss 8.725 , qa loss 7.210 , lm loss 1.433 , en loss 0.082, avg batch size 8.0
+2026-12-17 18:55:20,845 - 0:01:09 - 20.4s - INFO - __main__ - progress 0.801 , lr 1.7E-04 , loss 5.670 , qa loss 4.599 , lm loss 0.988 , en loss 0.082, avg batch size 8.0
+2026-12-17 18:56:05,776 - 0:01:54 - 44.9s - INFO - __main__ - epoch 1/6 done , tot steps 250 , loss 4.99 , qa loss 4.03 , lm loss 0.88, val loss 2.01, vqa loss 1.62, vlm loss 0.39, avg batch size 8.0
+2026-12-17 18:56:05,777 - 0:01:54 - 0.0s - INFO - __main__ - ITA:
+2026-12-17 18:56:05,777 - 0:01:54 - 0.0s - INFO - __main__ - [Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0')]
+2026-12-17 18:56:05,904 - 0:01:54 - 0.1s - INFO - __main__ - Print para
+2026-12-17 18:56:05,904 - 0:01:54 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 18:56:05,904 - 0:01:54 - 0.0s - INFO - __main__ - Parameter containing:
+tensor([[ 0.0639, -0.0665,  0.0300,  ...,  0.0086,  0.0244, -0.0236],
+        [-0.0650, -0.0424, -0.0145,  ...,  0.0194,  0.0046, -0.0296],
+        [-0.0177, -0.0742, -0.0616,  ...,  0.0159, -0.0320,  0.0276],
+        ...,
+        [-0.0360, -0.0431,  0.0890,  ...,  0.0226,  0.0514, -0.0282],
+        [-0.0214, -0.0258, -0.0424,  ...,  0.0128, -0.0130, -0.0037],
+        [ 0.0083, -0.0027,  0.0421,  ...,  0.0209,  0.0527, -0.0058]],
+       device='cuda:0')
+2026-12-17 18:56:05,908 - 0:01:54 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:56:05,908 - 0:01:54 - 0.0s - INFO - __main__ - Parameter containing:
+tensor([[-3.9232e-02, -8.9768e-03, -9.4838e-03,  ...,  3.4480e-02,
+         -1.3212e-02,  1.1142e-02],
+        [-1.1048e-02,  1.4523e-02,  4.4276e-03,  ..., -4.6436e-02,
+          1.3774e-02,  1.4375e-03],
+        [-6.3319e-04, -3.4936e-02, -5.0766e-03,  ..., -3.0839e-03,
+          7.6161e-03,  5.8995e-03],
+        ...,
+        [ 3.0459e-02,  2.6752e-05,  2.5079e-02,  ...,  8.7139e-04,
+          3.7239e-02, -3.0002e-03],
+        [ 1.7956e-03,  1.0589e-02,  1.7138e-02,  ..., -2.5242e-02,
+         -3.2797e-02, -1.2101e-02],
+        [ 3.3102e-02,  2.3498e-02, -4.7902e-03,  ...,  6.2869e-03,
+          3.7290e-03,  1.8864e-02]], device='cuda:0', requires_grad=True)
+2026-12-17 18:56:25,707 - 0:02:13 - 19.8s - INFO - __main__ - progress 1.401 , lr 1.7E-04 , loss 2.071 , qa loss 1.600 , lm loss 0.389 , en loss 0.082, avg batch size 8.0
+2026-12-17 18:56:45,205 - 0:02:33 - 19.5s - INFO - __main__ - progress 1.801 , lr 1.7E-04 , loss 2.000 , qa loss 1.554 , lm loss 0.364 , en loss 0.082, avg batch size 8.0
+2026-12-17 18:57:35,037 - 0:03:23 - 49.8s - INFO - __main__ - epoch 2/6 done , tot steps 500 , loss 1.98 , qa loss 1.54 , lm loss 0.36, val loss 1.72, vqa loss 1.42, vlm loss 0.30, avg batch size 8.0
+2026-12-17 18:57:35,037 - 0:03:23 - 0.0s - INFO - __main__ - ITA:
+2026-12-17 18:57:35,037 - 0:03:23 - 0.0s - INFO - __main__ - [Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0')]
+2026-12-17 18:57:35,059 - 0:03:23 - 0.0s - INFO - __main__ - Print para
+2026-12-17 18:57:35,059 - 0:03:23 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 18:57:35,059 - 0:03:23 - 0.0s - INFO - __main__ - Parameter containing:
+tensor([[ 0.0639, -0.0665,  0.0300,  ...,  0.0086,  0.0244, -0.0236],
+        [-0.0650, -0.0424, -0.0145,  ...,  0.0194,  0.0046, -0.0296],
+        [-0.0177, -0.0742, -0.0616,  ...,  0.0159, -0.0320,  0.0276],
+        ...,
+        [-0.0360, -0.0431,  0.0890,  ...,  0.0226,  0.0514, -0.0282],
+        [-0.0214, -0.0258, -0.0424,  ...,  0.0128, -0.0130, -0.0037],
+        [ 0.0083, -0.0027,  0.0421,  ...,  0.0209,  0.0527, -0.0058]],
+       device='cuda:0')
+2026-12-17 18:57:35,065 - 0:03:23 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:57:35,065 - 0:03:23 - 0.0s - INFO - __main__ - Parameter containing:
+tensor([[-3.3981e-02, -3.9952e-03, -1.1275e-02,  ...,  4.2825e-02,
+         -1.5093e-02,  9.5182e-03],
+        [-1.1167e-02,  1.7309e-02,  8.5592e-04,  ..., -4.8923e-02,
+          1.4106e-02,  4.0025e-03],
+        [ 3.1650e-03, -4.1316e-02, -1.3252e-02,  ...,  9.0208e-05,
+          6.8982e-03,  7.0510e-03],
+        ...,
+        [ 3.1057e-02,  3.0018e-04,  2.3837e-02,  ...,  2.3962e-03,
+          3.7245e-02, -3.8409e-04],
+        [ 6.5021e-03,  1.2039e-02,  1.4445e-02,  ..., -2.7729e-02,
+         -3.1975e-02, -1.2875e-02],
+        [ 3.6718e-02,  2.2660e-02, -6.4793e-03,  ...,  4.9999e-03,
+         -3.1874e-04,  9.9673e-03]], device='cuda:0', requires_grad=True)
+2026-12-17 18:58:00,171 - 0:03:48 - 25.1s - INFO - __main__ - progress 2.401 , lr 1.7E-04 , loss 1.805 , qa loss 1.412 , lm loss 0.311 , en loss 0.082, avg batch size 8.0
+2026-12-17 18:58:25,595 - 0:04:13 - 25.4s - INFO - __main__ - progress 2.801 , lr 1.7E-04 , loss 1.789 , qa loss 1.403 , lm loss 0.304 , en loss 0.082, avg batch size 8.0
+2026-12-17 18:59:12,024 - 0:05:00 - 46.4s - INFO - __main__ - epoch 3/6 done , tot steps 750 , loss 1.77 , qa loss 1.39 , lm loss 0.30, val loss 1.63, vqa loss 1.35, vlm loss 0.28, avg batch size 8.0
+2026-12-17 18:59:12,024 - 0:05:00 - 0.0s - INFO - __main__ - ITA:
+2026-12-17 18:59:12,024 - 0:05:00 - 0.0s - INFO - __main__ - [Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0'), Parameter containing:
+tensor([[ 0.1500],
+        [-0.1500]], device='cuda:0')]
+2026-12-17 18:59:12,037 - 0:05:00 - 0.0s - INFO - __main__ - Print para
+2026-12-17 18:59:12,037 - 0:05:00 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 18:59:12,037 - 0:05:00 - 0.0s - INFO - __main__ - Parameter containing:
+tensor([[ 0.0639, -0.0665,  0.0300,  ...,  0.0086,  0.0244, -0.0236],
+        [-0.0650, -0.0424, -0.0145,  ...,  0.0194,  0.0046, -0.0296],
+        [-0.0177, -0.0742, -0.0616,  ...,  0.0159, -0.0320,  0.0276],
+        ...,
+        [-0.0360, -0.0431,  0.0890,  ...,  0.0226,  0.0514, -0.0282],
+        [-0.0214, -0.0258, -0.0424,  ...,  0.0128, -0.0130, -0.0037],
+        [ 0.0083, -0.0027,  0.0421,  ...,  0.0209,  0.0527, -0.0058]],
+       device='cuda:0')
+2026-12-17 18:59:12,041 - 0:05:00 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 18:59:12,041 - 0:05:00 - 0.0s - INFO - __main__ - Parameter containing:
+tensor([[-0.0312,  0.0023, -0.0097,  ...,  0.0475, -0.0124,  0.0114],
+        [-0.0079,  0.0172, -0.0050,  ..., -0.0542,  0.0106,  0.0007],
+        [ 0.0020, -0.0460, -0.0137,  ...,  0.0025,  0.0071,  0.0075],
+        ...,
+        [ 0.0342,  0.0011,  0.0276,  ...,  0.0067,  0.0370, -0.0008],
+        [ 0.0063,  0.0124,  0.0069,  ..., -0.0258, -0.0369, -0.0108],
+        [ 0.0389,  0.0201, -0.0067,  ...,  0.0035,  0.0004,  0.0083]],
+       device='cuda:0', requires_grad=True)
+2026-12-17 18:59:37,171 - 0:05:25 - 25.1s - INFO - __main__ - progress 3.401 , lr 1.7E-04 , loss 1.711 , qa loss 1.348 , lm loss 0.281 , en loss 0.082, avg batch size 8.0
+2026-12-17 19:00:08,245 - 0:05:56 - 31.1s - INFO - __main__ - progress 3.801 , lr 1.7E-04 , loss 1.679 , qa loss 1.317 , lm loss 0.279 , en loss 0.082, avg batch size 8.0
+2026-12-17 19:01:07,599 - 0:06:55 - 59.4s - INFO - __main__ - epoch 4/6 done , tot steps 1000 , loss 1.66 , qa loss 1.30 , lm loss 0.28, val loss 1.57, vqa loss 1.31, vlm loss 0.27, avg batch size 8.0
+2026-12-17 19:01:07,599 - 0:06:55 - 0.0s - INFO - __main__ - ITA:
+2026-12-17 19:01:07,599 - 0:06:55 - 0.0s - INFO - __main__ - [Parameter containing:
+tensor([[ 0.1393],
+        [-0.1393]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1495],
+        [-0.1495]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1473],
+        [-0.1473]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1374],
+        [-0.1374]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1356],
+        [-0.1356]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1372],
+        [-0.1372]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1317],
+        [-0.1317]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1252],
+        [-0.1252]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1217],
+        [-0.1217]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1220],
+        [-0.1220]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1302],
+        [-0.1302]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1345],
+        [-0.1345]], device='cuda:0', requires_grad=True)]
+2026-12-17 19:01:07,611 - 0:06:55 - 0.0s - INFO - __main__ - Print para
+2026-12-17 19:01:07,611 - 0:06:55 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:01:07,611 - 0:06:55 - 0.0s - INFO - __main__ - Parameter containing:
+tensor([[ 0.0639, -0.0665,  0.0300,  ...,  0.0086,  0.0244, -0.0236],
+        [-0.0650, -0.0424, -0.0145,  ...,  0.0194,  0.0046, -0.0296],
+        [-0.0177, -0.0742, -0.0616,  ...,  0.0159, -0.0320,  0.0276],
+        ...,
+        [-0.0360, -0.0431,  0.0890,  ...,  0.0226,  0.0514, -0.0282],
+        [-0.0214, -0.0258, -0.0424,  ...,  0.0128, -0.0130, -0.0037],
+        [ 0.0083, -0.0027,  0.0421,  ...,  0.0209,  0.0527, -0.0058]],
+       device='cuda:0')
+2026-12-17 19:01:07,614 - 0:06:55 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 19:01:07,614 - 0:06:55 - 0.0s - INFO - __main__ - Parameter containing:
+tensor([[-0.0302,  0.0019, -0.0076,  ...,  0.0539, -0.0097,  0.0134],
+        [-0.0151,  0.0142, -0.0062,  ..., -0.0614,  0.0131, -0.0004],
+        [ 0.0053, -0.0455, -0.0172,  ...,  0.0028,  0.0093,  0.0092],
+        ...,
+        [ 0.0381,  0.0019,  0.0278,  ...,  0.0055,  0.0384, -0.0023],
+        [ 0.0085,  0.0186,  0.0066,  ..., -0.0294, -0.0406, -0.0138],
+        [ 0.0400,  0.0199, -0.0052,  ...,  0.0024,  0.0044,  0.0035]],
+       device='cuda:0', requires_grad=True)
+2026-12-17 19:01:37,760 - 0:07:26 - 30.1s - INFO - __main__ - progress 4.401 , lr 1.7E-04 , loss 1.598 , qa loss 1.249 , lm loss 0.266 , en loss 0.082, avg batch size 8.0
+2026-12-17 19:02:08,008 - 0:07:56 - 30.2s - INFO - __main__ - progress 4.801 , lr 1.7E-04 , loss 1.578 , qa loss 1.232 , lm loss 0.263 , en loss 0.082, avg batch size 8.0
+2026-12-17 19:02:54,426 - 0:08:42 - 46.4s - INFO - __main__ - epoch 5/6 done , tot steps 1250 , loss 1.58 , qa loss 1.24 , lm loss 0.26, val loss 1.53, vqa loss 1.27, vlm loss 0.25, avg batch size 8.0
+2026-12-17 19:02:54,428 - 0:08:42 - 0.0s - INFO - __main__ - ITA:
+2026-12-17 19:02:54,428 - 0:08:42 - 0.0s - INFO - __main__ - [Parameter containing:
+tensor([[ 0.1301],
+        [-0.1301]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1506],
+        [-0.1506]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1435],
+        [-0.1435]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1264],
+        [-0.1264]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1186],
+        [-0.1186]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1237],
+        [-0.1237]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1172],
+        [-0.1172]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1033],
+        [-0.1033]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.0978],
+        [-0.0978]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.0952],
+        [-0.0952]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1136],
+        [-0.1136]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1221],
+        [-0.1221]], device='cuda:0', requires_grad=True)]
+2026-12-17 19:02:54,452 - 0:08:42 - 0.0s - INFO - __main__ - Print para
+2026-12-17 19:02:54,452 - 0:08:42 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:02:54,452 - 0:08:42 - 0.0s - INFO - __main__ - Parameter containing:
+tensor([[ 0.0639, -0.0665,  0.0300,  ...,  0.0086,  0.0244, -0.0236],
+        [-0.0650, -0.0424, -0.0145,  ...,  0.0194,  0.0046, -0.0296],
+        [-0.0177, -0.0742, -0.0616,  ...,  0.0159, -0.0320,  0.0276],
+        ...,
+        [-0.0360, -0.0431,  0.0890,  ...,  0.0226,  0.0514, -0.0282],
+        [-0.0214, -0.0258, -0.0424,  ...,  0.0128, -0.0130, -0.0037],
+        [ 0.0083, -0.0027,  0.0421,  ...,  0.0209,  0.0527, -0.0058]],
+       device='cuda:0')
+2026-12-17 19:02:54,458 - 0:08:42 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 19:02:54,458 - 0:08:42 - 0.0s - INFO - __main__ - Parameter containing:
+tensor([[-0.0273,  0.0029, -0.0040,  ...,  0.0564, -0.0078,  0.0161],
+        [-0.0161,  0.0196, -0.0091,  ..., -0.0619,  0.0129, -0.0011],
+        [ 0.0079, -0.0430, -0.0220,  ...,  0.0048,  0.0097,  0.0112],
+        ...,
+        [ 0.0370,  0.0018,  0.0278,  ...,  0.0062,  0.0370, -0.0010],
+        [ 0.0023,  0.0122,  0.0034,  ..., -0.0262, -0.0428, -0.0083],
+        [ 0.0408,  0.0172, -0.0017,  ..., -0.0004,  0.0019,  0.0064]],
+       device='cuda:0', requires_grad=True)
+2026-12-17 19:03:26,392 - 0:09:14 - 31.9s - INFO - __main__ - progress 5.401 , lr 1.7E-04 , loss 1.540 , qa loss 1.205 , lm loss 0.253 , en loss 0.082, avg batch size 8.0
+2026-12-17 19:03:57,488 - 0:09:45 - 31.1s - INFO - __main__ - progress 5.801 , lr 1.7E-04 , loss 1.537 , qa loss 1.205 , lm loss 0.250 , en loss 0.082, avg batch size 8.0
+2026-12-17 19:04:53,267 - 0:10:41 - 55.8s - INFO - __main__ - epoch 6/6 done , tot steps 1500 , loss 1.52 , qa loss 1.19 , lm loss 0.25, val loss 1.50, vqa loss 1.25, vlm loss 0.25, avg batch size 8.0
+2026-12-17 19:04:53,267 - 0:10:41 - 0.0s - INFO - __main__ - ITA:
+2026-12-17 19:04:53,267 - 0:10:41 - 0.0s - INFO - __main__ - [Parameter containing:
+tensor([[ 0.1193],
+        [-0.1193]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1501],
+        [-0.1501]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1358],
+        [-0.1358]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1138],
+        [-0.1138]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1051],
+        [-0.1051]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1111],
+        [-0.1111]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1022],
+        [-0.1022]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.0806],
+        [-0.0806]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.0744],
+        [-0.0744]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.0679],
+        [-0.0679]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.0954],
+        [-0.0954]], device='cuda:0', requires_grad=True), Parameter containing:
+tensor([[ 0.1081],
+        [-0.1081]], device='cuda:0', requires_grad=True)]
+2026-12-17 19:04:53,293 - 0:10:41 - 0.0s - INFO - __main__ - Print para
+2026-12-17 19:04:53,293 - 0:10:41 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:04:53,293 - 0:10:41 - 0.0s - INFO - __main__ - Parameter containing:
+tensor([[ 0.0639, -0.0665,  0.0300,  ...,  0.0086,  0.0244, -0.0236],
+        [-0.0650, -0.0424, -0.0145,  ...,  0.0194,  0.0046, -0.0296],
+        [-0.0177, -0.0742, -0.0616,  ...,  0.0159, -0.0320,  0.0276],
+        ...,
+        [-0.0360, -0.0431,  0.0890,  ...,  0.0226,  0.0514, -0.0282],
+        [-0.0214, -0.0258, -0.0424,  ...,  0.0128, -0.0130, -0.0037],
+        [ 0.0083, -0.0027,  0.0421,  ...,  0.0209,  0.0527, -0.0058]],
+       device='cuda:0')
+2026-12-17 19:04:53,299 - 0:10:41 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.3.adapter_down.0.weight
+2026-12-17 19:04:53,299 - 0:10:41 - 0.0s - INFO - __main__ - Parameter containing:
+tensor([[-0.0244,  0.0052, -0.0002,  ...,  0.0651, -0.0091,  0.0203],
+        [-0.0166,  0.0229, -0.0149,  ..., -0.0612,  0.0099, -0.0003],
+        [ 0.0067, -0.0423, -0.0221,  ...,  0.0059,  0.0120,  0.0106],
+        ...,
+        [ 0.0401,  0.0048,  0.0296,  ...,  0.0089,  0.0362, -0.0019],
+        [ 0.0043,  0.0101, -0.0004,  ..., -0.0270, -0.0453, -0.0108],
+        [ 0.0375,  0.0190,  0.0011,  ..., -0.0043,  0.0082,  0.0053]],
+       device='cuda:0', requires_grad=True)
+2026-12-17 19:04:56,557 - 0:10:44 - 3.3s - INFO - __main__ - MODEL SAVED!
+2026-12-17 19:04:56,755 - 0:10:45 - 0.2s - INFO - __main__ - start to transfer { task: ['SGD.hotel.nlg'], seq train type: lll }
+2026-12-17 19:04:56,777 - 0:10:45 - 0.0s - INFO - __main__ - replay tasks: [0, 1, 2]
+2026-12-17 19:04:56,778 - 0:10:45 - 0.0s - INFO - utils_myadaptor - extra data exists in E:/APCS/sem7/[CS418] Introduction to Natural Language Processing/Final_Project/runs/models_acm_official\gpt2\lll\105_e2enlg_rnnlg.rest_rnnlg.hotel_SGD.hotel.nlg_0.2_777\rnnlg.hotel\lm.csv, read it!
+2026-12-17 19:04:57,205 - 0:10:45 - 0.4s - INFO - __main__ - extra training data size: 1587
+2026-12-17 19:05:02,357 - 0:10:50 - 5.2s - INFO - __main__ - Missing : [], Unexpected: []
+2026-12-17 19:05:02,702 - 0:10:50 - 0.3s - INFO - __main__ - Para requries gradient...
+2026-12-17 19:05:02,703 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:05:02,703 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.0.adapter_down.0.bias
+2026-12-17 19:05:02,703 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.0.adapter_up.weight
+2026-12-17 19:05:02,703 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.0.adapter_up.bias
+2026-12-17 19:05:02,704 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.0.output_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:05:02,704 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.0.output_adapters.adapters.0.adapter_down.0.bias
+2026-12-17 19:05:02,704 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.0.output_adapters.adapters.0.adapter_up.weight
+2026-12-17 19:05:02,704 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.0.output_adapters.adapters.0.adapter_up.bias
+2026-12-17 19:05:02,704 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.1.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:05:02,704 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.1.attention_adapters.adapters.0.adapter_down.0.bias
+2026-12-17 19:05:02,705 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.1.attention_adapters.adapters.0.adapter_up.weight
+2026-12-17 19:05:02,705 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.1.attention_adapters.adapters.0.adapter_up.bias
+2026-12-17 19:05:02,705 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.1.output_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:05:02,705 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.1.output_adapters.adapters.0.adapter_down.0.bias
+2026-12-17 19:05:02,705 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.1.output_adapters.adapters.0.adapter_up.weight
+2026-12-17 19:05:02,705 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.1.output_adapters.adapters.0.adapter_up.bias
+2026-12-17 19:05:02,705 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.2.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:05:02,706 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.2.attention_adapters.adapters.0.adapter_down.0.bias
+2026-12-17 19:05:02,706 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.2.attention_adapters.adapters.0.adapter_up.weight
+2026-12-17 19:05:02,706 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.2.attention_adapters.adapters.0.adapter_up.bias
+2026-12-17 19:05:02,706 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.2.output_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:05:02,706 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.2.output_adapters.adapters.0.adapter_down.0.bias
+2026-12-17 19:05:02,706 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.2.output_adapters.adapters.0.adapter_up.weight
+2026-12-17 19:05:02,707 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.2.output_adapters.adapters.0.adapter_up.bias
+2026-12-17 19:05:02,707 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.3.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:05:02,707 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.3.attention_adapters.adapters.0.adapter_down.0.bias
+2026-12-17 19:05:02,707 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.3.attention_adapters.adapters.0.adapter_up.weight
+2026-12-17 19:05:02,707 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.3.attention_adapters.adapters.0.adapter_up.bias
+2026-12-17 19:05:02,707 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.3.output_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:05:02,708 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.3.output_adapters.adapters.0.adapter_down.0.bias
+2026-12-17 19:05:02,708 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.3.output_adapters.adapters.0.adapter_up.weight
+2026-12-17 19:05:02,708 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.3.output_adapters.adapters.0.adapter_up.bias
+2026-12-17 19:05:02,708 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.4.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:05:02,708 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.4.attention_adapters.adapters.0.adapter_down.0.bias
+2026-12-17 19:05:02,708 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.4.attention_adapters.adapters.0.adapter_up.weight
+2026-12-17 19:05:02,708 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.4.attention_adapters.adapters.0.adapter_up.bias
+2026-12-17 19:05:02,709 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.4.output_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:05:02,709 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.4.output_adapters.adapters.0.adapter_down.0.bias
+2026-12-17 19:05:02,709 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.4.output_adapters.adapters.0.adapter_up.weight
+2026-12-17 19:05:02,709 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.4.output_adapters.adapters.0.adapter_up.bias
+2026-12-17 19:05:02,709 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.5.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:05:02,709 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.5.attention_adapters.adapters.0.adapter_down.0.bias
+2026-12-17 19:05:02,710 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.5.attention_adapters.adapters.0.adapter_up.weight
+2026-12-17 19:05:02,710 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.5.attention_adapters.adapters.0.adapter_up.bias
+2026-12-17 19:05:02,710 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.5.output_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:05:02,710 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.5.output_adapters.adapters.0.adapter_down.0.bias
+2026-12-17 19:05:02,710 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.5.output_adapters.adapters.0.adapter_up.weight
+2026-12-17 19:05:02,710 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.5.output_adapters.adapters.0.adapter_up.bias
+2026-12-17 19:05:02,710 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.6.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:05:02,711 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.6.attention_adapters.adapters.0.adapter_down.0.bias
+2026-12-17 19:05:02,711 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.6.attention_adapters.adapters.0.adapter_up.weight
+2026-12-17 19:05:02,711 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.6.attention_adapters.adapters.0.adapter_up.bias
+2026-12-17 19:05:02,711 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.6.output_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:05:02,711 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.6.output_adapters.adapters.0.adapter_down.0.bias
+2026-12-17 19:05:02,711 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.6.output_adapters.adapters.0.adapter_up.weight
+2026-12-17 19:05:02,711 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.6.output_adapters.adapters.0.adapter_up.bias
+2026-12-17 19:05:02,712 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.7.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:05:02,712 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.7.attention_adapters.adapters.0.adapter_down.0.bias
+2026-12-17 19:05:02,712 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.7.attention_adapters.adapters.0.adapter_up.weight
+2026-12-17 19:05:02,712 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.7.attention_adapters.adapters.0.adapter_up.bias
+2026-12-17 19:05:02,712 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.7.output_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:05:02,712 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.7.output_adapters.adapters.0.adapter_down.0.bias
+2026-12-17 19:05:02,713 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.7.output_adapters.adapters.0.adapter_up.weight
+2026-12-17 19:05:02,713 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.7.output_adapters.adapters.0.adapter_up.bias
+2026-12-17 19:05:02,713 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.8.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:05:02,713 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.8.attention_adapters.adapters.0.adapter_down.0.bias
+2026-12-17 19:05:02,713 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.8.attention_adapters.adapters.0.adapter_up.weight
+2026-12-17 19:05:02,713 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.8.attention_adapters.adapters.0.adapter_up.bias
+2026-12-17 19:05:02,714 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.8.output_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:05:02,714 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.8.output_adapters.adapters.0.adapter_down.0.bias
+2026-12-17 19:05:02,714 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.8.output_adapters.adapters.0.adapter_up.weight
+2026-12-17 19:05:02,714 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.8.output_adapters.adapters.0.adapter_up.bias
+2026-12-17 19:05:02,714 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.9.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:05:02,714 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.9.attention_adapters.adapters.0.adapter_down.0.bias
+2026-12-17 19:05:02,714 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.9.attention_adapters.adapters.0.adapter_up.weight
+2026-12-17 19:05:02,715 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.9.attention_adapters.adapters.0.adapter_up.bias
+2026-12-17 19:05:02,715 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.9.output_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:05:02,715 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.9.output_adapters.adapters.0.adapter_down.0.bias
+2026-12-17 19:05:02,715 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.9.output_adapters.adapters.0.adapter_up.weight
+2026-12-17 19:05:02,715 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.9.output_adapters.adapters.0.adapter_up.bias
+2026-12-17 19:05:02,715 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.10.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:05:02,715 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.10.attention_adapters.adapters.0.adapter_down.0.bias
+2026-12-17 19:05:02,716 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.10.attention_adapters.adapters.0.adapter_up.weight
+2026-12-17 19:05:02,716 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.10.attention_adapters.adapters.0.adapter_up.bias
+2026-12-17 19:05:02,716 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.10.output_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:05:02,717 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.10.output_adapters.adapters.0.adapter_down.0.bias
+2026-12-17 19:05:02,717 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.10.output_adapters.adapters.0.adapter_up.weight
+2026-12-17 19:05:02,717 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.10.output_adapters.adapters.0.adapter_up.bias
+2026-12-17 19:05:02,717 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.11.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:05:02,717 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.11.attention_adapters.adapters.0.adapter_down.0.bias
+2026-12-17 19:05:02,717 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.11.attention_adapters.adapters.0.adapter_up.weight
+2026-12-17 19:05:02,718 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.11.attention_adapters.adapters.0.adapter_up.bias
+2026-12-17 19:05:02,718 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.11.output_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:05:02,718 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.11.output_adapters.adapters.0.adapter_down.0.bias
+2026-12-17 19:05:02,718 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.11.output_adapters.adapters.0.adapter_up.weight
+2026-12-17 19:05:02,718 - 0:10:50 - 0.0s - INFO - __main__ - transformer.h.11.output_adapters.adapters.0.adapter_up.bias
+2026-12-17 19:05:02,718 - 0:10:50 - 0.0s - INFO - __main__ - whole Number of learned parameter: 1.79M
+2026-12-17 19:05:02,718 - 0:10:50 - 0.0s - INFO - __main__ - whole Number of else parameter: 124.45M
+2026-12-17 19:05:02,719 - 0:10:50 - 0.0s - INFO - __main__ - whole Ratio: 1.0143762574210988
+2026-12-17 19:05:02,992 - 0:10:51 - 0.3s - INFO - __main__ - gen token = __SGD.hotel.nlg__ , gen token id = 50263
+2026-12-17 19:05:02,994 - 0:10:51 - 0.0s - WARNING - __main__ - Transfer, using extra data now...
+2026-12-17 19:05:10,126 - 0:10:58 - 7.1s - INFO - utils_myadaptor - 3582
+2026-12-17 19:05:10,127 - 0:10:58 - 0.0s - INFO - utils_myadaptor - 3582
+2026-12-17 19:05:10,127 - 0:10:58 - 0.0s - INFO - utils_myadaptor - 3582
+2026-12-17 19:05:16,240 - 0:11:04 - 6.1s - INFO - utils_myadaptor - Dynamic sampler and collate for train
+2026-12-17 19:05:16,240 - 0:11:04 - 0.0s - INFO - utils_myadaptor - Attention, no extra data detected by sampler
+2026-12-17 19:05:16,240 - 0:11:04 - 0.0s - INFO - utils_myadaptor - Dynamic sampler and collate for test
+2026-12-17 19:05:16,240 - 0:11:04 - 0.0s - INFO - __main__ - len of train dataset: 3582 , max train batch size 8 , num of opt steps: 42984
+2026-12-17 19:05:16,241 - 0:11:04 - 0.0s - INFO - __main__ - name group
+2026-12-17 19:05:16,241 - 0:11:04 - 0.0s - INFO - __main__ - [['transformer.h.0.attention_adapters.adapters.0.adapter_down.0.weight', 'transformer.h.0.attention_adapters.adapters.0.adapter_up.weight', 'transformer.h.0.output_adapters.adapters.0.adapter_down.0.weight', 'transformer.h.0.output_adapters.adapters.0.adapter_up.weight', 'transformer.h.1.attention_adapters.adapters.0.adapter_down.0.weight', 'transformer.h.1.attention_adapters.adapters.0.adapter_up.weight', 'transformer.h.1.output_adapters.adapters.0.adapter_down.0.weight', 'transformer.h.1.output_adapters.adapters.0.adapter_up.weight', 'transformer.h.2.attention_adapters.adapters.0.adapter_down.0.weight', 'transformer.h.2.attention_adapters.adapters.0.adapter_up.weight', 'transformer.h.2.output_adapters.adapters.0.adapter_down.0.weight', 'transformer.h.2.output_adapters.adapters.0.adapter_up.weight', 'transformer.h.3.attention_adapters.adapters.0.adapter_down.0.weight', 'transformer.h.3.attention_adapters.adapters.0.adapter_up.weight', 'transformer.h.3.output_adapters.adapters.0.adapter_down.0.weight', 'transformer.h.3.output_adapters.adapters.0.adapter_up.weight', 'transformer.h.4.attention_adapters.adapters.0.adapter_down.0.weight', 'transformer.h.4.attention_adapters.adapters.0.adapter_up.weight', 'transformer.h.4.output_adapters.adapters.0.adapter_down.0.weight', 'transformer.h.4.output_adapters.adapters.0.adapter_up.weight', 'transformer.h.5.attention_adapters.adapters.0.adapter_down.0.weight', 'transformer.h.5.attention_adapters.adapters.0.adapter_up.weight', 'transformer.h.5.output_adapters.adapters.0.adapter_down.0.weight', 'transformer.h.5.output_adapters.adapters.0.adapter_up.weight', 'transformer.h.6.attention_adapters.adapters.0.adapter_down.0.weight', 'transformer.h.6.attention_adapters.adapters.0.adapter_up.weight', 'transformer.h.6.output_adapters.adapters.0.adapter_down.0.weight', 'transformer.h.6.output_adapters.adapters.0.adapter_up.weight', 'transformer.h.7.attention_adapters.adapters.0.adapter_down.0.weight', 'transformer.h.7.attention_adapters.adapters.0.adapter_up.weight', 'transformer.h.7.output_adapters.adapters.0.adapter_down.0.weight', 'transformer.h.7.output_adapters.adapters.0.adapter_up.weight', 'transformer.h.8.attention_adapters.adapters.0.adapter_down.0.weight', 'transformer.h.8.attention_adapters.adapters.0.adapter_up.weight', 'transformer.h.8.output_adapters.adapters.0.adapter_down.0.weight', 'transformer.h.8.output_adapters.adapters.0.adapter_up.weight', 'transformer.h.9.attention_adapters.adapters.0.adapter_down.0.weight', 'transformer.h.9.attention_adapters.adapters.0.adapter_up.weight', 'transformer.h.9.output_adapters.adapters.0.adapter_down.0.weight', 'transformer.h.9.output_adapters.adapters.0.adapter_up.weight', 'transformer.h.10.attention_adapters.adapters.0.adapter_down.0.weight', 'transformer.h.10.attention_adapters.adapters.0.adapter_up.weight', 'transformer.h.10.output_adapters.adapters.0.adapter_down.0.weight', 'transformer.h.10.output_adapters.adapters.0.adapter_up.weight', 'transformer.h.11.attention_adapters.adapters.0.adapter_down.0.weight', 'transformer.h.11.attention_adapters.adapters.0.adapter_up.weight', 'transformer.h.11.output_adapters.adapters.0.adapter_down.0.weight', 'transformer.h.11.output_adapters.adapters.0.adapter_up.weight'], ['transformer.h.0.attention_adapters.adapters.0.adapter_down.0.bias', 'transformer.h.0.attention_adapters.adapters.0.adapter_up.bias', 'transformer.h.0.output_adapters.adapters.0.adapter_down.0.bias', 'transformer.h.0.output_adapters.adapters.0.adapter_up.bias', 'transformer.h.1.attention_adapters.adapters.0.adapter_down.0.bias', 'transformer.h.1.attention_adapters.adapters.0.adapter_up.bias', 'transformer.h.1.output_adapters.adapters.0.adapter_down.0.bias', 'transformer.h.1.output_adapters.adapters.0.adapter_up.bias', 'transformer.h.2.attention_adapters.adapters.0.adapter_down.0.bias', 'transformer.h.2.attention_adapters.adapters.0.adapter_up.bias', 'transformer.h.2.output_adapters.adapters.0.adapter_down.0.bias', 'transformer.h.2.output_adapters.adapters.0.adapter_up.bias', 'transformer.h.3.attention_adapters.adapters.0.adapter_down.0.bias', 'transformer.h.3.attention_adapters.adapters.0.adapter_up.bias', 'transformer.h.3.output_adapters.adapters.0.adapter_down.0.bias', 'transformer.h.3.output_adapters.adapters.0.adapter_up.bias', 'transformer.h.4.attention_adapters.adapters.0.adapter_down.0.bias', 'transformer.h.4.attention_adapters.adapters.0.adapter_up.bias', 'transformer.h.4.output_adapters.adapters.0.adapter_down.0.bias', 'transformer.h.4.output_adapters.adapters.0.adapter_up.bias', 'transformer.h.5.attention_adapters.adapters.0.adapter_down.0.bias', 'transformer.h.5.attention_adapters.adapters.0.adapter_up.bias', 'transformer.h.5.output_adapters.adapters.0.adapter_down.0.bias', 'transformer.h.5.output_adapters.adapters.0.adapter_up.bias', 'transformer.h.6.attention_adapters.adapters.0.adapter_down.0.bias', 'transformer.h.6.attention_adapters.adapters.0.adapter_up.bias', 'transformer.h.6.output_adapters.adapters.0.adapter_down.0.bias', 'transformer.h.6.output_adapters.adapters.0.adapter_up.bias', 'transformer.h.7.attention_adapters.adapters.0.adapter_down.0.bias', 'transformer.h.7.attention_adapters.adapters.0.adapter_up.bias', 'transformer.h.7.output_adapters.adapters.0.adapter_down.0.bias', 'transformer.h.7.output_adapters.adapters.0.adapter_up.bias', 'transformer.h.8.attention_adapters.adapters.0.adapter_down.0.bias', 'transformer.h.8.attention_adapters.adapters.0.adapter_up.bias', 'transformer.h.8.output_adapters.adapters.0.adapter_down.0.bias', 'transformer.h.8.output_adapters.adapters.0.adapter_up.bias', 'transformer.h.9.attention_adapters.adapters.0.adapter_down.0.bias', 'transformer.h.9.attention_adapters.adapters.0.adapter_up.bias', 'transformer.h.9.output_adapters.adapters.0.adapter_down.0.bias', 'transformer.h.9.output_adapters.adapters.0.adapter_up.bias', 'transformer.h.10.attention_adapters.adapters.0.adapter_down.0.bias', 'transformer.h.10.attention_adapters.adapters.0.adapter_up.bias', 'transformer.h.10.output_adapters.adapters.0.adapter_down.0.bias', 'transformer.h.10.output_adapters.adapters.0.adapter_up.bias', 'transformer.h.11.attention_adapters.adapters.0.adapter_down.0.bias', 'transformer.h.11.attention_adapters.adapters.0.adapter_up.bias', 'transformer.h.11.output_adapters.adapters.0.adapter_down.0.bias', 'transformer.h.11.output_adapters.adapters.0.adapter_up.bias']]
+2026-12-17 19:05:16,242 - 0:11:04 - 0.0s - INFO - __main__ - USE ARGS.ADAM_EPSILON NOW.....
+2026-12-17 19:05:16,243 - 0:11:04 - 0.0s - INFO - __main__ - Start to use Annealling scheduler!
+2026-12-17 19:05:16,244 - 0:11:04 - 0.0s - INFO - __main__ - [[[True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True], [True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]], [[True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True], [True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]], [[True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True], [True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]], [[True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True], [True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]]]
+2026-12-17 19:05:16,244 - 0:11:04 - 0.0s - INFO - __main__ - shared: [True, True, True, True]
+2026-12-17 19:05:16,250 - 0:11:04 - 0.0s - INFO - utils_myadaptor - Prev task id [0 1 2]
+2026-12-17 19:05:16,251 - 0:11:04 - 0.0s - INFO - utils_myadaptor - Extra Start: 1997
+2026-12-17 19:05:35,568 - 0:11:23 - 19.3s - INFO - __main__ - progress 0.223 , lr 1.7E-04 , loss 1.668 , qa loss 1.256 , lm loss 0.412, avg batch size 8.0
+2026-12-17 19:05:54,563 - 0:11:42 - 19.0s - INFO - __main__ - progress 0.447 , lr 1.7E-04 , loss 1.514 , qa loss 1.156 , lm loss 0.358, avg batch size 8.0
+2026-12-17 19:06:16,823 - 0:12:05 - 22.3s - INFO - __main__ - progress 0.670 , lr 1.7E-04 , loss 1.446 , qa loss 1.115 , lm loss 0.331, avg batch size 8.0
+2026-12-17 19:06:38,382 - 0:12:26 - 21.6s - INFO - __main__ - progress 0.893 , lr 1.6E-04 , loss 1.386 , qa loss 1.075 , lm loss 0.312, avg batch size 8.0
+2026-12-17 19:07:41,621 - 0:13:29 - 63.2s - INFO - __main__ - epoch 1/12 done , tot steps 498 , loss 1.33 , qa loss 1.03 , lm loss 0.30, val loss 1.80, vqa loss 1.47, vlm loss 0.33, avg batch size 8.0
+2026-12-17 19:07:41,622 - 0:13:29 - 0.0s - INFO - __main__ - Print para
+2026-12-17 19:07:41,622 - 0:13:29 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:07:41,622 - 0:13:29 - 0.0s - INFO - __main__ - Parameter containing:
+tensor([[ 0.0627, -0.0761,  0.0277,  ...,  0.0078,  0.0190, -0.0259],
+        [-0.0559, -0.0421, -0.0173,  ...,  0.0169,  0.0004, -0.0341],
+        [-0.0171, -0.0729, -0.0634,  ...,  0.0133, -0.0355,  0.0313],
+        ...,
+        [-0.0429, -0.0448,  0.0895,  ...,  0.0209,  0.0483, -0.0257],
+        [-0.0183, -0.0255, -0.0336,  ...,  0.0086, -0.0121,  0.0017],
+        [ 0.0068, -0.0133,  0.0402,  ...,  0.0196,  0.0534, -0.0074]],
+       device='cuda:0', requires_grad=True)
+2026-12-17 19:07:41,639 - 0:13:29 - 0.0s - INFO - utils_myadaptor - Prev task id [0 1 2]
+2026-12-17 19:07:41,640 - 0:13:29 - 0.0s - INFO - utils_myadaptor - Extra Start: 1997
+2026-12-17 19:08:57,909 - 0:14:46 - 76.3s - INFO - __main__ - progress 1.223 , lr 1.6E-04 , loss 1.059 , qa loss 0.833 , lm loss 0.226, avg batch size 8.0
+2026-12-17 19:11:24,005 - 0:17:12 - 146.1s - INFO - __main__ - progress 1.447 , lr 1.5E-04 , loss 1.060 , qa loss 0.837 , lm loss 0.222, avg batch size 8.0
+2026-12-17 19:13:25,551 - 0:19:13 - 121.5s - INFO - __main__ - progress 1.670 , lr 1.5E-04 , loss 1.043 , qa loss 0.826 , lm loss 0.216, avg batch size 8.0
+2026-12-17 19:14:59,528 - 0:20:47 - 94.0s - INFO - __main__ - progress 1.893 , lr 1.5E-04 , loss 1.034 , qa loss 0.821 , lm loss 0.213, avg batch size 8.0
+2026-12-17 19:17:16,160 - 0:23:04 - 136.6s - INFO - __main__ - epoch 2/12 done , tot steps 996 , loss 1.02 , qa loss 0.81 , lm loss 0.21, val loss 1.63, vqa loss 1.35, vlm loss 0.28, avg batch size 8.0
+2026-12-17 19:17:16,160 - 0:23:04 - 0.0s - INFO - __main__ - Print para
+2026-12-17 19:17:16,161 - 0:23:04 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:17:16,161 - 0:23:04 - 0.0s - INFO - __main__ - Parameter containing:
+tensor([[ 0.0664, -0.0755,  0.0343,  ...,  0.0119,  0.0170, -0.0255],
+        [-0.0562, -0.0343, -0.0262,  ...,  0.0130,  0.0042, -0.0316],
+        [-0.0159, -0.0801, -0.0646,  ...,  0.0104, -0.0348,  0.0337],
+        ...,
+        [-0.0438, -0.0487,  0.0898,  ...,  0.0190,  0.0445, -0.0238],
+        [-0.0123, -0.0255, -0.0351,  ...,  0.0140, -0.0139,  0.0013],
+        [ 0.0068, -0.0198,  0.0430,  ...,  0.0215,  0.0507, -0.0086]],
+       device='cuda:0', requires_grad=True)
+2026-12-17 19:17:16,166 - 0:23:04 - 0.0s - INFO - utils_myadaptor - Prev task id [0 1 2]
+2026-12-17 19:17:16,166 - 0:23:04 - 0.0s - INFO - utils_myadaptor - Extra Start: 1997
+2026-12-17 19:17:52,722 - 0:23:40 - 36.6s - INFO - __main__ - progress 2.223 , lr 1.4E-04 , loss 0.962 , qa loss 0.765 , lm loss 0.197, avg batch size 8.0
+2026-12-17 19:18:29,856 - 0:24:18 - 37.1s - INFO - __main__ - progress 2.447 , lr 1.4E-04 , loss 0.943 , qa loss 0.749 , lm loss 0.194, avg batch size 8.0
+2026-12-17 19:19:06,820 - 0:24:55 - 37.0s - INFO - __main__ - progress 2.670 , lr 1.4E-04 , loss 0.944 , qa loss 0.752 , lm loss 0.192, avg batch size 8.0
+2026-12-17 19:19:46,522 - 0:25:34 - 39.7s - INFO - __main__ - progress 2.893 , lr 1.3E-04 , loss 0.943 , qa loss 0.751 , lm loss 0.192, avg batch size 8.0
+2026-12-17 19:21:01,217 - 0:26:49 - 74.7s - INFO - __main__ - epoch 3/12 done , tot steps 1494 , loss 0.94 , qa loss 0.75 , lm loss 0.19, val loss 1.57, vqa loss 1.31, vlm loss 0.27, avg batch size 8.0
+2026-12-17 19:21:01,218 - 0:26:49 - 0.0s - INFO - __main__ - Print para
+2026-12-17 19:21:01,218 - 0:26:49 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:21:01,218 - 0:26:49 - 0.0s - INFO - __main__ - Parameter containing:
+tensor([[ 0.0661, -0.0698,  0.0311,  ...,  0.0127,  0.0212, -0.0275],
+        [-0.0580, -0.0375, -0.0330,  ...,  0.0065, -0.0002, -0.0337],
+        [-0.0164, -0.0764, -0.0646,  ...,  0.0134, -0.0341,  0.0387],
+        ...,
+        [-0.0444, -0.0536,  0.0919,  ...,  0.0193,  0.0423, -0.0277],
+        [-0.0134, -0.0187, -0.0400,  ...,  0.0095, -0.0114,  0.0063],
+        [ 0.0077, -0.0199,  0.0412,  ...,  0.0244,  0.0481, -0.0119]],
+       device='cuda:0', requires_grad=True)
+2026-12-17 19:21:01,224 - 0:26:49 - 0.0s - INFO - utils_myadaptor - Prev task id [0 1 2]
+2026-12-17 19:21:01,224 - 0:26:49 - 0.0s - INFO - utils_myadaptor - Extra Start: 1997
+2026-12-17 19:22:37,187 - 0:28:25 - 96.0s - INFO - __main__ - progress 3.223 , lr 1.3E-04 , loss 0.884 , qa loss 0.703 , lm loss 0.181, avg batch size 8.0
+2026-12-17 19:24:20,996 - 0:30:09 - 103.8s - INFO - __main__ - progress 3.447 , lr 1.3E-04 , loss 0.899 , qa loss 0.718 , lm loss 0.181, avg batch size 8.0
+2026-12-17 19:26:01,818 - 0:31:50 - 100.8s - INFO - __main__ - progress 3.670 , lr 1.2E-04 , loss 0.890 , qa loss 0.708 , lm loss 0.182, avg batch size 8.0
+2026-12-17 19:27:43,016 - 0:33:31 - 101.2s - INFO - __main__ - progress 3.893 , lr 1.2E-04 , loss 0.886 , qa loss 0.705 , lm loss 0.181, avg batch size 8.0
+2026-12-17 19:32:45,873 - 0:38:34 - 302.9s - INFO - __main__ - epoch 4/12 done , tot steps 1992 , loss 0.88 , qa loss 0.70 , lm loss 0.18, val loss 1.55, vqa loss 1.29, vlm loss 0.26, avg batch size 8.0
+2026-12-17 19:32:45,873 - 0:38:34 - 0.0s - INFO - __main__ - Print para
+2026-12-17 19:32:45,874 - 0:38:34 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:32:45,874 - 0:38:34 - 0.0s - INFO - __main__ - Parameter containing:
+tensor([[ 0.0683, -0.0674,  0.0306,  ...,  0.0112,  0.0197, -0.0249],
+        [-0.0587, -0.0374, -0.0306,  ...,  0.0015, -0.0033, -0.0316],
+        [-0.0142, -0.0779, -0.0684,  ...,  0.0128, -0.0331,  0.0359],
+        ...,
+        [-0.0426, -0.0567,  0.0904,  ...,  0.0192,  0.0388, -0.0282],
+        [-0.0133, -0.0198, -0.0420,  ...,  0.0085, -0.0122,  0.0051],
+        [ 0.0038, -0.0233,  0.0383,  ...,  0.0280,  0.0476, -0.0116]],
+       device='cuda:0', requires_grad=True)
+2026-12-17 19:32:45,884 - 0:38:34 - 0.0s - INFO - utils_myadaptor - Prev task id [0 1 2]
+2026-12-17 19:32:45,885 - 0:38:34 - 0.0s - INFO - utils_myadaptor - Extra Start: 1997
+2026-12-17 19:37:12,302 - 0:43:00 - 266.4s - INFO - __main__ - progress 4.223 , lr 1.1E-04 , loss 0.849 , qa loss 0.673 , lm loss 0.176, avg batch size 8.0
+2026-12-17 19:41:17,867 - 0:47:06 - 245.6s - INFO - __main__ - progress 4.447 , lr 1.1E-04 , loss 0.835 , qa loss 0.662 , lm loss 0.173, avg batch size 8.0
+2026-12-17 19:45:15,497 - 0:51:03 - 237.6s - INFO - __main__ - progress 4.670 , lr 1.1E-04 , loss 0.835 , qa loss 0.662 , lm loss 0.173, avg batch size 8.0
+2026-12-17 19:49:15,112 - 0:55:03 - 239.6s - INFO - __main__ - progress 4.893 , lr 1.1E-04 , loss 0.832 , qa loss 0.659 , lm loss 0.173, avg batch size 8.0
+2026-12-17 19:54:05,496 - 0:59:53 - 290.4s - INFO - __main__ - epoch 5/12 done , tot steps 2490 , loss 0.83 , qa loss 0.66 , lm loss 0.17, val loss 1.52, vqa loss 1.27, vlm loss 0.25, avg batch size 8.0
+2026-12-17 19:54:05,496 - 0:59:53 - 0.0s - INFO - __main__ - Print para
+2026-12-17 19:54:05,496 - 0:59:53 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 19:54:05,496 - 0:59:53 - 0.0s - INFO - __main__ - Parameter containing:
+tensor([[ 0.0682, -0.0664,  0.0295,  ...,  0.0126,  0.0192, -0.0260],
+        [-0.0588, -0.0360, -0.0275,  ...,  0.0059, -0.0069, -0.0345],
+        [-0.0115, -0.0783, -0.0661,  ...,  0.0076, -0.0329,  0.0361],
+        ...,
+        [-0.0411, -0.0576,  0.0905,  ...,  0.0195,  0.0339, -0.0248],
+        [-0.0151, -0.0221, -0.0448,  ...,  0.0033, -0.0090,  0.0056],
+        [ 0.0029, -0.0237,  0.0368,  ...,  0.0313,  0.0465, -0.0103]],
+       device='cuda:0', requires_grad=True)
+2026-12-17 19:54:05,509 - 0:59:53 - 0.0s - INFO - utils_myadaptor - Prev task id [0 1 2]
+2026-12-17 19:54:05,509 - 0:59:53 - 0.0s - INFO - utils_myadaptor - Extra Start: 1997
+2026-12-17 19:56:45,971 - 1:02:34 - 160.5s - INFO - __main__ - progress 5.223 , lr 1.0E-04 , loss 0.791 , qa loss 0.624 , lm loss 0.167, avg batch size 8.0
+2026-12-17 19:59:25,590 - 1:05:13 - 159.6s - INFO - __main__ - progress 5.447 , lr 9.7E-05 , loss 0.804 , qa loss 0.637 , lm loss 0.167, avg batch size 8.0
+2026-12-17 20:01:59,355 - 1:07:47 - 153.8s - INFO - __main__ - progress 5.670 , lr 9.4E-05 , loss 0.805 , qa loss 0.639 , lm loss 0.166, avg batch size 8.0
+2026-12-17 20:06:56,293 - 1:12:44 - 296.9s - INFO - __main__ - progress 5.893 , lr 9.1E-05 , loss 0.809 , qa loss 0.643 , lm loss 0.166, avg batch size 8.0
+2026-12-17 20:14:01,237 - 1:19:49 - 424.9s - INFO - __main__ - epoch 6/12 done , tot steps 2988 , loss 0.80 , qa loss 0.63 , lm loss 0.17, val loss 1.50, vqa loss 1.25, vlm loss 0.25, avg batch size 8.0
+2026-12-17 20:14:01,238 - 1:19:49 - 0.0s - INFO - __main__ - Print para
+2026-12-17 20:14:01,238 - 1:19:49 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 20:14:01,238 - 1:19:49 - 0.0s - INFO - __main__ - Parameter containing:
+tensor([[ 0.0717, -0.0668,  0.0290,  ...,  0.0141,  0.0179, -0.0298],
+        [-0.0592, -0.0383, -0.0271,  ...,  0.0025, -0.0048, -0.0337],
+        [-0.0081, -0.0769, -0.0677,  ...,  0.0075, -0.0343,  0.0345],
+        ...,
+        [-0.0415, -0.0595,  0.0942,  ...,  0.0177,  0.0344, -0.0217],
+        [-0.0152, -0.0209, -0.0456,  ...,  0.0070, -0.0108,  0.0048],
+        [ 0.0037, -0.0252,  0.0365,  ...,  0.0325,  0.0473, -0.0106]],
+       device='cuda:0', requires_grad=True)
+2026-12-17 20:14:01,247 - 1:19:49 - 0.0s - INFO - utils_myadaptor - Prev task id [0 1 2]
+2026-12-17 20:14:01,247 - 1:19:49 - 0.0s - INFO - utils_myadaptor - Extra Start: 1997
+2026-12-17 20:17:20,150 - 1:23:08 - 198.9s - INFO - __main__ - progress 6.223 , lr 8.5E-05 , loss 0.770 , qa loss 0.607 , lm loss 0.163, avg batch size 8.0
+2026-12-17 20:20:44,280 - 1:26:32 - 204.1s - INFO - __main__ - progress 6.447 , lr 8.2E-05 , loss 0.773 , qa loss 0.609 , lm loss 0.164, avg batch size 8.0
+2026-12-17 20:25:27,271 - 1:31:15 - 283.0s - INFO - __main__ - progress 6.670 , lr 7.9E-05 , loss 0.768 , qa loss 0.605 , lm loss 0.163, avg batch size 8.0
+2026-12-17 20:30:08,519 - 1:35:56 - 281.2s - INFO - __main__ - progress 6.893 , lr 7.6E-05 , loss 0.771 , qa loss 0.608 , lm loss 0.163, avg batch size 8.0
+2026-12-17 20:35:59,589 - 1:41:47 - 351.1s - INFO - __main__ - epoch 7/12 done , tot steps 3486 , loss 0.78 , qa loss 0.61 , lm loss 0.16, val loss 1.50, vqa loss 1.26, vlm loss 0.24, avg batch size 8.0
+2026-12-17 20:35:59,589 - 1:41:47 - 0.0s - INFO - __main__ - Print para
+2026-12-17 20:35:59,590 - 1:41:47 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 20:35:59,590 - 1:41:47 - 0.0s - INFO - __main__ - Parameter containing:
+tensor([[ 0.0718, -0.0667,  0.0284,  ...,  0.0134,  0.0178, -0.0284],
+        [-0.0577, -0.0353, -0.0297,  ...,  0.0033, -0.0045, -0.0338],
+        [-0.0094, -0.0792, -0.0665,  ...,  0.0078, -0.0363,  0.0341],
+        ...,
+        [-0.0433, -0.0623,  0.0938,  ...,  0.0173,  0.0334, -0.0214],
+        [-0.0164, -0.0189, -0.0415,  ...,  0.0074, -0.0100,  0.0052],
+        [ 0.0009, -0.0271,  0.0344,  ...,  0.0335,  0.0478, -0.0109]],
+       device='cuda:0', requires_grad=True)
+2026-12-17 20:35:59,601 - 1:41:47 - 0.0s - INFO - utils_myadaptor - Prev task id [0 1 2]
+2026-12-17 20:35:59,601 - 1:41:47 - 0.0s - INFO - utils_myadaptor - Extra Start: 1997
+2026-12-17 20:39:10,734 - 1:44:58 - 191.1s - INFO - __main__ - progress 7.223 , lr 7.1E-05 , loss 0.747 , qa loss 0.590 , lm loss 0.157, avg batch size 8.0
+2026-12-17 20:42:23,836 - 1:48:12 - 193.1s - INFO - __main__ - progress 7.447 , lr 6.8E-05 , loss 0.753 , qa loss 0.595 , lm loss 0.158, avg batch size 8.0
+2026-12-17 20:45:40,044 - 1:51:28 - 196.2s - INFO - __main__ - progress 7.670 , lr 6.5E-05 , loss 0.758 , qa loss 0.600 , lm loss 0.158, avg batch size 8.0
+2026-12-17 20:48:49,528 - 1:54:37 - 189.5s - INFO - __main__ - progress 7.893 , lr 6.2E-05 , loss 0.759 , qa loss 0.600 , lm loss 0.159, avg batch size 8.0
+2026-12-17 20:52:45,572 - 1:58:33 - 236.0s - INFO - __main__ - epoch 8/12 done , tot steps 3984 , loss 0.76 , qa loss 0.60 , lm loss 0.16, val loss 1.51, vqa loss 1.27, vlm loss 0.24, avg batch size 8.0
+2026-12-17 20:52:45,572 - 1:58:33 - 0.0s - INFO - __main__ - Print para
+2026-12-17 20:52:45,572 - 1:58:33 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 20:52:45,573 - 1:58:33 - 0.0s - INFO - __main__ - Parameter containing:
+tensor([[ 0.0692, -0.0653,  0.0289,  ...,  0.0152,  0.0188, -0.0282],
+        [-0.0578, -0.0360, -0.0294,  ...,  0.0014, -0.0042, -0.0332],
+        [-0.0081, -0.0783, -0.0643,  ...,  0.0065, -0.0365,  0.0341],
+        ...,
+        [-0.0432, -0.0624,  0.0952,  ...,  0.0166,  0.0324, -0.0221],
+        [-0.0147, -0.0177, -0.0440,  ...,  0.0056, -0.0109,  0.0033],
+        [-0.0006, -0.0274,  0.0342,  ...,  0.0333,  0.0481, -0.0091]],
+       device='cuda:0', requires_grad=True)
+2026-12-17 20:52:45,583 - 1:58:33 - 0.0s - INFO - utils_myadaptor - Prev task id [0 1 2]
+2026-12-17 20:52:45,584 - 1:58:33 - 0.0s - INFO - utils_myadaptor - Extra Start: 1997
+2026-12-17 20:54:36,449 - 2:00:24 - 110.9s - INFO - __main__ - progress 8.223 , lr 5.6E-05 , loss 0.713 , qa loss 0.559 , lm loss 0.155, avg batch size 8.0
+2026-12-17 20:56:29,367 - 2:02:17 - 112.9s - INFO - __main__ - progress 8.447 , lr 5.3E-05 , loss 0.714 , qa loss 0.558 , lm loss 0.156, avg batch size 8.0
+2026-12-17 20:58:18,425 - 2:04:06 - 109.1s - INFO - __main__ - progress 8.670 , lr 5.0E-05 , loss 0.723 , qa loss 0.569 , lm loss 0.155, avg batch size 8.0
+2026-12-17 21:00:10,040 - 2:05:58 - 111.6s - INFO - __main__ - progress 8.893 , lr 4.7E-05 , loss 0.730 , qa loss 0.574 , lm loss 0.155, avg batch size 8.0
+2026-12-17 21:02:45,347 - 2:08:33 - 155.3s - INFO - __main__ - epoch 9/12 done , tot steps 4482 , loss 0.73 , qa loss 0.58 , lm loss 0.16, val loss 1.49, vqa loss 1.25, vlm loss 0.24, avg batch size 8.0
+2026-12-17 21:02:45,347 - 2:08:33 - 0.0s - INFO - __main__ - Print para
+2026-12-17 21:02:45,347 - 2:08:33 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 21:02:45,347 - 2:08:33 - 0.0s - INFO - __main__ - Parameter containing:
+tensor([[ 0.0682, -0.0636,  0.0290,  ...,  0.0155,  0.0188, -0.0275],
+        [-0.0573, -0.0362, -0.0298,  ...,  0.0009, -0.0040, -0.0339],
+        [-0.0076, -0.0786, -0.0643,  ...,  0.0071, -0.0373,  0.0345],
+        ...,
+        [-0.0431, -0.0623,  0.0944,  ...,  0.0163,  0.0333, -0.0218],
+        [-0.0149, -0.0158, -0.0441,  ...,  0.0045, -0.0116,  0.0028],
+        [-0.0016, -0.0293,  0.0333,  ...,  0.0336,  0.0487, -0.0092]],
+       device='cuda:0', requires_grad=True)
+2026-12-17 21:02:45,363 - 2:08:33 - 0.0s - INFO - utils_myadaptor - Prev task id [0 1 2]
+2026-12-17 21:02:45,363 - 2:08:33 - 0.0s - INFO - utils_myadaptor - Extra Start: 1997
+2026-12-17 21:04:22,114 - 2:10:10 - 96.8s - INFO - __main__ - progress 9.223 , lr 4.2E-05 , loss 0.704 , qa loss 0.552 , lm loss 0.152, avg batch size 8.0
+2026-12-17 21:05:56,890 - 2:11:45 - 94.8s - INFO - __main__ - progress 9.447 , lr 3.9E-05 , loss 0.716 , qa loss 0.561 , lm loss 0.155, avg batch size 8.0
+2026-12-17 21:07:39,173 - 2:13:27 - 102.3s - INFO - __main__ - progress 9.670 , lr 3.6E-05 , loss 0.721 , qa loss 0.567 , lm loss 0.155, avg batch size 8.0
+2026-12-17 21:09:16,788 - 2:15:05 - 97.6s - INFO - __main__ - progress 9.893 , lr 3.3E-05 , loss 0.723 , qa loss 0.570 , lm loss 0.154, avg batch size 8.0
+2026-12-17 21:11:24,673 - 2:17:12 - 127.9s - INFO - __main__ - epoch 10/12 done , tot steps 4980 , loss 0.72 , qa loss 0.57 , lm loss 0.15, val loss 1.48, vqa loss 1.25, vlm loss 0.24, avg batch size 8.0
+2026-12-17 21:11:24,673 - 2:17:12 - 0.0s - INFO - __main__ - Print para
+2026-12-17 21:11:24,673 - 2:17:12 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 21:11:24,673 - 2:17:12 - 0.0s - INFO - __main__ - Parameter containing:
+tensor([[ 0.0693, -0.0634,  0.0285,  ...,  0.0156,  0.0194, -0.0273],
+        [-0.0578, -0.0355, -0.0293,  ...,  0.0003, -0.0042, -0.0341],
+        [-0.0076, -0.0789, -0.0642,  ...,  0.0078, -0.0377,  0.0359],
+        ...,
+        [-0.0447, -0.0632,  0.0949,  ...,  0.0168,  0.0338, -0.0202],
+        [-0.0163, -0.0165, -0.0424,  ...,  0.0054, -0.0121,  0.0031],
+        [-0.0024, -0.0296,  0.0332,  ...,  0.0327,  0.0500, -0.0082]],
+       device='cuda:0', requires_grad=True)
+2026-12-17 21:11:24,683 - 2:17:12 - 0.0s - INFO - utils_myadaptor - Prev task id [0 1 2]
+2026-12-17 21:11:24,684 - 2:17:12 - 0.0s - INFO - utils_myadaptor - Extra Start: 1997
+2026-12-17 21:11:45,437 - 2:17:33 - 20.8s - INFO - __main__ - progress 10.223 , lr 2.7E-05 , loss 0.686 , qa loss 0.533 , lm loss 0.152, avg batch size 8.0
+2026-12-17 21:12:05,487 - 2:17:53 - 20.1s - INFO - __main__ - progress 10.447 , lr 2.4E-05 , loss 0.695 , qa loss 0.545 , lm loss 0.151, avg batch size 8.0
+2026-12-17 21:12:23,391 - 2:18:11 - 17.9s - INFO - __main__ - progress 10.670 , lr 2.1E-05 , loss 0.702 , qa loss 0.551 , lm loss 0.151, avg batch size 8.0
+2026-12-17 21:12:42,327 - 2:18:30 - 18.9s - INFO - __main__ - progress 10.893 , lr 1.8E-05 , loss 0.708 , qa loss 0.556 , lm loss 0.152, avg batch size 8.0
+2026-12-17 21:13:47,234 - 2:19:35 - 64.9s - INFO - __main__ - epoch 11/12 done , tot steps 5478 , loss 0.71 , qa loss 0.56 , lm loss 0.15, val loss 1.48, vqa loss 1.24, vlm loss 0.24, avg batch size 8.0
+2026-12-17 21:13:47,234 - 2:19:35 - 0.0s - INFO - __main__ - Print para
+2026-12-17 21:13:47,234 - 2:19:35 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 21:13:47,234 - 2:19:35 - 0.0s - INFO - __main__ - Parameter containing:
+tensor([[ 0.0699, -0.0628,  0.0287,  ...,  0.0156,  0.0200, -0.0273],
+        [-0.0579, -0.0354, -0.0294,  ...,  0.0003, -0.0041, -0.0336],
+        [-0.0073, -0.0790, -0.0637,  ...,  0.0078, -0.0382,  0.0360],
+        ...,
+        [-0.0451, -0.0634,  0.0954,  ...,  0.0166,  0.0331, -0.0196],
+        [-0.0167, -0.0162, -0.0423,  ...,  0.0058, -0.0120,  0.0032],
+        [-0.0030, -0.0299,  0.0337,  ...,  0.0336,  0.0498, -0.0076]],
+       device='cuda:0', requires_grad=True)
+2026-12-17 21:13:47,244 - 2:19:35 - 0.0s - INFO - utils_myadaptor - Prev task id [0 1 2]
+2026-12-17 21:13:47,244 - 2:19:35 - 0.0s - INFO - utils_myadaptor - Extra Start: 1997
+2026-12-17 21:15:28,472 - 2:21:16 - 101.2s - INFO - __main__ - progress 11.223 , lr 1.3E-05 , loss 0.694 , qa loss 0.542 , lm loss 0.152, avg batch size 8.0
+2026-12-17 21:17:05,172 - 2:22:53 - 96.7s - INFO - __main__ - progress 11.447 , lr 9.6E-06 , loss 0.708 , qa loss 0.556 , lm loss 0.152, avg batch size 8.0
+2026-12-17 21:18:54,118 - 2:24:42 - 108.9s - INFO - __main__ - progress 11.670 , lr 6.7E-06 , loss 0.704 , qa loss 0.552 , lm loss 0.153, avg batch size 8.0
+2026-12-17 21:22:00,459 - 2:27:48 - 186.3s - INFO - __main__ - progress 11.893 , lr 3.8E-06 , loss 0.701 , qa loss 0.550 , lm loss 0.152, avg batch size 8.0
+2026-12-17 21:26:37,709 - 2:32:25 - 277.2s - INFO - __main__ - epoch 12/12 done , tot steps 5976 , loss 0.70 , qa loss 0.55 , lm loss 0.15, val loss 1.49, vqa loss 1.25, vlm loss 0.24, avg batch size 8.0
+2026-12-17 21:26:37,710 - 2:32:25 - 0.0s - INFO - __main__ - Print para
+2026-12-17 21:26:37,710 - 2:32:25 - 0.0s - INFO - __main__ - transformer.h.0.attention_adapters.adapters.0.adapter_down.0.weight
+2026-12-17 21:26:37,710 - 2:32:25 - 0.0s - INFO - __main__ - Parameter containing:
+tensor([[ 7.0116e-02, -6.2604e-02,  2.8380e-02,  ...,  1.5630e-02,
+          2.0091e-02, -2.7478e-02],
+        [-5.7661e-02, -3.5088e-02, -2.9328e-02,  ...,  3.9705e-05,
+         -4.2842e-03, -3.3953e-02],
+        [-7.4737e-03, -7.8726e-02, -6.3632e-02,  ...,  8.0870e-03,
+         -3.8239e-02,  3.6037e-02],
+        ...,
+        [-4.5287e-02, -6.3399e-02,  9.5329e-02,  ...,  1.6694e-02,
+          3.3124e-02, -1.9566e-02],
+        [-1.6521e-02, -1.6130e-02, -4.2211e-02,  ...,  6.0655e-03,
+         -1.2217e-02,  3.3208e-03],
+        [-3.0900e-03, -3.0246e-02,  3.3552e-02,  ...,  3.3836e-02,
+          4.9837e-02, -7.5538e-03]], device='cuda:0', requires_grad=True)
+2026-12-17 21:26:40,640 - 2:32:28 - 2.9s - INFO - __main__ - MODEL SAVED!
+Layer:0
+['0', '0', '0']
+Layer:1
+['0', '0', '0']
+Layer:2
+['0', '0', '0']
+Layer:3
+['0', '0', '0']
+Layer:4
+['0', '0', '0']
+Layer:5
+['0', '0', '0']
+Layer:6
+['0', '0', '0']
+Layer:7
+['0', '0', '0']
+Layer:8
+['0', '0', '0']
+Layer:9
+['0', '0', '0']
+Layer:10
+['0', '0', '0']
+Layer:11
+['0', '0', '0']
+[['0' '0' '0']
+ ['0' '0' '0']
+ ['0' '0' '0']
+ ['0' '0' '0']
+ ['0' '0' '0']
+ ['0' '0' '0']
+ ['0' '0' '0']
+ ['0' '0' '0']
+ ['0' '0' '0']
+ ['0' '0' '0']
+ ['0' '0' '0']
+ ['0' '0' '0']]
+Layer:0
+['0', '0', '0']
+Layer:1
+['0', '0', '0']
+Layer:2
+['0', '0', '0']
+Layer:3
+['0', '0', '0']
+Layer:4
+['0', '0', '0']
+Layer:5
+['0', '0', '0']
+Layer:6
+['0', '0', '0']
+Layer:7
+['0', '0', '0']
+Layer:8
+['0', '0', '0']
+Layer:9
+['0', '0', '0']
+Layer:10
+['0', '0', '0']
+Layer:11
+['0', '0', '0']
+[['0' '0' '0']
+ ['0' '0' '0']
+ ['0' '0' '0']
+ ['0' '0' '0']
+ ['0' '0' '0']
+ ['0' '0' '0']
+ ['0' '0' '0']
+ ['0' '0' '0']
+ ['0' '0' '0']
+ ['0' '0' '0']
+ ['0' '0' '0']
+ ['0' '0' '0']]
+Stack[3]
+Layer:0
+['0', '0', '0', '0']
+Layer:1
+['0', '0', '0', '0']
+Layer:2
+['0', '0', '0', '0']
+Layer:3
+['0', '0', '0', '0']
+Layer:4
+['0', '0', '0', '0']
+Layer:5
+['0', '0', '0', '0']
+Layer:6
+['0', '0', '0', '0']
+Layer:7
+['0', '0', '0', '0']
+Layer:8
+['0', '0', '0', '0']
+Layer:9
+['0', '0', '0', '0']
+Layer:10
+['0', '0', '0', '0']
+Layer:11
+['0', '0', '0', '0']
+[False, False, False, False, False, False, False, False, False, False, False, False]
+Layer:0
+['0', '0', '0', '0']
+Layer:1
+['0', '0', '0', '0']
+Layer:2
+['0', '0', '0', '0']
+Layer:3
+['0', '0', '0', '0']
+Layer:4
+['0', '0', '0', '0']
+Layer:5
+['0', '0', '0', '0']
+Layer:6
+['0', '0', '0', '0']
+Layer:7
+['0', '0', '0', '0']
+Layer:8
+['0', '0', '0', '0']
+Layer:9
+['0', '0', '0', '0']
+Layer:10
+['0', '0', '0', '0']
+Layer:11
+['0', '0', '0', '0']
+[['0' '0' '0' '0']
+ ['0' '0' '0' '0']
+ ['0' '0' '0' '0']
+ ['0' '0' '0' '0']
+ ['0' '0' '0' '0']
+ ['0' '0' '0' '0']
+ ['0' '0' '0' '0']
+ ['0' '0' '0' '0']
+ ['0' '0' '0' '0']
+ ['0' '0' '0' '0']
+ ['0' '0' '0' '0']
+ ['0' '0' '0' '0']]
+Stack[0]
+TOKENIZER ORIGIN LEN: 50257

@@ -1,0 +1,600 @@
+y,pred
+['I have successfully booked the house.'],The reservation was successful.
+['Your booking is successfully done.'],your reservation has been successfully placed.
+['It has been booked'],Your reservation has been booked successfully
+['Your reservation has been made.'],your reservation is successful.
+"['Okay, your reservation was a complete success. Anything else?']",I've reserved your room.
+['Your reservation has been made.'],Your reservation was confirmed.
+['Your reservation has been made.'],You have successfully made the reservation.
+['Your reservation was successfully booked.'],Ok so I have reserved the house for you
+['Reservation made successfully.'],I've made reservation
+['Your reservation is successful.'],Your booking has been made.
+['Your reservation has been made.'],Reservation is successful.
+['its is done'],Your room is booked.
+['Reservation made scuccessfully.'],The room has been reserved
+"['Okay, your reservation was a success! Anything else?']",Your reservation was confirmed.
+"[""I've booked the house for you.""]",I have made the booking
+['Your reservation is confirmed.'],Your booking is successful.
+['Reservation is confirmed.'],Your booking was made successfully.
+['Your reservation is successful.'],Your reservation has been made.
+['There are no rooms available. Is there anything else I can help you with?'],"Unfortunately, there are no available rooms that match your requirements. Can I help you with something else?"
+"[""You've successfully made the reservation""]",Reservation successfully completed.
+['Okay your stay at the hotel has been made.'],Your reservation is successful!
+"[""Looks like there's no rooms available for what you requested. Anything else I can help you with?""]",I couldn't make any reservation. Can I help you with anything else?
+['Your reservation is complete.'],Your reservation is complete!
+"[""Perfect! You've successfully made the reservation.""]",I have made the reservation.
+['Reservation was successful.'],Your booking completed.
+"[""I'm sorry, but there are no rooms available meeting the criteria you specified. Can I help with anything else?""]","If this doesn't work, you might try another option. Is there anything else I can assist with?"
+['Your booking is complete and your room has been reserved.'],Reservation successful.
+['The reservation is complete.'],your reservation is complete.
+['It is in New York.'],The location of New York is New York
+['The total is 1827 dollars.'],The cost will be 1800 dollars.
+"[""I'm sorry to inform you that there are no rooms in the hotel meeting your requirements at this time. Do you want to try reserving something else?""]",I can't find the room your reservation is in. Can I help you with anything else?
+"[""That's all done for you. Is there anything else I can help you with?""]",I made your reservation
+['The reservation is confirmed.'],"Ok, I have successfully reserved your house."
+"['Perfect, your reservation has been made.']",Your reservation has been made.
+['Your reservation is successful.'],The reservation was successful.
+['Your reservation has successfully been made.'],Yes the reservation has been made.
+['Okay. I have made the reservation for you.'],Reservation successful.
+['Your reservation was successfully made.'],You've made the booking.
+['You got a successful reservation.'],The reservation has been successful.
+['Your reservation is successful.'],Your reservation was made successfully.
+['Your booking is done.'],Your booking was successful!
+['Your reservation is confirmed.'],Your reservation is now made to the house
+['Your reservation is made.'],I've made the reservation.
+"['Congratulations, your rooms have been booked.']",Reservation successfully completed.
+['I have went ahead and made those reservations for you.'],You've made the reservation
+['Your booking was confirmed.'],Your room has been booked.
+['The reservation has been made.'],"Great, I have booked."
+['Your booking was confirmed.'],Your reservation is successfully completed.
+['The reservation has been made.'],I have booked the hotel
+['The reservation has been successfully completed.'],The reservation was made.
+['I have made the hotel booking successfully.'],I have made a reservation.
+['Your reservation has been made at the hotel.'],Your booking has been made.
+"[""I've booked the room for you.""]",I've made the reservation.
+['Nope. Smoking is prohibited in the property.'],No. No smoking allowed.
+"['No, smoking is not allowed on the hotel.']","No smoking, it does not allow pets."
+"['Yes, you can smoke at this hotel?']","Yes, it does allow smoking."
+"['The cost is $1,728.']","You'll be paying $1,728 per room."
+"['Yes, the hotel has free wifi for guests in the rooms and in the lobby.']","Yes, it does."
+['It sure does'],Yes. There is wifi.
+['There is no wifi.'],"No. Unfortunately, this hotel does not have wifi."
+"['No, it does not have wifi.']","No, they do not have wifi."
+"['Unfortunately, the hotel restricts pets from entering.']",They do not allow pets.
+['The address of the hotel is 1100 H street.'],Their address is 1100 H street.
+['The hotel is located at 11 Howard Street'],The address of the house is 11 Howard Street.
+"['THe total price of that place is $1,728.']","The total cost of this house is $1,728."
+"[""The hotel's address is 5 Cavell Street.""]",5 Cavell Street
+['It costs $150 per night.'],"The room cost is $150 a night, yes."
+['The room cost is $465 per night'],It costs $465.
+['It was $198 a night'],The total cost is $198 per night.
+['The rooms are $312 per night.'],"It costs $312 per night, does your booking seem okay?"
+"[""Of course, the hotel's address is 15 East Ohio Street.""]",The first part is located at 15 East Ohio Street.
+['The room at this hotel will cost you $208 per night.'],The room will cost you $208 per night.
+"['Yes, it does']","Yes, there is laundry service."
+['The place has laundry service.'],"Yes, there is a laundry service."
+['Yes it is.'],"Yes, it does have laundry service."
+"['Yes, this place has laundry service.']","Yes, laundry is available."
+['It does!'],"Yes, there is a laundry service available."
+"[""Yes, there's laundry service here.""]","Yes, it does."
+"['Yes, I can see here that they do offer a laundry service.']","Yes, there is a laundry service available."
+"['Yes, this place has laundry service for guests.']",Yeah. There's laundry service.
+['308 West 58th Street.'],The address can be located at 308 West 58th Street.
+['It is 2889 East Hastings Street.'],The address for their hotel is 2889 East Hastings Street.
+['Yes it is +44 20 7517 1100.'],The number is +44 20 7517 1100.
+['It is +44 333 400 6116.'],Phone number is +44 333 400 6116.
+['The phone number is +254 709 760000.'],There is a contact number +254 709 760000.
+"['Yes, the number is +44 333 400 6116.']",It's +44 333 400 6116.
+['it is +61 2 9249 7000.'],"It might be better than calling them. If you still can't get there, you can find them at +61 2 9249 7000."
+['+61 2 9634 9634 is the contact number'],The phone number is +61 2 9634 9634.
+['There is a highly rated home located at 100 Greenwich Street. The reviews have an average of rating of 4.4.'],Another one with a 4.4 rating is located at 100 Greenwich Street.
+"['Sure thing, call them at +61 2 9634 9634 anytime']",It's +61 2 9634 9634.
+['I got a house at 100 Greenwich Street with 4.4 rating.'],It is 100 Greenwich Street and has a rating 4.4.
+['+1 404-745-5000 is the telephone number.'],Their number is +1 404-745-5000.
+['How about a nice house at 100 Greenwich street which has a 4.4 rating?'],How about the house on 100 Greenwich street? It's rated 4.4
+"['I have found a good house at 100 Greenwich Street, which has a rating of 4.4.']","I have a house at 100 Greenwich Street with 4.4, and the rating is 4.4."
+['The phone number I have is +60 3-2298 1888.'],"Unfortunately, they do not have one. Their phone number is +60 3-2298 1888"
+['A house is at 100 Greenwich Street with a 4.4 rating.'],There's a house in 100 Greenwich Street with a 4.4 rating.
+['The phone number is +61 2 9634 9634.'],The contact number is +61 2 9634 9634.
+"['ok, what about a nice house located at 111 Mason Street? Its rating is 3.5.']",There is one with a 3.5 rating at 111 Mason Street.
+['I found you a nice house located at 100 Greenwich Street. It has a 4.4 rating.'],"Yes, it has a 4.4 rated location at 100 Greenwich Street."
+"[""There's a house at 100 Greenwich Street that's rated 4.4""]","There's one at 100 Greenwich Street, which is rated 4.4."
+['its +33 1 42 62 53 00'],Sure phone number is +33 1 42 62 53 00
+"[""There's a nice 4.4 rated house at 100 Greenwich Street.""]",Sure. One more rating of 4.4 is at 100 Greenwich Street. Is this okay with you?
+['I found a nice house with a 4.4 rating at 100 Greenwich Street.'],Another house with a 4.4 rating is located at 100 Greenwich Street.
+['The phone number is +33 1 53 75 62 62.'],You can reach them at +33 1 53 75 62 62.
+['Phone is +1 212-204-3000.'],Phone number is +1 212-204-3000.
+['The number for 6 Columbus Hotel is +1 212-204-3000.'],The contact number is +1 212-204-3000.
+['Their contact number is +254 709 716000'],The number is +254 709 716000.
+['You can contact them at +44 20 7493 4545.'],Their number is +44 20 7493 4545.
+['It is +1 215-607-2020.'],The contact number is +1 215-607-2020.
+['it is +1 212-235-1111.'],The phone number is +1 212-235-1111.
+['It is +44 20 7493 4545.'],Their number is +44 20 7493 4545.
+['You can phone them at +44 20 7407 7566'],They're available by phone at +44 20 7407 7566.
+['You can call them on +1 347-696-2500'],The number is +1 347-696-2500 and the contact number is +1 347-696-1024
+['You can reach them on +1 212-235-1111'],Their contact number is +1 212-235-1111
+['The phone number is +44 20 7402 0281.'],"The hotel number, +44 20 7402 0281."
+['There is a house that is rated at 4.0 at 108 Chestnut Street.'],How about 108 Chestnut Street the 4.0 rating is a good place for you to go
+['The number for that listing is +1 416-977-5000'],This is the place -s number and you can reach them at +1 416-977-5000.
+['You will want to check out 1 Addington Street. It has 4.3 stars.'],I found 1 Addington Street with rating of 4.3.
+['There is a lovely house with a 4.3 rating on 1 Addington Street.'],I found one located on 1 Addington Street with a rating of 4.3.
+['How about 1 Addington Street? It has a 3.6 rating.'],Another option is 1 Addington Street with a score of 3.6.
+['How about this house rated 4.0 tht is at 1095 Market Street?'],I have a 4.0 rating at 1095 Market Street.
+['How about a house at 1 Addington Street with a 4.3 rating?'],I found a house at 1 Addington Street with a rating of 4.3.
+"[""I've found a really nice house for you! It's located at 1 Addington Street and is rated 4.3 stars.""]",What about a 3.5 rated house at 1 Addington Street?
+"['Yes, you can contact someone regarding this location at +1 503-220-1339.']",Their number is +1 503-220-1339.
+['There is a good house rated 4.3 at 1 Addington Street.'],There's a house at 1 Addington Street with a 4.3 rating.
+['Reservation was successful. The hotel is located in San Diego.'],Your reservation is set to be confirmed and the hotel is located in San Diego.
+"['Of course, their number is +1 604-254-1000.']",The number to contact is +1 604-254-1000
+"['Your total is 4056, and the reservations are successfully made.']",Your reservation is successful. The total cost is 4056 dollars per night.
+['Confirming you want 3 rooms in London'],Please confirm that you want to book 3 rooms in London.
+"['I have the 11 Howard, a 3 star hotel']",There is a 3 star hotel known as 11 Howard.
+['It is +1 917-409-0800'],They have a number of 1800 phone number -s available at the house.
+['There is a 3.9 rated at 1 west wacker drive'],How about a nice place called 1 west wacker drive with rating of 3.9?
+['here is the number +1 877-334-5623'],The contact number is +1 877-334-5623.
+['The number for the phone is +1 858-224-7600.'],The number is +1 858-224-7600.
+['Next up is 1 Baffin Way. It has 4.1 stars.'],There's a house at 1 Baffin Way with a 4.1 rating.
+['1 Craven Hill Gardens has a 4.0 rating.'],I have found 2 houses for you and they are at 1 Craven Hill Gardens and have rated at 4.0. Is this OK?
+['There is a great house at 120 West 41st Street with the rating 4.6.'],How about 120 West 41st Street with a rating of 4.6?
+['There is one with a 3.7 rating at 1 Baffin Way.'],I have a house located at 1 Baffin Way and it has a 3.7 rating.
+['I found a house at 1050 West Ball Road that has a 4.2 rating'],There's one at 1050 West Ball Road with a 4.2 rating.
+['Sure. The contact number is +1 917-409-0800.'],Their contact number is +1 917-409-0800.
+['You can call them at +1 917-409-0800.'],It number is +1 917-409-0800
+['Okay. There is a nice house located at 1050 West Ball Road in Anaheim. It has a rating of 4.2.'],"Sure, the house is located at 1050 West Ball Road, the rating is 4.2."
+['The number is +1 858-224-7600.'],It is +1 858-224-7600.
+"[""To confirm: The hotel you with to stay at is located in New York, and you'd like to check-in today?""]",You want to check in today in New York. Is that correct?
+['The price is 3240 for the staying and it is at 630 North Rush Street'],It's located at 630 North Rush Street. The car is located at
+"[""How about 11 Howard? It's a 1 star hotel and looks nice""]","Another hotel is 11 Howard, it is a 1 star hotel."
+['Please confirm you will be staying in London for 2 days.'],"So, please confirm the following: the location is London. You are reserving a house for 2 days."
+"['Okay, how about 11 Howard is the nice one with 1 star.']","Sure, 11 Howard is a nice 1 star and is also good for your stay."
+['Please note down it as +1 714-776-0140.'],You can contact them at +1 714-776-0140.
+['There is no smoking allowed on the property. Your reservation is all set.'],Your booking is successful.
+['I have successfully confirmed the reservation. Smoking is not allowed on property.'],That house does not allow smoking. I have booked this house and you can get it in 2 minutes.
+['there is a 4.3 rated house at 1224 Beverwil Drive'],There is a house with a rating of 4.3. The house is located at 1224 Beverwil Drive.
+['Your booking is confirmed and the total cost is $512.'],Your reservation is confirmed. The total price will be $512.
+"[""It's booked and the booking is $460""]",The total is $460. You make the reservation.
+['Your reservation has been made. It costs $312.'],the reservation is complete. The total price is $312.
+['I have reserved the house. The full cost is $696.'],"The reservation was made, and costs $696."
+['Your reservation has been confirmed. It is $189 in total.'],Your reservation is good. The total is $189
+['Your reservation has been made! The total price will be $480.'],"You are booked, your total will be $480"
+['I was able to find a place with a 4.1 star rating located at 1000 Northeast Multnomah Street that you may like.'],The house at 1000 Northeast Multnomah Street is rated 4.1.
+"['Yes, there is another place with a slightly higher rating of 4.5 stars, located at 1150 Northwest 9th Avenue.']",I found one at 1150 Northwest 9th Avenue with a 4.5 rating.
+['Reservation is ready.$138 is the total price.'],Your reservation is done and the total cost is $138
+"['$3,536. You are booked.']","Your reservation has been confirmed. The total price will be $3,536."
+"['The reservations has been successfully made and is $2,340 of total price.']","Your room was reservation. The total cost is $2,340"
+['The hotel has wifi and their address is 121 Sussex Gardens.'],123 Sussex Gardens does not have wifi.
+['I found a 5 star hotel at 45 Park Lane.'],I found 45 Park Lane is a nice 5 star.
+['45 Park Lane is a 5 star hotel.'],45 Park Lane is a 5 star hotel.
+['The address is 45 Park Lane. It does not have WiFi.'],45 Park Lane is a hotel that does not offer wifi.
+['There is a great 5 star hotel called 45 Park Lane.'],What about 5 star hotel 45 Park Lane with a nice rating?
+"['Sadly, the hotel does not have WIFI. The hotel is located at 45 Park Lane.']",45 Park Lane is a hotel that does not have wifi.
+['Your booking was confirmed and the hotel has wifi.'],Your room has Wifi. Your reservation has been made.
+['How about a 5 star hotel 45 Park Lane?.'],How about 45 Park Lane as it's 5 stars.
+"[""I've got Belltown Inn. It's another 2 star hotel.""]","How about Belltown Inn, a nice 2 star hotel?"
+"[""Please confirm: check in date next Monday. It's in Seattle.""]",Please confirm that you want a check-in date of next Monday and the destination is Seattle
+"['The 45 Park Lane is a nice, 5 star hotel.']",45 Park Lane is a 5 star hotel.
+"[""No they don't have wifi and the address is 55 Shelley Street.""]",Room #55 Shelley Street does not have wifi. They do have access to wifi.
+['The Bisha Hotel Toronto has a rating of 4 stars.'],Bisha Hotel Toronto is a nice 4 star hotel.
+['Acme Hotel Company is also a hotel with a 3 star rating.'],What about the Acme Hotel Company which is a 3 star one.
+['$63 is the cost per night.Smoking is not allowed in this hotel.'],The cost will be $63 per night and smoking is not allowed.
+"[""It's $342 a night and sorry no smoking allowed""]",Unfortunately they do not allow smoking. The price is $342 per night.
+"['I also have the 1 Hotel Central Park, a 5 star hotel']",I found 1 Hotel Central Park. It is a 5 star.
+['There is a 4 star hotel which you might consider called Bisha Hotel Toronto.'],I found a 4 star hotel called Bisha Hotel Toronto.
+"['It costs $252 per night. Yes, they do have smoking rooms!']",The price per night is $252 and smoking is allowed at this hotel.
+['I found one beautiful house located at 1065 Peachtree Street Northeast with 4.5 rating.'],I found a house at 1065 Peachtree Street Northeast with a 4.5 rating.
+['I have made the reservation and the cost is $828.'],Your reservation is complete. The total will be $828.
+"['Yes, I also found another place with a 4.2 star rating located at 11518 Northeast Glenn Widing Drive.']","A house available is located at 11518 Northeast Glenn Widing Drive, rated at 4.2 is okay?"
+['The hotel is in London and the telephone number is +44 20 7422 8400.'],The address is +44 20 7422 8400. It is in London.
+"['No pets are allowed, but the rating is 4.4.']",There is an average rating for your pet pets. It is located at 4.4.
+['The reservation has been confirmed. Pets are not allowed.'],Not letting pets is no problem. It is by the name of the hotel
+"[""Unfortunately the hotel doesn't allow pets. Your reservation is already made.""]","Yes, pets are not allowed.The booking was successful."
+"['I found a 4 star hotel called 1 Hotel Brooklyn Bridge, which is a very nice hotel.']",I see that 1 Hotel Brooklyn Bridge has 4 stars.
+['I did find another nice one. It is a 5 star hotel called 1 Hotel Central Park. How does that one sound?'],There is also a 5 star hotel 1 Hotel Central Park.
+['Ace Hotel Chicago is a nice 2 star.'],I have a 2 star hotel called Ace Hotel Chicago.
+"['Great, all booked for you! The address is 11 Howard Street.']",Your reservation is confirmed and the address is 11 Howard Street.
+['I found a nice 5 star hotel called 1 Hotel Central Park.'],"Okay, how about 1 Hotel Central Park. It's 5 star."
+['There is a 1 star hotel called Abercorn House.'],Another nice 1 star hotel is Abercorn House.
+['Bahia Resort Hotel is a nice 3 star hotel.'],There are 3 hotels suitable. Bahia Resort Hotel is an excellent one.
+"['It has wifi, and is at 555 West Ash Street.']","555 West Ash Street is a nice place, their address is 555 West Ash Street"
+['There is no wifi facility in the hotel. The room price is $200 per night.'],That's $200 per night. That hotel has nothing else available.
+['A nice hotel with 4 star is 1 Hotel Brooklyn Bridge.'],There's a 4 star hotel called 1 Hotel Brooklyn Bridge.
+['A nice 3 star hotel would be 1 Hotel Central Park.'],What a wonderful hotel: 1 Hotel Central Park has a 3 star rating.
+"[""It's going to cost you $180 a night, good news is it does have wifi""]",There's $180 per night at $180.
+"['Yes, Aloft Philadelphia airport hotel with 3 star. Is that okay to you?']",I found a 3 star hotel called Aloft Philadelphia airport.
+"['Found one 1 star hotel which is Abercorn House, Is that OKay?']",If you want to stay then there is Abercorn House which is a 1 star hotel
+"['The room is $270 per night, and the hotel does not have wifi.']",The room costs $270 per night and no wifi.
+['I found 1 Hotel Brooklyn Bridge which is a 4 star hotel. Hope you like it.'],"I found 1 Hotel Brooklyn Bridge, which is 4 stars."
+"['Yes, I found a 5 star hotel which is 1 Hotel Central Park, Is that okay?']","How about 1 Hotel Central Park, it's 5 star."
+['What about this 1 start place called Bahia Resort Hotel?'],Bahia Resort Hotel is another 1 star hotel.
+"[""There's a 3 star Accommodation London Bridge hotel""]",Accommodation London Bridge is a nice 3 star venue.
+['There is a 5 star hotel called Alila Bangsar.'],"If you like Alila Bangsar, it's 5 stars."
+['There is a 3 star hotel known as the Airtel Plaza Hotel.'],There are also 3 star hotels. It's called Arena Plaza Hotel.
+"['Total cost will be $1,596 and your reservation was confirmed.']","I have reserved your house for a total of $1,596."
+"['Your reservation was made successfully and the total is $3,465.']","Reservation is booked successfully. The total price will be $3,465"
+"[""Your reservation was successful! it's $1,600.""]","Your room has been booked. The total will be $1,600."
+"['The house has been reserved. The cost will be $1,116.']","You've reserved all the house for less than $1,116."
+"['I have successfully made your reservation. That comes to a total of $1,800.']","The total is $1,800 dollars and your reservation was made successfully."
+"['There is the 4.5 rated house at 1 Rue Bayard, 75008']","I have a house at 1 Rue Bayard, 75008 and a rating of 4.5."
+"['Your reservation is complete. The total cost is $2,475.']","The reservation has been made successfully. The total price is $2,475."
+"['There is a house available at 1 Rue Bayard, 75008 with a rating of 4.5.']","There's 1 Rue Bayard, 75008. It's rated at 4.5."
+['6 Columbus Hotel squeezes in at 4.0.'],I have found 6 Columbus Hotel with rating 4.0
+['Their address is 4422 Y Street and pets are not allowed.'],There is a hotel that does not allow pets at 4422 Y Street.
+['Your booking is successful and they are located at 2001 Point West Way.'],Your reservation is successful! The address is 2001 Point West Way.
+"['No issues, I have changed your reservation for 1 room to commence today instead.']",Please confirm: Booking 1 room today and you are checking in today.
+"['Sure, the number is +254 709 716000. The whole stay will cost you 4560 dollars.']",The telephone number is +254 709 716000. The price will be 4560 dollars.
+['Ok. Could you please confirm that you want the reservation for 2 rooms and 8 days?'],Please confirm: reservation for 2 rooms in the hotel.
+"[""Alright, let's confirm again. You wanted 1 room for 2 days. Is that correct?""]","Okay, let's see a momentary reminder. So, a reservation for 1 room for 2 days. Is this right?"
+['What about the 2 star Acme Hotel Company Chicago?'],Acme Hotel Company Chicago is a 2 star hotel.
+['The address is 11 Howard Street and the price is $168 per night.'],The hotel is located at 11 Howard Street. The room is priced at $168 per night.
+['There is a 3 star hotel called Abc Hyde Park Hotel.'],Abc Hyde Park Hotel is also an excellent 3 star hotel.
+['The room will set you back at $525 per night. Your reservation has been made.'],Your room has been booked.
+['It does have wifi and it is located at 1414 6th Avenue.'],The address is 1414 6th Avenue. It has Wifi
+['What do you think about Abc Hyde Park Hotel which is a 3 star hotel?'],Abc Hyde Park Hotel is a nice 3 star.
+['The Abc Hyde Park Hotel is nice 1 star hotel.'],Abc Hyde Park Hotel is a nice 1 star.
+['Your booking was confirmed and the room cost will be $432 per night.'],Reservation successful! It will cost $432 per night.
+"[""It's at 45 Park Lane, and costs $190 per night.""]",They'll be paying $190 per night. The address is 45 Park Lane.
+"['Yes, it costs $76 per night and your booking was successfully made.']","Your reservation has been confirmed, and costs $76 per night."
+"[""All right. Perhaps you'd like the Ac Hotel By Marriott Chicago Downtown, which is a hotel with a 3 star user rating.""]","There's 1 star hotel located in Chicago, and you might like that one too? It's called Ac Hotel By Marriott Chicago Downtown, and you might like that one too."
+"[""The room costs $105 nightly. The reservation just completed, so you're all set.""]",Yes the reservation is successful. It is $105 per night.
+"[""It's been booked and you can head to 58 Great Dover Street on your check-in date""]",Your room has been booked. The address is 58 Great Dover Street
+['I have successfully booked those rooms for you. the cost is $297 per night.'],Reservation is complete and the total will be $297 per night.
+['A 3 star hotel Aloft Phoenix-Airport.'],How about the 3 star Aloft Phoenix-Airport?
+"['Smoking is not permitted, and the hotel is located at Victoria Street, Camps Bay.']","Victoria Street, Camps Bay is a hotel that does not allow smoking."
+"['I completed the hotel reservation, and the price is $320 per day.']",Reservation successful. And the total will be $320 per night.
+"[""How about the Clarion Hotel Portland International Airport? It's a 3 star hotel.""]",There is a 3 star hotel at Clarion Hotel Portland International Airport.
+['The price will be $315 a night. Your room has been successfully booked.'],The room is booked for $315 per night.
+"['Yes, smoking is allowed. They are located at 631-635 George Street.']","631-635 George Street, smoking is prohibited"
+['I found a hotel with a 5 star rating called Aloft New Delhi Aerocity.'],There's also Aloft New Delhi Aerocity. It's a 6 star hotel.
+['I have successfully booked the house and the place has laundry service.'],"Yes, there is a laundry service available. Your reservation was successful."
+"['There is lovely house on 1 Rue Daunou, 75002 that has a rating of 4.1.']","I found 1 Rue Daunou, 75002, it has a 4.1 rating."
+"['There is a lovely house on 1 Rue de Libourne, 75012 that has a rating of 4.4.']","There's one at 1 Rue de Libourne, 75012. It has a 4.4 rating."
+['You would be checking in at a house in paris on March 11th?'],Please confirm your reservation for a hotel in the paris area. You will be checking in March 11th.
+"['Your requested booking has been made, though unfortunately this place does not provide laundry service.']","Your reservation is confirmed, however the laundry service is not there."
+"[""You're checking in on March 6th in New York. Is this right?""]","OK, you want to check in the house in New York on March 6th."
+"['Yes, the house I have just reserved for you does include laundry service.']",Your reservation is successful. The laundry service is Yes.
+"[""I've booked the house for you and it does have laundry service.""]",The reservation was successful. No laundry service is necessary.
+"['Your reservation has been successfully made. Your total price is $1,056.']","Your reservation was successful. The total cost is $1,056."
+"['There is another house, at 1 Rue Daunou, 75002, with a rating of 4.1.']","I found a house on 1 Rue Daunou, 75002 with rating 4.1."
+"['Sure, how about Bahia Resort Hotel rated at 4.3.']",How about Bahia Resort Hotel? It has a 4.3 rating.
+"['Sure. How about Best Western Mission bay, rated at 3.8.']",How about Best Western Mission bay? It has a rating of 3.8.
+"[""There's this 4.5 star 1 Hotel Brooklyn Bridge.""]",The 1 Hotel Brooklyn Bridge has a 5 star rating and is really nice
+['I got another 4.5 star place. 1 Hotel Central Park.'],There's 1 Hotel Central Park with a 4.5 rating.
+"[""There's also 1 Hotel Central Park with a 4.5 rating.""]",There's 1 Hotel Central Park rated 4.5 stars.
+['How about Atrium Inn Vancouver? They have a 3.7 rating.'],There's Onion Inn Vancouver. It has a rating 3.7. Are you looking for another hotel?
+['I found 1 Hotel Brooklyn Bridge with a 4.5 rating value.'],"Yes, there is 1 hotel located at 1 Hotel Brooklyn Bridge which has a 4.5 rating."
+['I also reccomend Ace Hotel Chicago with a 4.6'],"Another one is Ace Hotel Chicago, but it's actually a 4.6 rated hotel."
+"['Ok, how about Argonaut Hotel, which has a 4.4 rating?']",I have Argonaut Hotel which is 4.4
+"['Yes, I have Ace Hotel London with a rating of 4.3']",How about Ace Hotel London with an average rating?
+['There is no wifi. They are located at 28-30 Bute Gardens.'],The address is 28-30 Bute Gardens. It does not have wifi.
+"['You may choose the 2 star hotel Best Western Plus Dragon Gate Inn, I think.']",It is also a 2 star hotel.
+['Check in date would be tomorrow and reservation for 4 days.Is correct?'],"Ok, please confirm your stay tomorrow at check-in and the check-out is for 4 days. Is that okay?"
+['Confirming your 3 day reservation with check in next Tuesday yes?'],"Please confirm the following details for a reservation. You are checking into next Tuesday for 3 days, right?"
+"[""There's a 1 star Best Western Plus Sutter House that might work?""]",I have a 1 star hotel called Best Western Plus Sutter House.
+['Confirming your check in next Friday for 2 days.'],"Sure thing, please confirm your booking, check in next Friday and check out next Friday."
+['What about Aloft PHiladelphia Downtown hotel with 3 star?'],The Aloft PHiladelphia Downtown hotel is a 3 star hotel.
+['Cost for 1 room per night is $120 and the address of this hotel is 101 North Broad Street.'],The cost is $120 for a room at 101 North Broad Street.
+"['Okay, please confirm to reserve for 3 days from tomorrow.']",Please confirm: You want to check in tomorrow and stay for 3 days.
+"[""So I'll change the booking to tomorrow for 1 day, okay?""]",Please confirm the details: You want me to book a room for 1 day checking in tomorrow and your check out date is tomorrow.
+['No smoking is allowed there and their address is 1176 West Katella Avenue.'],No smoking. The address is 1176 West Katella Avenue.
+"['Sure, I managed to find Alila Bangsar, with a 4.5 rating.']",How about Alila Bangsar? I have rated it 4.5 stars.
+"['Sure, please confirm your reservation for 1 room with the check out date on March 14th instead.']",You'll reserve 1 room at the hotel until March 14th. Is that correct?
+"['You would like the reservation for 3 rooms and to check out on March 12th, correct?']",I'm planning on going to check out on March 12th for 3 rooms. Is that right?
+['There is a hotel called Auberge Vancouver Hotel with a 4.1 rating. Does that sound any good?'],What about Auberge Vancouver Hotel? It has a 4.1 rating.
+"['We also have the Bei Hotel San Francisco with a 2.6 rating, would you be interested in that?']",How about Bei Hotel San Francisco? It has a 2.6 rating.
+"[""We've got just the hotel for you, how about the 4.0 rated Beresford Arms Hotel?""]",How about a 4.0 rated hotel named Besford Arms Hotel?
+['I can conform the reservation has been made. The address is 100 Shoreditch High Street'],We have successfully reserved the house. It's address is 100 Shoreditch High Street.
+['Okay. The check in day is the day after tomorrow for 2 days. Do I have the information correct?'],Ok. So the check in date is day after tomorrow and there are 2 rooms in the booking.
+['6399 Wilshire Boulevard is the address. You have to pay $138 per night.'],It costs $138 per night. The address is 6399 Wilshire Boulevard.
+['Best Western Plus Bayside Inn is a nice 3 star hotel matching your requirements.'],How about Best Western Plus Bayside Inn? It has a 3 star rating.
+"['Please confirm once again that you will be going at the hotel the day after tomorrow, and you will need the room for 2 days.']","I understand it. You want to make the reservation for 2 days for the day after tomorrow, and you would like to check in the day after tomorrow."
+"['Sure, please confirm your reservation from the day after tomorrow for 3 days.']","Okay, can you please confirm the following details: your checking in is day after tomorrow and you're still going to stay for 3 days?"
+"[""I've changed the details to 1 day, and checking in the day after tomorrow. Is that correct?""]","To reserve a day after tomorrow check in, please confirm."
+['How about Best Western Plus Pioneer Square Hotel Downtown? It is a 1 star hotel.'],"I have found a 1 star hotel, Best Western Plus Pioneer Square Hotel Downtown."
+"[""It's $222 a night and they're at 2575 Clairemont Drive""]",Their price per night is $222 and its located at 2575 Clairemont Drive
+['What about the 3 star Abbey Court Hotel (Hyde Park) branch?'],Abbey Court Hotel (Hyde Park) is also a 3 star hotel.
+['What about a 2 star hotel named Atlantico Copacabana Hotel? Do you like to stay there?'],I found one called Atlantico Copacabana Hotel which is a 2 star hotel.
+"['No, smoking it not permitted there and their phone number is +55 21 2548-0011']","Smoking is not allowed at the hotel, and the number is +55 21 2548-0011."
+['There would be 4 people staying at the house and you would be checking out on March 13th?'],I have decided to book you for my family: 4 people in March 13th.
+"[""You're checking out March 12th with 2 people. Is this right?""]","Please confirm the following: A house for 2 people in the city centre, check out date is March 12th."
+"['You would like to reserve a house for 2 people with a check out date of March 6th, is this correct?']",Please allow 2 people to check out on March 6th.
+['Best Western Plus Sutter House is rated 4.3.'],Best Western Plus Sutter House is a 4.3 great hotel
+['How about Aloft Kuala Lumpur Sentral with a 4.4 rating?'],How about the Aloft Kuala Lumpur Sentral. It has the 4.4 rating.
+"['Next Wednesday to March 14th, correct?']","Please confirm the following information: Your check out date is March 14th, and check in is Next Wednesday."
+['Pets are welcome in the hotel. You can call them on the following phone number: +44 20 7493 4545.'],Pets will be allowed and the number is +44 20 7493 4545.
+"[""I've checked and it'll costs $80 a night. The address is 60 Furman Street, Brooklyn.""]","The cost per night from 60 Furman Street, Brooklyn is $80."
+"[""I've made your reservation. The phone number is +1 212-235-1111.""]",The reservation was made successfully and the number is +1 212-235-1111
+['The reservation is confirmed. The phone number is +44 20 8563 8692.'],You have booked your reservation. The phone number is +44 20 8563 8692.
+['The 5 star hotel Azure Hotel Nairobi Westlands is a good one.'],Another nice 5 star hotel is Azure Hotel Nairobi Westlands.
+['Adina Apartment Hotel Sydney Darling Harbour is also a nice hotel with 1 star and hope this will work.'],I have found a nice 1 star hotel called Adina Apartment Hotel Sydney Darling Harbour.
+['Confirming your March 9th check-in at Acme Hotel Company.'],"Ok, please let me know if I got everything correctly. You want to book a room at the Acme Hotel Company from March 9th until March 9th?"
+['A 3 star hotel called Best Western Premier Toronto Airport Carlingview Hotel.'],I found one with 3 stars called Best Western Premier Toronto Airport Carlingview Hotel.
+['The address is 2811 East Camelback Road. The cost is $117 per night.'],Room is available for $117 per night. The address is 2811 East Camelback Road.
+['Hotel is booked successfully. Their Phone number is +44 20 7493 4545.'],Your reservation is made on +44 20 7493 4545.
+"[""Sure it's +254 709 760000 and yes I'm happy to say they do laundry.""]","Yes, the phone number is +254 709 760000, and the laundry service is located on the house."
+['The reservation is successful with a phone number of +1 310-825-2923.'],Your reservation is successful. Their contact number is +1 310-825-2923.
+['The phone number is +44 333 400 6116 and it does have laundry service.'],The contact number is +44 333 400 6116. They do have a laundry service.
+"[""Please confirm: Yo uwant to check in on march 2nd and it's for 4.""]","No problem. Just to make sure, I'd like to confirm the following. You are in the group of 4, and there's a check in date of march 2nd."
+"['They have laundry service, and their number is +44 333 400 6116.']",It does offer a laundry service. Their contact number is +44 333 400 6116.
+"['Okay, please confirm. The check in date is now March 10th and your check out date is March 14th. Is this right?']","Ok, please confirm you want to book a house in March 10th and check out on March 14th."
+"['The total price will be $1,488 and their number is +33 1 53 16 33 33.']","The price will be $1,488, the number is +33 1 53 16 33 33."
+['Courtyard By Marriott Sacramento Midtown is rated 4.1 stars.'],There is Courtyard By Marriott Sacramento Midtown with rating 4.1.
+"['The hotel is located at East Side, 58, Jalan Ang Seng, Brickfields, 50470.']","The address is East Side, 58, Jalan Ang Seng, Brickfields, 50470."
+"[""Okay, I'll change the reservation for the day after tomorrow until March 10th. Correct?""]","Okay, confirm your check in is on March 10th from 1st to day after tomorrow and confirmed the reservation"
+['+60 3-2144 2200. You are booked.'],The booking has been successful! The number is +60 3-2144 2200.
+['Confirm: Reservation at Ace Hotel Chicago with check in on March 10th.'],Please confirm this is correct! You'd like to book an hotel in the Hilton Chicago. The check in will be on March 10th.
+['Their phone number is +1 212-703-2001. The cost is $150 nightly.'],"Their number is +1 212-703-2001, $150 per night."
+"[""Congrats, your reservation has been made, The hotel's phone number is +60 3-2268 3888""]",Your reservation is made! Their phone number is +60 3-2268 3888.
+"[""It'll run you $124 a night and it costs +33 1 49 52 99 70""]",The phone number will be +33 1 49 52 99 70 but the reservation is for $124 per night per night.
+['The phone number is +61 1300 633 462 and it is located at 1 Hosking Place.'],"There is 1 Hosking Place, the phone number is +61 1300 633 462."
+"[""The room is booked! The hotel's phone number is +1 503-252-2222.""]",The reservation is successful and it is +1 503-252-2222
+['What about a house at 100 Greenwich Street with rating 3.7 which is the best among the 10 houses I got for you.'],"I found 10 houses available. The first address is 100 Greenwich Street, the rating for the house is 3.7."
+['I have for you 10 houses available.A nice house with rating 4.5 located at 1 Logan Square.'],There are 10 houses available. One is at 1 Logan Square and the rating is 4.5.
+['Their contact number is +33 1 53 75 62 62. Yes. There is a laundry service.'],"Absolutely, the contact number is +33 1 53 75 62 62. They do have a laundry service."
+['The number is +33 1 44 67 34 00 and there is laundry service available.'],"Yes, the contact number is +33 1 44 67 34 00 and it does offer a laundry service."
+"['Your search yielded 10 available houses, among them a nice, 4.4 star rated one at 100 Greenwich Street.']","Well, there are 10 hotels available, One of which is located at 100 Greenwich Street and has a 4.4 rating.
+
+Would you like to suggest another nice place?"
+"['Your search yielded 10 houses. The first on the list is a nice, 4.4 star rated house at 100 Greenwich Street.']",I have found 10 houses of interest. One is at 100 Greenwich Street and has a 4.4 rating.
+"[""I've found 10 houses you can consider. There's a nice 4.5 rated house at 1 Logan Square.""]",I searched and found 10 houses. There's one at 1 Logan Square with a rating of 4.5.
+['I have for you 10 house according to your requirements.First is a nice house with rating 4.4 located at 100 Greenwich Street.'],There are 10 houses available and one is at 100 Greenwich Street and has a 4.4 rating.
+"['Sure, would you like to stay at Ancasa Hotel & Spa Kuala Lumpur with a 3.9 rating?']",Another one is Ancasa Hotel & Spa Kuala Lumpur. It has a 3.9 rating.
+"['Next Wednesday at the Concorde Hotel Kuala Lumpur, correct?']",Please confirm the following: the booking is for the Conside Hotel Kuala Lumpur which is next Wednesday and the check in date is for your hotel.
+['You have to pay $136 for one night. You contact them on +1 213-617-3077.'],"The price is $136 per night, and you are able to reach them at +1 213-617-3077."
+"[""Sure thing. There's a 4 star hotel called Ac Hotel by Marriott Paris Porte Maillot that you might like?""]","Yes. The Ac Hotel by Marriott Paris Porte Maillot, which has a 4 star rating."
+['Please confirm: reservation for 4 days at Best Western Plus Pioneer Square Hotel Downtown.'],Please confirm the following information: You want a reservation for 4 days at the Best Western Plus Pioneer Square Hotel Downtown.
+"[""It's reserved! And call them at +1 619-275-5700""]",Your room has been booked! The contact number is +1 619-275-5700.
+"['The phone number is +27 21 437 9000 and the address is Victoria Street, Camps Bay.']","The address is Victoria Street, Camps Bay and the number is +27 21 437 9000"
+['I have 10 options. 1 Addington Street has 4.3 rating.'],I found 10 houses in New Zealand that you might like. How about 1 Addington Street? It has a 4.3 rating.
+"[""I've found another house for you at 1 Kensington Street, Chippendale New South Wales 2008, Australia. This place has a rating of 4.0.""]","There is a house available on 1 Kensington Street, Chippendale New South Wales 2008, Australia, rated 4.0."
+"['I have 10 possible options for you. How about 1 South Franklin Street, which is a house with a rating of 4.4.']",I have found 10 houses. One is 1 South Franklin Street. It's rated 4.4 stars.
+['You have 10 options. There is a lovely home at 1 Addington Street that has a rating of 4.3.'],There are 10 houses available. The first one is 1 Addington Street and it has a 4.3 rating.
+"[""There's 10 options. How about 1 addington street? They have a 4.1""]","I have 10 more possibilities. I found a hotel in one address, 1 addington street, which has a rating of 4.1"
+['There are 10 houses which you might consider. One of the options is a good house which has a rating of 4.3 and can be found at 1 Addington Street.'],I found 10 houses. One is at 1 Addington Street with a 4.3 rating. It fits in the city centre.
+"['The phone number is +1 415-829-0000. Yes, there is laundry service.']",Phone is +1 415-829-0000 and there is laundry service.
+"[""There are 9 more houses. There's a nice 3.7 rated house at 1 Hosking Place.""]",Yes I have 9 available listings. One house is 1 Hosking Place with rating of 3.7.
+"[""There are 10 houses as per your taste. There's a nice house located at 1095 Market Street and the rating is 4.0.""]",There are 10 houses available for your enquiry. One with a rating of 4.0 is at 1095 Market Street.
+['THere are 10 houses as per your search. One nice house is located at 1 South Franklin Street and its rating is 4.4.'],Well if I got all the details right I could tell you 10 listings for you. There's one with a 4.4 rating located at 1 South Franklin Street which is good for your stay.
+['THe phone number is +1 312-558-1020. There is no laundry service in that place.'],Yes there is a contact number of +1 312-558-1020 and there does not have laundry service unfortunately.
+"['45 Park Lane is a nice, 5 star hotel. The price of a room is 190 per  night.']","Yes, the 45 Park Lane is a nice hotel which is nice and it is nice. It will cost you 190 dollars per night."
+['The address is 15 East Ohio Street and phone is +1 312-894-0800.'],Their address is 15 East Ohio Street and phone number is +1 312-894-0800.
+['Phone number is +44 20 8563 8692 and address is 28-30 Bute Gardens.'],The address to be located at 28-30 Bute Gardens and the phone number to be attached is +44 20 8563 8692.
+['Their address is 2423 1st Avenue. Their contact number is +1 206-448-4721.'],They are located at 2423 1st Avenue. The number is +1 206-448-4721.
+['The hotel was booked.Per night it cost $112 and smoking is not allowed.'],"The room is $112 per night and smoking will not be allowed. Unfortunately, that hotel has no rooms."
+['I have 9 options. 1 Baffin Way has a 4.0 rating.'],"There are 9 houses you might like. One is at 1 Baffin Way, rated 4.0, and is fairly affordable."
+"['Of course, I have 10 possibilities for you. One of them is at 1 West Wacker Drive and it is rated 4.5.']",There are 10 available houses that match that description. One is 1 West Wacker Drive with a 4.5 rating.
+['What about a house located at 1050 West Ball Road with rating 4.0 which is the good one I think from the 10 results I got for you.'],I have 10 houses available. One is at 1050 West Ball Road with a rating of 4.0.
+"['Yes, they have laundry service with them and please note down their phone number as +1 714-860-4660.']","Yes, you can contact them using one of their contacts, +1 714-860-4660."
+"['If you want to contact them you can through the number +1 917-409-0800, and I am glad to confirm that the house has laundry service.']","The contact number is +1 917-409-0800 and they do have laundry service. The only thing that bothers me is their location, the house does have a laundry service."
+"[""THere's is an another house located at 1100 Market STreet Hotel Entrance is at, 45 McAllister Street. The rating is 4.4""]","There's a house on 1100 Market Street. There's a 4.4 rated house at, 45 McAllister Street"
+"['There is a 4.6 rated hotel at 1003 Coast Boulevard, La Jolla, California 92037, United States.']","What about 1003 Coast Boulevard, La Jolla, California 92037, United States with a 4.6 rating?"
+"['With rating 3.9 is a nice house located at 1003 Coast Boulevard, La Jolla, California 92037, United States.']","Here's another option: 1003 Coast Boulevard, La Jolla, California 92037, United States with a 3.9 rating."
+"[""Sure. I've successfully booked your rooms. The hotel is located at 3999 Mission Boulevard. Total price is $3,552.""]","You booked it, the house is located at 3999 Mission Boulevard and the room costs $3,552."
+"[""Yes, I have 4.3 star rated hotel called Ac Hotel By Marriott Paris Porte Maillot. Does that sound like something you'd like?""]",I found Ac Hotel By Marriott Paris Porte Maillot with a rating of 4.3.
+"['Yes, I found 8 other hotels that may interest you. There is a hotel called 11 Howard and it is a 3 star hotel. How does that sound to you?']",There are 8 hotels available in that area. What about 9 Howard? It's a 3 star hotel.
+"['Sure, there are 8 hotels that might work. I found a nice 2 star hotel called 11 Howard.']",I can see 8 houses available. There are 2 hotels suitable for your needs. One of the available is 11 Howard and its a 2 star hotel.
+['i found 10 hotels that suits your needs. there is a hotel called 45 Park Lane. It is a 5 star hotel.'],"I think I found 10 matches. I recommend 45 Park Lane, which is a 5 star hotel."
+"['I found a nice house located at 1 Columbia Court, Baulkham Hills New South Wales 2153, Australia with 4.1 rating.']","I have one with a 4.1 star description at 1 Columbia Court, Baulkham Hills New South Wales 2153, Australia."
+['I got 10 results. I think a house located at 1000 Northeast Multnomah Street with rating 4.1 is the suitable one to you. How about your opinion?'],Finding 10 houses in 1000 Northeast Multnomah Street. The rating is 4.1.
+"['Okay, what about a house located at 1150 Northwest 9th Avenue with rating 4.1 which is the good one among the 9 houses that I have searched for you.']",I found 9 houses. One address is 1150 Northwest 9th Avenue and has a rating of 4.1.
+['I have short listed 10 houses of your choice and one one good house is located at 101 Andrew Young International Boulevard Northwest with 4.3 rating.'],I saw 10 houses: 101 Andrew Young International Boulevard Northwest. Rating is 4.3
+"['The reservation has been done successfully. The cost is $900. Yes, the laundry service is available there.']","Your reservation is confirmed, and has laundry service. The total price will be $900."
+"['There is a nice house at 1 Columbia Court, Baulkham Hills New South Wales 2153, Australia. It has a 4.1 rating.']","I have found 1 Columbia Court, Baulkham Hills New South Wales 2153, Australia with a rating of 4.1."
+['Yes. There is laundry service. Their number is +1 718-631-8400.'],The contact number is +1 718-631-8400 and the home has a laundry service.
+"['I found a good house at 1 Columbia Court, Baulkham Hills New South Wales 2153, Australia with a 4.1 rating.']","There is one at 1 Columbia Court, Baulkham Hills New South Wales 2153, Australia with a 4.1 rating."
+['The reservation has successfully been made. The total price was $783. The home has laundry service.'],Your reservation has been completed and the price will be $783. You can shower for $783.
+"['Abc Hyde Park Hotel is a nice, 3 star hotel. The price per night is 270.']",Abc Hyde Park Hotel has a 3 star rating and is also a 4 star hotel.
+"['Address is 60 Furman Street, Brooklyn and contact phone is +1 833-625-6111.']","You may call them at +1 833-625-6111. The hotel is located at 60 Furman Street, Brooklyn."
+"['Another good hotel is Aparthotel Adagio Access Paris La Villette, and is a 3 star hotel.']",There is another 3 star hotel named Aparthotel Adagio Access Paris La Villette.
+['Adina Serviced Apartments Sydney Martin Place (Formerly Medina) is a nice 3 star hotel.'],I found Adina Serviced Apartments Sydney Martin Place (Formerly Medina). It's a 3 star hotel.
+"['I found 10 options- how about 45 Park Lane, a 5 star hotel.']",I found 10 hotels. 45 Park Lane is a nice 5 star hotel.
+"['I have found 10 hotels including the 1 Hotel Brooklyn bridge, a 5 star hotel']",I have 10 hotels: 1 Hotel Brooklyn bridge is a nice 5 star hotel.
+['I have 10 hotels that match. How about a 3 star hotel called Bahia Resort Hotel?'],I found 10 hotel -s which suit your requirements. The Bahia Resort Hotel and a 3 star hotel is available here.
+"['I have found 10 hotels, including a 5 star hotel called 1 Hotel Brooklyn Bridge.']",There are 10 that might interest you. What is the rating on 1 Hotel Brooklyn Bridge? It's a 5 star hotel.
+['I have found 10 results. There is a house with a rating of 4.3 at 1065 Peachtree Street Northeast.'],"Okay. So I have 10 houses for you and one is located in 1065 Peachtree Street Northeast, its rating is 4.3"
+"['There are 10 homes available with a 4.4 rating. 111 North 12th Street, Brooklyn is one option.']","There are 10 houses available. The address is 111 North 12th Street, Brooklyn with a phone number 4.4."
+['I confirm that the reservation was successful. The total cost of your stay is 1344 dollars. You can reach the hotel on the following phone number: +1 470-231-3030'],Your reservation is confirmed. The cost is 1344 dollars and the number is +1 470-231-3030.
+"[""Okay, I've found 10. There's a 4 star hotel called 1 Hotel Brooklyn Bridge. What do you think about that one?""]",I found 10 hotels. What about 1 Hotel Brooklyn Bridge which is a 4 star hotel?
+"[""Okay, I've found 9. There's a nice 1 star hotel at 1 Hotel Central Park. How does that sound?""]",I searched and found 9 hotels that I think may work: 1 Hotel Central Park is a nice 1 star
+"[""I've got 10 hotels that might work. The 1 Hotel Brooklyn Bridge is a nice 4 star hotel.""]","There are 1 Hotel Brooklyn Bridge, which is 4 stars!"
+"['I found 9 options matching your requirements- how about Best Western Mission Bay, a nice 2 star hotel?']","There are 9 hotels. How about Best Western Mission Bay, which is more affordable? It has a 2 star rating."
+['I found 9 hotels you might like. How about the 4 star Amastan Paris'],"There are 9 hotels available. One of which is Amastan Paris, a nice 4 stars."
+['With what you requested there are 9 hotels which match. For example Amastan Paris seems as a pleasant hotel and it has 4 stars.'],I found 9 hotels. How do you rate the 4 star Amastan Paris?
+['I have 10 options you may like. how about 1 Hotel Brooklyn Bridge it is a 1 star.'],There are 10 hotels in New York. 1 Hotel Brooklyn Bridge has a 1 star rating.
+['I have 9 options for you 1 Hotel Central park is a nice 2 star hotel.'],"Of 9 hotels, 1 Hotel Central park is a good fit. It seems nice to find that one is available."
+['The first of 10 hotels that I found for you is the 1 Hotel Brooklyn Bridge and it has a 4 star rating.'],I have found 10 options that will be very helpful for you. There is a 4 star hotel called 1 Hotel Brooklyn Bridge.
+"['Got 10 results and Aka University City is the nice one which is a 3 star hotel, how about your opinion?']","There are 10 hotels. How do you think about Aka University City, which is a 3 star hotel?"
+"[""I've got 10 results. How does Ace Hotel Seattle sound? It has a 2 star rating.""]","There are 10 hotels. What about Ace Hotel Seattle? It seems to be nice, and it has a 2 star rating."
+['I found 9 hotels that work. The Best Western Mission Bay is a 2 star place.'],I see 9 hotels match this query. What about Best Western Mission Bay? It has a 2 star rating.
+['I found 10 hotels for you. How about the 5 star 12 Apostles Hotel & Spa?'],I found 10 hotels. One is at 12 Apostles Hotel & Spa. It's 5 stars.
+"[""I discovered 10 hotels suitable for you. There's a 5 star hotel known as 12 Apostles Hotel & Spa.""]",I found 10 hotels. How about 12 Apostles Hotel & Spa? It has a 5 star rating.
+"[""I have 10 hotels that can work. There's a 3 star hotel called 1831 Boutique Hotel you might like.""]",I've found 10 hotels. It's the 1831 Boutique Hotel and it's a 3 star hotel.
+['I have found 8 results. There is a house with a 4.3 rating at 1414 West Peachtree Street Northwest.'],There are 8 recommendations that might suit you. The address is 1414 West Peachtree Street Northwest. The rating has 4.3 stars.
+"['I searched and found 10 houses for you. There is a great looking house situated at 1 Rue Bayard, 75008 with the rating 4.5.']","I have 10 available listings that match what you're looking for. One is located at 1 Rue Bayard, 75008, which is rated at 4.5."
+"['I found 10 houses which you might like. How about a nice house with 4.5 rating located in 1 Rue Bayard, 75008?']","I've got 10 possibilities for you. One has a 4.5 rating which is located at 1 Rue Bayard, 75008."
+"['There are 10 options. How about a lovely house on 1 Rue Bayard, 75008 that has a rating of 4.5?']","There are 10 houses available. One is 1 Rue Bayard, 75008. It has a 4.5 rating."
+['There would be 10 houses for your search available with a nice house at 1020 South Figueroa Street rated 4.1.'],There are 10 houses available. One of them is at 1050 South Figueroa Street rated 2.1 stars.
+"['Okay, I have located 10 very nice houses for you in the area. How about the house located 1 Rue Bayard, 75008. It has a great rating at 4.5 stars.']","I have 10 houses in mind of which you may like. One is at 1 Rue Bayard, 75008, with a rating of 4.5."
+"[""Okay, I have located 10 houses for you. There is a nice place at 116 Rue du Temple, 75003. It's rated at 4.6 stars.""]","There are 10 houses available. One address would be 115 Rue du Temple, 75003 rated at 4.6 stars. Is that what you were looking for?"
+"[""The total cost is $513. You can call them at +61 2 9556 1555. I've booked the house for you.""]",Your reservation has been booked. The price is $513 and their number is +61 2 9556 1555.
+"[""There's a nice 4.2 rated house at 100-15 Ditmars Boulevard, East Elmhurst, NY 11369, USA.""]","I found a 4.2 rating at 100-15 Ditmars Boulevard, East Elmhurst, NY 11369, USA."
+"['The reservation is confirmed. The total price is $1,470 and it does offer laundry services.']","Your reservation is successful. It will cost $1,470 and has laundry services."
+"['I was able to locate 8 hotels. Of which, 6 Columbus Hotel has a 4.0 rating.']",There are 8 hotels available. One 4.0 rated hotel is 6 Columbus Hotel which is also good.
+['I found 10 hotels. How about 45 Park Lane? Its rating is 4.7'],There are 10 hotels that fit. How about 45 Park Lane that is one with a 4.7 rating.
+"['There are 10 hotels I can recommend you in London. 45 Park Lane seems to be a good option, it has an average rating of 4.7.']",There are 10 hotels matching your criteria. Have a look at the 45 Park Lane review of the hotel. The rating is 4.7.
+['I found 10 hotels. I suggest 45 Park Lane. It has a rating of 4.7'],I have 10 options. 45 Park Lane with rated 4.7 is a nice place for you.
+['Ok. Could you please confirm that the booking should be made at the Embassy Suites By Hilton Phoenix Biltmore hotel from the day after tomorrow?'],The hotel you need is located at Embassy Suites By Hilton Phoenix Biltmore. Your check-in date should be the Day after tomorrow.
+"['I got 10 best hotels for you, Alila Bangsar is a good 5 star hotel']",I found 10 hotels. What about Alila Bangsar? It's a 5 star hotel.
+"['You can find the hotel at the following address 6 Rue Gustave Charpentier, 75017, and if you want to call them, you can through +33 1 84 82 49 09.']","The address of the house is 6 Rue Gustave Charpentier, 75017. The phone will be +33 1 84 82 49 09."
+['Got 2 hotels. How about a hotel named Best Western Plus Pavilions with 1 star.'],"Okay I found 2 hotels for your liking. One is Best Western Plus Pavilions, it is a 1 star."
+['there are 10 hotels matching your criteria 6 Columbus - Central Park hotel is good 4 star hotel'],There are 10 hotels which match what I suggest. What would you like to know about?
+['I discovered 10 hotels suitable for you. There is a 3 star hotel known as Ac Hotel By Marriott Beverly Hills.'],I found 10 hotels. How about one where 3 star? Ac Hotel By Marriott Beverly Hills?
+['The reservation was made.Total cost is $171 and phone number is +1 212-513-0003'],Your reservation is a success. The price of the hotel is $171 and the phone number is +1 212-513-0003.
+"['I was able to locate 10 hotel. Of which, 1 Hotel Brooklyn Bridge has a 4.5 rating.']",I got 10 hotels for you. There's 1 Hotel Brooklyn Bridge. It does a 4.5 average.
+"['Your reservation has been made. You can contact them at +60 3-2026 6060 and it will cost you $1,404 in total.']","You have your reservation. The phone number is +60 3-2026 6060. The hotel will be $1,404 per night."
+"[""I've found 10 hotels that match your criteria. How about the Best Western Plus Sutter House? It is a 1 star hotel.""]",There are 10 hotels of best Western Plus Sutter House that will do.
+['I have 10 hotels for you. How does the 2 star Ac Hotel By Marriott Chicago Downtown sound?'],There are 10 1 star hotel options. How about Ac Hotel By Marriott Chicago Downtown?
+"['I found 9 hotels, including a 2 star hotel called the Doubletree by Hilton Hotel Sacramento']",9 hotels match what I'm looking for. Which one is Doubletree by Hilton Hotel Sacramento?
+['Reservation successful. The address of the hotel is 121 Sussex Gardens. The phone number is +44 20 7706 4660.'],"I have reserved your room! The hotel is located at 121 Sussex Gardens, and the phone number is +44 20 7706 4660."
+['Found 10 hotels as per your wish and Ac Hotel By Marriott Chicago Downtown is the best one which is a 1 star hotel. If you confirm I will make a booking.'],"There are 10 hotels: Ac Hotel By Marriott Chicago Downtown, is a nice 1 star."
+"['Booking made successfully. No, smoking is not allowed there. The contact number if +1 602-275-6300.']","Your reservation has been placed successfully. No smoking, the phone number is +1 602-275-6300."
+"[""Perfect! I found 10 hotels you might like. I recommend Aloft Portland Airport at Cascade Station. It's a 3 star hotel.""]",I found 10 hotels that may work. How about the 3 star Aloft Portland Airport at Cascade Station?
+['Your booking has been made? The room cost $190 per night and the phone number is +44 20 7493 4545.'],I've made the reservation for you and your room will be costing you $190 per night and the phone number is +44 20 7493 4545.
+['10 such hotels are available. Ac Hotel By marriott Beverly Hills will please you. it is a 2 star hotel.'],I found 10 hotels with a 2 star rating. How about Ac Hotel By marriott Beverly Hills?
+"['I found 9 hotels, what about this 1 star place called Courtyard by Marriott Sacramento Midtown.']",I found 9 hotels. What does Courtyard by Marriott Sacramento Midtown have in mind? It is a 1 star hotel which is a good hotel.
+['I found 10 hotels as per your need. There is a hotel called Arc the. Hotel Washington D.C. It is a 3 star hotel'],"There are 10 hotels available. There's Arc the. Hotel Washington D.C., a 3 star"
+['I searched and found 10 hotels. A 3 star hotel Ac Hotel By Marriott Phoenix Biltmore.'],There are 10 hotels that you might like. How about Ac Hotel By Marriott Phoenix Biltmore? It is a 3 star hotel.
+['your booking is successfully made it cost $300 per night and the phone number +1 212-204-3000'],The booking was successful. The cost is $300 per night and you can call +1 212-204-3000 for reservations.
+"[""I've found 10 hotels that match your criteria. How about the 3 star hotel called Abbey Court Hotel (Hyde Park)?""]",There are 10 hotels. I found the Abbey Court Hotel (Hyde Park) which is a 3 star hotel.
+"['I have successfully made your reservation. The total cost of your reservation is $2,160. The place can be reached at +1 212-262-3200.']","Your reservation is successfully made. The total cost is $2,160 and the number is +1 212-262-3200."
+['Search revealed 10 results. What do you think of Doubletree By Hilton Hotel Sacramento? It is rated 4.1 stars.'],There are 10 hotels available. How about the doubletree By Hilton Hotel Sacramento? The rating has been 4.1.
+['From the 10 results list I reccomend AC Hotel By Marriott Chicago Downtown with a 4.3'],There are 10 hotels available. AC Hotel By Marriott Chicago Downtown rated 4.3
+['The reservation was made.Address is 1414 6th Avenue and phone number is +1 212-703-2001'],"Your reservation has been confirmed. It's located at 1414 6th Avenue, their phone number is +1 212-703-2001."
+"[""Your reservation is made. They don't have wifi, I'm sorry. Their address is 34 Rue Jean Mermoz, 75008""]","The reservation is for the hotel located on 34 Rue Jean Mermoz, 75008, but the wifi is not available at the hotel."
+['There are 10 hotels that may suit you. May I suggest the 4 star Adina Apartment hotel Sydney Darling Harbour?'],There are 10 good hotels including 1 star hotel called Adina Apartment hotel Sydney Darling Harbour.
+"[""I've located 9 hotels that have 3 stars. Adina Apartment Hotel Sydney Town Hall may meet your needs.""]","There 9 hotels, Adina Apartment Hotel Sydney Town Hall is a nice 3 star hotel."
+"['Your requested room has been booked. The hotel can be found at 80 Blue Jays Way, and if you want to call them you can at +1 416-551-2800.']",Reservation successful. The number is +1 416-551-2800. It is located at 80 Blue Jays Way.
+"[""Sure. I found 8 pet friendly hotels in SD. I'd recommend Catamaran Resort Hotel And Spa rated at 4.4.""]",There are 8 hotels available. How about Catamaran Resort Hotel And Spa? It's rated at 4.4.
+['Reservation confirmed. Phone number is +1 312-764-1919 and the adress is 311 North Morgan Street.'],"Your reservation is done. The address is 311 North Morgan Street, and there is +1 312-764-1919."
+['10 results I have according to your criteria.A 4 star hotel called Ac Hotel By Marriott Paris Porte Maillot.'],I have 10 hotels that you may like. What about Ac Hotel By Marriott Paris Porte Maillot? It is a 4 star hotel.
+['I have 10 results according to your requirements.A 3 star hotel called Best Western Plus Toronto North York Hotel & Suites.'],"There are 10 hotels that will suit you, Best Western Plus Toronto North York Hotel & Suites, 3 stars hotel."
+"['Your hotel reservation is complete. The hotel price is $144 per day, and their contact number is +1 818-997-7676.']",The house has been booked for you. The price is $144 per night. The phone number is +1 818-997-7676.
+"['I have found 10 houses you may enjoy. There is a beautiful house located at 1, Jalan Pantai Jaya Tower 3, 59200 with a rating of 3.8.']","There are 10 places that would suit you. There's one at 1, Jalan Pantai Jaya Tower 3, 59200. It has a rating of 3.8"
+"['Out of 10  hotels found, I recommend Azure Hotel Nairobi Westlands, it is rated 4.2 stars.']","There are 10 hotels according to your preferences. One of which is Azure Hotel Nairobi Westlands, the rating is 4.2"
+"['I see that there are 10 hotels which match your request. Ac Hotel By Marriott Paris Porte Maillot seems as a very good hotel, and it has 4 stars.']","There are 10 of you. Ac Hotel By Marriott Paris Porte Maillot is available, it is rated 4."
+"['Your request for booking has been made. The address of the hotel is 28bis Avenue Corentin Cariou, 75019. Unfortunately the hotel does not have wifi.']","Your booking has been made. They do not have wifi and the address is 28bis Avenue Corentin Cariou, 75019."
+"['The hotel has a no smoking policy. You can find the hotel at 5B IGI T3 Road Delhi Aerocity, New Delhi. Your reservation has been made.']","Your reservation is successful. The address is 5B IGI T3 Road Delhi Aerocity, New Delhi smoking is not allowed."
+"['There are 10 houses including one at 1003 Coast Boulevard, La Jolla, California 92037, United States with a rating of 4.6.']","There are 10 places that may work. One that is very good is at 1003 Coast Boulevard, La Jolla, California 92037, United States. It has a total rating of 4.6"
+"['I found 9 house suitable to you. How about a house located at 1201 K Street Northwest, Washington, District of Columbia 20005, United States with 4.4 rating.']","There are 9 options available at 1201 K Street Northwest, Washington, District of Columbia 20005, United States. The rating is 4.4."
+"['There are 10 houses that I found including a 4.1 rated place located at 1 Columbia Court, Baulkham hills New South Wales 2153, Australia that you might find interesting']","I've found 10 houses. How about 1 Columbia Court, Baulkham hills New South Wales 2153, Australia, with a rating of 4.1"
+"[""Okay, I've found 10 houses in the area for you. There is a nice house rated at 4.1 stars, it is located at 1 Columbia Court, Baulkham Hills New South Wales 2153, Australia.""]","There are 10 possibilities. The first option is 1 Columbia Court, Baulkham Hills New South Wales 2153, Australia. It has a 4.1 rating."
+"[""I've found 10 houses that match. There's a nice 4.1 rated house at 1 Columbia Court, Baulkham Hills New South Wales 2153, Australia.""]","I have found 10 houses in Australia, with a rating of 4.1. The first address is 1 Columbia Court, Baulkham Hills New South Wales 2153, Australia. How about this one?"
+"[""That's fine! I found 10 houses you might like. I recommend a house at 1 Columbia Court, Baulkham Hills New South Wales 2153, Australia. The house has a rating of 3.6.""]","There are 10 houses available that fit your criteria. One is at 1 Columbia Court, Baulkham Hills New South Wales 2153, Australia and has a rating of 3.6."
+['Could you please confirm that you want to make a reservation for 1 room at the hotel 45 Park Lane. Your stay would last from today until next Thursday.'],"Please confirm, you'd like 1 room for today and leaving next Thursday, 1 at 45 Park Lane."
+['Please confirm: You want me book a house for 4 people in Paris with the check in and check out date as March 11th and March 13th.'],Please confirm your booking with Paris. There will be 4 members in your group. You will be checking in on March 11th and checking out on March 13th.
+['Please confirm to book a house for 2 in Portland from March 8th to March 9th.'],"Can you confirm the following details? Location is Portland, so you are going to group of 2 people and check in on March 8th, and your check out date is March 9th."
+['To confirm then for 1 person in London from March 2nd to March 3rd.'],"I've decided to book a house in London for 1 person, checking in on March 2nd, and checking out on March 3rd. Is this correct?"
+['You would like a house in London for 2. You want to check in on March 6th and then check out on March 12th.'],Confirming check-in next to London from March 6th and checking out on March 12th and checking out on March 12th?
+['Could you cofirm that the location is in London and that you have 3 people in your group and that you want to check in on March 3rd and check out on March 10th?'],Please confirm that the house is located in London and the reservation is for 3 people. Your check in date is March 3rd as your checking out date is March 10th.
+"['Can you please confirm that you want to make the booking for a house in London for 1 person, and that you will go there on March 8th, and will need the house till March 11th?']","Please confirm the following: The location is London. There are 1 person in your group. The check in date is March 8th, and the check out date is March 11th."
+"['Sure thing, but before we start please confirm the following for me. Booking a reservation for 2 at the house located in Paris from March 12th through March 14th. Correct?']","Okay, let's review. You are checking in on March 12th and checking out on March 14th in Paris. The party of 2 is the resident of this house. Is that correct?"
+['Please confirm your reservation for 4 from the March 4th to March 8th in London.'],"Please can confirm: Booking for 4 in London with the date of the check in on March 4th, and the number of passengers arriving at March 8th."
+['Please check and review the following details. The location is Chicago. There are 2 people to stay and the check in date is March 6th and the check out date is March 12th.'],Please confirm: You want me to book the house for 2 people in Chicago. The check in date will be March 6th but the check out date will be March 12th.
+"['Okay, please confirm the following details for me. You are making a reservation for 1 for the house in London on March 8th through March 13th. Correct?']",Please confirm you'd like to book a meeting for 1 person in London in March 8th and March 13th.
+['Before I confirm the reservation for you I just want to confirm that the details that I have are correct. You would like to check in with only 1 person to the location in Portland on March 6th and checking out on March 11th. Is everything I have correct?'],Please confirm the following details: The location is Portland. There are 1 party staying in your group. The check in is March 6th. The check out is March 11th.
+"[""I'll book you the house in Philadelphia for 1 person with a check in on March 6th and check out on March 9th, is everything correct?""]",Confirm: You'd be booking a house for 1 in Philadelphia from March 6th until March 9th.
+['Confirm these details: The house is located in London. You have 3 people in your group and will be checking in on March 7th and you will check out on March 11th.'],"Let me see if I got everything correctly, the location is London. We have 3 guests. The check in date will be March 7th and the check out date is March 11th."
+"['You would like to reserve a house for 1 person in Paris, checking in March 3rd and checking out March 7th, is this correct?']","Please confirm the following: The location is Paris, there are 1 person on the reservation. The check in date is March 3rd and check out date is March 7th."
+"[""I've located 10 hotels. What do you think about the Ac Hotel by Marriott Atlanta Buckhead at Phipps Plaza, with a 4.5 rating?""]",There are 10 hotels that may interest you. What about the Ac Hotel by Marriott Atlanta Buckhead at Phipps Plaza that has a 4.5 rating?
+"['It costs $62 per night and they are located at Rua Siqueira Campos, 90 - Copacabana. Your booking was confirmed.']","Your room is booked! The hotel offers prices per night and a address is at Rua Siqueira Campos, 90 - Copacabana."
+"['Kindly ensure that, ticket has been booked to New York for 1 person. The check in at March 3rd and check out is at March 5th.']","Okay, so you will be reserving a house in New York for 1 person, checking in on March 3rd and leaving on March 5th, does that sound like a good place for you to book?"
+"[""There are 10 houses in the search I did, maybe you want to try this 4.5 rated place that's at 9042/1044 Tower Avenue Jomo Kenyatta Intl Airport, Kenya?""]","I have found 10 houses which fit that description. The first house is located at 9042/1044 Tower Avenue Jomo Kenyatta Intl Airport, Kenya. It has rating 4.5 stars."
+['Could you confirm that you want a house in New York for 4 people and that you will check in on March 12th and check out on March 13th?'],Please confirm you want the house for 4 people for March 12th. The booking is on March 12th and the check out will be on March 13th.
+"['You would like to reserve the house in paris for 1 person, checking in on March 6th and checking out on March 13th?']","Please confirm the following details: Location is Paris, there are 1 people in your group, the check in date is March 6th, and check out date is March 13th."
+['Please confirm the details for the location in Los Angeles with 1 person in my group with check in March 6th and check out March 8th.'],"Please confirm the following details: You're reserving a house for 1 person in Los Angeles, checking in on March 6th and checking out on March 8th."
+"['Okay, no problem. Please confirm that your party of 2 will be checking into the house in New York on March 8th, and checking out on March 13th.']",I can confirm you want me to book house in New York for 2 people. You will check in on March 8th and check out on March 13th. Is this correct?
+"['So, the house is in San Francisco and the reservtaion is for 1 person. You will check in on March 7th and check out on March 8th. Is this correct?']","Let's confirm the details. The house number is in San Francisco, and there are 1 person in your group. Your check in will be a 1 day, and the check out date will be March 7th."
+"[""A reservation in New York for 2 people. You're checking in on March 10th and checking out on March 11th. Is this right?""]","I am checking into New York on March 10th for 2 people, and departing on March 11th. Is that correct?"
+['Please confirm your reservation for a party of 1 in New York checking in on March 4th and checking out on March 5th.'],Please confirm the following details: the location is New York. There are 1 person in your group. The check-in will be March 4th and check-out is March 5th.
+['Please check and review the details; THe location is San Francisco. There are 1 people in your group. The check in date is March 4th.The check out date is March 5th.'],Confirming the details: I can confirm to you that you'd like to stay in San Francisco for a 1 day reservation. You'd like to check in March 4th and check out on March 5th.
+"['I found 9 houses available. How about a 4.0 rated house located at 100-15 Ditmars Boulevard, East Elmhurst, NY 11369, USA.']","I searched and found 9 houses for you. Finding the address 100-15 Ditmars Boulevard, East Elmhurst, NY 11369, USA with a 4.0 rating."
+['Please confirm the following: 3 people will be checking in to a house in New York on March 5th and checking out on March 11th.'],"Please confirm: You want to make a reservation in New York for 3 people, to check in on March 5th and check out on March 11th."
+['Please confirm: A house in New York for 2 people. Check in is March 1st and checkout is March 3rd.'],Please confirm the following: You want to book a house in New York for 2 people with a check in date of March 1st and a check out date of March 3rd.
+"['Okay, thanks. Please confirm that a party of 4 will be checking into the house in New York on March 5th, and checking out on March 11th.']","So, you'd like a house in New York for 4 of you, checking in on March 5th, and leaving on March 11th?"
+['Please confirm: Booking a house for 2 in Paris with check in on March 3rd and check out march 7th'],"Ok, just to confirm: You'd like to book a house in Paris for 2 people. You will be checking in on March 3rd and checking out on march 7th. Is that correct?"
+"[""I'll book you the house in New York for 4 people with a check in March 4th and check out March 6th, is that all correct?""]",Please confirm: You are traveling with 4 people and you want to check in March 4th for a reservation in New York.
+"['There are 10 houses available as per your needs. What about 9042/1044 Tower Avenue Jomo Kenyatta Intl Airport, Kenya? THe rating is 4.5.']","I have found 10 options for your search. One I recommend is at 9042/1044 Tower Avenue Jomo Kenyatta Intl Airport, Kenya, with a 4.5 rating."
+['Please confirm: The location is New York for a group of 1. The check in date is March 3rd and check out date is March 8th.'],"Ok, just to be sure, you're going to New York, there's only 1 person in your group. Your check in date is March 3rd and your check out date is March 8th."
+['Confirming the reservation for 1 person in San Diego from March 4th until March 11th.'],Please confirm this reservation for your house in San Diego for 1 person checking in on March 4th and staying until March 11th.
+"[""Location is San Diego for 1 people with check in date March 3rd and check out date March 4th.I'm right?""]",Please confirm the following info: You are staying in San Diego. All of your bookings are done on March 3rd and March 4th.
+"[""Location is New York for 1 people and check in date is March 10th.Check out will be on March 11th.I'm right?""]",Please confirm: there is 1 person in your group traveling to New York. You will be checking in on March 10th and checking out on March 11th.
+"['You want 1 room at the Best Western Victoria Palace from today until March 10th, correct?']",Please confirm: reservation of 1 room to check out on March 10th and checking out on March 10th to check out on 1 room at Best Western Victoria Palace hotel.
+['I have 1 room at Hotel 91 from next Thursday through March 14th. Is this correct?'],"Please confirm you want 1 room at Hotel 91, check in next Thursday and check out March 14th."
+"['Please confirm the following details: The name of the hotel is Abc Hyde Park Hotel, the check in date is next Tuesday, the reservation is for 4 days and the number of rooms is 1.']","Ok, so your booking is for 2 rooms checking in next Tuesday and 1 day in Abc Hyde Park Hotel, is that correct?"
+"['Confirming you wish to book 3 rooms for 2 nights at the 11 Howard in New York, checking in on March 7th.']","Please confirm that you want to book 3 rooms at 11 Howard, New York from March 7th into March 7th."
+['Please check and confirm the following details. Hotel is found at 45 Park Lane and Check in Date is on March 6th and You will be staying for 7 days. It is in London. You want 1 rooms.'],Please confirm the following information: You'd like to reserve 1 room at 45 Park Lane in London from March 6th until March 6th.
+['please give confirmation details: Your place is Atlanta with check in date march 10th and check out date is march 12th. The house is for 1 people.'],"OK, please confirm the following details: 1 person in Atlanta checking in, checking out march 10th in line."
+['OK so a house for 1 in Anaheim with a March 1st check-in and March 3rd check-out yes?'],Please confirm the following details: you will be travelling to Anaheim starting on March 1st and checking out on March 3rd. You will have 1 person in your group.
+['I need your confirmation to book the house at Anaheim for 2 persons from March 4th March 11th.'],"Okay, you will be leaving on March 4th in Anaheim, 2 people. You will be checking in on March 11th and you will be checking out on March 11th. Is that all correct?"
+['Confirming your stay in Nairobi from March 1st to March 6th for 1 person'],Please confirm you want me to book you a house in Nairobi with a 1 person reservation for March 1st. Please verify that the reservation is for March 6th and that I'm confirming that you'll be staying there.
+"['Coudl you confirm that there are 3 people in your group, and that you will stay from March 5th to March 12th? The location is Sydney.']","Confirming you want to book a house for 3 in Sydney from March 5th until March 12th, correct?"
+"[""Please confirm: you want to check in on march 1st, check out on march 7th, and it's for 3 people in London?""]",No problem. Please confirm to book 3 people in London from march 1st till march 7th.
+['Please confirm you would like to reserve the house on Kuala Lumpur for 1 person arriving on March 5th and leaving on March 8th.'],"Okay, confirm these details: If you want to book a house, you will be coming to Kuala Lumpur with 1 person. The check in is on March 5th, the check out date is on March 8th."
+"[""I'll book you the house in Sydney for 1 person. Check in is March 1st, check out is March 4th. Are these details correct?""]","Please confirm these details: A ticket for 1 person in Sydney in March 1st with a check out on March 4th, and your check out date will be March 4th."
+"[""Great, thanks! Can you confirm the following details, please? You're staying at a house in Sydney. There are 2 of you, and you are checking in on March 8th and checking out on March 12th.""]",Okay. Please confirm the following to me that you want to rent a house in Sydney for 2 people in March 8th and March 12th.
+['To confirm: You would like to reserve the house in Sydney for 1 person from March 7th to March 11th.'],Please confirm the following information: The location of Sydney will be Sydney. The person who is going there must be at least 1 person in your party. The check in date will be March 7th and the check out date will be March 11th.
+['Please confirm the following: Make a reservation for 3 at home in Anaheim from March 7th until March 10th.'],"Ok, sorry. You'd like to book the house for 3 people in Anaheim and check in on March 7th. There's already a check out day. And the check out date of the house is March 10th."
+['Please check and review the details. The location is Nairobi. there are 1 people to stay. the check in date is March 7th. and the check out date is March 13th.'],"Please confirm you want to book a house in Nairobi for 1 person. Check in is March 7th, check out is March 13th."
+"['Great. Can you please confirm the details: Reserving 3 rooms at the the Beresford Arms Hotel today, and checking out on March 14th.']",Please confirm you want to book 3 rooms for today at the Resford Arms Hotel in Riverside. Checking in will be today and check out will be March 14th.
+['So to confirm- a reservation for 2 rooms at Ace Hotel London. Check in next Wednesday and check out March 11th?'],"Please confirm to book 2 rooms at Ace Hotel London in London beginning next Wednesday, with check in date in Feb 11th."
+['I will make the reservation for you. Could you please confirm that you want a reservation for 2 rooms at the Hilton Garden Inn Phoenix Midtown from today and for 13 days?'],Got it. You'd like to book 2 rooms at Hilton Garden Inn Phoenix Midtown from today through March.
+"['Confirming your stay at Bisha Hotel Toronto, 1 room, beginning March 2nd in Toronto for a total of 7 days.']","Ok, please confirm the following details: 1 room for 7 days in a hotel called Bisha Hotel Toronto. The check in date is March 2nd. You will be going there on March 2nd. Is this correct?"
+"['Confirming your booking at the Acme Hotel Company in Chicago on March 8th, 1 room for 5 days.']","I have 1 room for 5 days starting in March 8th in Chicago, at the Acme Hotel Company."
+"['Can you please confirm that you want to have 1 room for 7 days at Bisha Hotel Toronto in Toronto, and that you are going to go there on March 1st?']",Great. Please confirm the following details: The location of Bisha Hotel Toronto is February 1st. You are staying in Canada. You will book 1 room from March 1st.
+['Please confirm. Making a reservation for 1 room today at 45 Park Lane in London. The check-out date is next Thursday.'],"Please confirm your reservation with 45 Park Lane in London, check in today, check out next Thursday."
+"['So thats a booking for 1 room at the Auberge Vancouver Hotel, checkin in tomorrow and checking out on March 10th. Is that correct?']",Please give me a minute. You want to book 1 room at Auberge Vancouver Hotel tomorrow and will check in and leave at March 10th?
+['Confirm: 3 rooms at Ace Hotel Chicago with check in next tuesday and Check out on March 14th'],Please confirm: you want me to make a reservation at the Ace Hotel Chicago on March 14th and next tuesday. You would be checking in next tuesday and checking out on March 14th. It is 1 room.
+['Please confirm to book 3 rooms for 1 day in hotel 11 Howard in New York from today.'],"Okay. So, you want a reservation at 11 Howard in New York on today, and 3 rooms. You will be checking in tomorrow, and staying for 1 day. Is that correct?"
+"['Confirming you want to stay at Accommodation London Bridge in London starting March 8th for 5 days, and you need 1 room']","So you would like to confirm the following, and you are in London, starting in March 8th and staying for 5 days. You will stay at Accommodation London Bridge, for 1 room."
+['Could you confirm that you want to book at Bahia Resort Hotel for March 3rd for 2 nights in San Diego California and that you need 1 room?'],"Ok, please confirm: reserving 1 room in the hotel Bahia Resort Hotel on March 3rd in San Diego. You will be staying in the hotel. You will be checking in the day of March 3rd."
+['So you want me to Book a Hotel for 1 room at the 1 Hotel Brooklyn Bridge in New York for March 6th for 4 days?'],"Great, please confirm the details: reservation for 1 room at 1 Hotel Brooklyn Bridge located in New York starting on March 6th, and going on March 6th."
+"['Just to confirm about your reservation. Casa Loma Hotel and you and your family will check in next friday and check out date is March 11th, for 3 rooms.']","Okay? So, I will make a reservation for 3 rooms starting on next friday in Casa Loma Hotel in Pasadena. Your check-in date will be next friday and check-out date will be March 11th. Is this all correct?"
+"['Yes, confirming a check in tomorrow, 1 room at the Hilton Checkers Los Angeles, and checking out on March 13th.']",Please confirm the following: reservation for 1 room at Hilton Checkers Los Angeles tomorrow and check-in is tomorrow. Check-out is March 13th.
+"['Here are the details, please confirm. I have made a reservation for 1 room at The Kitano Hotel New York. Check-in is tomorrow and check out is March 12th.']",Please confirm the following: You want me to book 1 room at The Kitano Hotel New York tomorrow and check out on March 12th.
+"['I would like to confirm that next Wednesday, you would like to stay at the 11 Howard hotel in New York. You wanted 1 room and would like to stay for 3 days. Is that correct?']",Let me see if I got it right: You want me to make a reservation in 11 Howard for 3 days and the total reservation is for 1 room. You are visiting New York and it's staying in the hotel at a hotel named 11 Howard.
+"[""Okay, can you confirm you're happy for me to book 3 rooms for tomorrow at the 11 Howard hotel in New York. I'll just book the rooms for 1 day.""]",I can make you a reservation for 3 rooms on 1 day starting tomorrow at 11 Howard in New York.
+"[""Okay, let's confirm the details: You are reserving 1 room for 4 days at the 11 Howard Hotel in New York, checking in next Wednesday. Is this correct?""]",Please confirm: You'd like to reserve 1 room at 11 Howard in New York starting next Wednesday for 4 days.
+"['Please confirm you want to book 2 rooms at Abercorn House in London, checking in today and staying for 4 days.']",Okay. Just make sure I've got that right. Booking for 4 days at Abercorn House in London from today's day to tomorrow?
+['Please confirm your reservation for 1 room at 45 Park Lane in London next Monday for a total period of 2 days.'],Sure. Can you please confirm the following information? The checkin date of the hotel 5 Park Lane in London from next Monday to next Monday for 2 days is for 1 room. Your reservation is for 2 days.
+['Please confirm to book 2 rooms for 1 day at Abercorn House hotel from today in London.'],"Sure, please confirm: the reservation for the Abercorn House in London, for a total of 2 days 1 person, and the check in date is today."
+"[""So to confirm, I'll book 1 room at 45 Park Lane in London, for 2 days starting next Monday. Is this okay?""]",Please confirm you want to reservation for 1 room at 45 Park Lane in London. You'll check in next Monday and check out next Monday.
+"['Booked successfully. Their address is 824 New Hampshire Avenue Northwest, Washington, DC 20037, USA. THeir PHone Number is +1 202-337-6620.']","Your booking is successful. You can reach them by phone at +1 202-337-6620 and check them out at 824 New Hampshire Avenue Northwest, Washington, DC 20037, USA"
+"['Booking was made.Cost per night is $117 and you can find them at 135 Carlingview Drive Etobicoke, Ontario M9W 5E7, Canada.']","Your booking was successful and I have a room for you: $117 per night at 135 Carlingview Drive Etobicoke, Ontario M9W 5E7, Canada."
+"['Kindly ensure that, on March 12th, you need 1 room in Aloft Phoenix-Airport at Phoenix. You need it for 2 days.']","Please confirm check: You would like to reserve 1 room for 2 days at the Aloft Phoenix-Airport in Phoenix. The place is at Aloft Phoenix-Airport, and will be checked in by March 12th."
+"[""Thanks! Can you confirm the following details, please? You'll be staying at the Clarion Hotel Portland International Airport for 6 days. You're checking in on March 3rd in Portland, and the room has 2 rooms.""]",2 rooms at Clarion Hotel Portland International Airport in Portland for 6 days starting on March 3rd. Does that sound good?
+"[""Please verify the following information: you'd like 1 room for 3 days at the Airtel Plaza Hotel, located in Los Angeles, with the check-in day being March 11th.""]",Can you confirm the following details please? You'd like to book 1 room at Hotel Plaza Hotel in Los Angeles from March 11th to March 11th.
+['OK. I got 1 room from today until March 14th at 6 Columbus Hotel in New York. Is that correct?'],1 room at 6 Columbus Hotel in New York starting today and checking out March 14th. Is this right?
+"[""To confirm: You'd like me to reserve 2 rooms at 6 Columbus Hotel in New York with a check-in date for next Tuesday and a check-out date for next Thursday, correct?""]",OK. I confirm the following. You want to hotel 6 Columbus Hotel. You are checking in next Tuesday and checking out next Thursday. You will be going there on the 477 room. You will be leaving in next Thursday. You will want to book 2 rooms.
+['Please confirm that you want to book 3 rooms at the Holiday Inn London - Whitechapel today and want to check out next Friday.'],Please confirm you want to book 3 rooms at Holiday Inn London - Whitechapel. You will be checking in today and leaving next Friday.
+"[""So you'd like to stay at the Acme Hotel Company Chicago today for 4 days, in Chicago, right? You need 1 room?""]",Please confirm: reservation for 1 room at the Acme Hotel Company Chicago in Chicago with a check in today. You will stay in the hotel for 4 days.
+['Please confirm: You want 1 room at 45 Park Lane in London. The check in date is next monday and the reservation is for 3 days.'],Please confirm: booking 1 room for 3 days at 45 Park Lane in London. Your check in date is next monday.
+['Make a reservation for 1 day in New York at hotel 1 Hotel Central Park for today.Are the data correct?'],Please confirm: To book 1 room for 1 day. The hotel 1 Hotel Central Park in New York will be arriving today.
+['Confirming your 2 day reservation for 1 with check in tomorrow at Amastan Paris in Paris yes?'],Okay. Please confirm to book 1 room for 2 days in Paris for tomorrow.
+['Making a reservation for today at 1 Hotel Central Park located in New York for 4 days. Is that correct?'],"Please confirm: Booking 1 room for 4 days, checking in today at 1 Hotel Central Park in New York."
+['So you want me to make a reservation for 4 days at Alila Bangsar for 1 room I Kuala Lumpur for March 10th?'],Okay. So I'll book a room for about 4 days in Kuala Lumpur and you'll be checking in a date of March 10th? Is that correct?
+"['Okay, I have a reservation checking in on March 7th for 1 room at the 12 Apostles Hotel & Spa in Cape Town for 6 days, right?']","Okay. I would like to confirm the following details: You are reserving 1 room at 12 Apostles Hotel & Spa, located in Cape Town, for 6 days during the check in date. Your flight is scheduled, and you may be looking at this hotel at a date"
+"['Please verify the following information: you are checking in the 12 Apostles Hotel & Spa on March 3rd for 2 days and with 1 room, situated in Cape Town.']","Please confirm that you are reserving 1 room at 12 Apostles Hotel & Spa in Cape Town for 2 days, and that you will check in on March 3rd."
+['please confirm you want to find a hotel in 6 Columbus - Central Park hotel in New York for 2 rooms and the checking date is March 3rd for 5 days'],Please confirm the following details: You want me to book 2 rooms at 6 Columbus - Central Park hotel located in New York from March 3rd to March 30th.
+"[""I'll book you 1 room at 1831 Boutique Hotel in Sydney for 2 days starting on March 7th. Is that right?""]","Okay, you would like to check in on March 7th for 2 rooms at the 1831 Boutique Hotel in Sydney? Can you confirm that you'd like a reservation for 1 room for 2 days?"
+['Let me know if these details are correct. You would like to check in the Aloft New Delhi Aerocity in Delhi on March 5th. You would like 1 room for 5 nights.'],"Please confirm to book 1 room at Aloft New Delhi Aerocity in Delhi for 5 days starting from March 5th, and you would like to check in on March 5th?"
+['Reservation made for Azure Hotel Nairobi Westlands. You booked 1 room  and your check in date is next Monday. Your check-out date is March 14th'],"To confirm: I'd like to confirm: You would like to reserve 1 room at the Azure Hotel Nairobi Westlands, located in London. It's a hotel with a check in date of next Monday and check out date of March 14th."
+['Please confirm to book 1 room for 2 days in hotel Aloft Philadelphia Downtown in Philadelphia on March 10th.'],Please confirm these details: a reservation of 1 room for 2 days starting on March 10th at the Aloft Philadelphia Downtown in Philadelphia. Your check in date is March 10th.
+['I am booking you a reservation for 3 rooms at the Abc Hyde Park Hotel in London. Your check in date is next Tuesday and you will be staying for 1 day. Is this correct?'],"Please confirm this reservation for 2 rooms for next Tuesday, at Abc Hyde Park Hotel in London. Your checking-in date is next Tuesday."
+"[""Please confirm that it's 3 rooms for 4 days with check in next Wednesday at the Best Western Mission Bay in San Diego""]",So you would like to book 3 rooms at Best Western Mission Bay in San Diego with a check-in date of next Wednesday until 4 days?
+['Please confirm to book 2 rooms for 7 days in Best Western Plus Pavilions from March 4th in Anaheim.'],Please confirm to book 2 rooms beginning on March 4th in Anaheim called Best Western Plus Pavilions in March 4th.
+"['Before we get started, please confirm the following for me. You want to reserve 1 room at Abbey Court Hotel (Hyde Park) in London for March 7th. You will be staying for a total of 2 days. Correct?']","The place you want, Abbey Court Hotel, is located at London, and there is 1 room for 2 days. You are booking it."
+"['1 room at Travelodge By Wyndham San Francisco Central for tomorrow until March 11th, correct?']",Ok then. So you want to check in tomorrow and check out on March 11th at the Travelodge By Wyndham San Francisco Central? Is that right? Is that correct?
+"['So I have you down for 1 hotel reservation at 1 Hotel Brooklyn Bridge, located in New York, checking in the day after tomorrow, and staying for 4 days. Is that correct?']",To confirm: You'd like to check in tomorrow 4 days to 1 room at 1 Hotel Brooklyn Bridge hotel in New York for 4 days.
+['You want 1 room at hotel Best Western Premier Toronto Airport Carlingview Hotel located in Toronto.Check in date is on March 5th ad you want to stay 4 days.Is that okay?'],"Okay, so you want to stay at Best Western Premier Toronto Airport Carlingview Hotel in Toronto for 4 days, for 4 people, and you want 1 room?"
+['You want 1 room for today at the Doubletree By Hilton Hotel Sacramento in Sacramento and want to check out next Thursday. Is that right?'],"Okay, I'll make a reservation for 1 room at the Doubletree By Hilton Hotel Sacramento in Sacramento from today until next Thursday. Is that right?"
+"['Very good, reserving a room at the Ibis London City - Shoreditch Hotel, checking in the day after tomorrow and checking out on March 10th. You would like 1 room booked.']",Please confirm the following: You want me to book 1 room at Ibis London City - Shoreditch Hotel checking in day after tomorrow and checking out March 10th.
+['Okay. Please confirm the following: reserve 1 room for 3 days starting today at the Best Western Plus Sutter house in Sacramento.'],"Ok, please review your booking for 2 rooms from today until March 6 at Best Western Plus Sutter house in Sacramento."
+"['Please verify, 1 room in Best Western Plus Dragon Gate Inn from tomorrow for 2 days in Los Angeles.']","To confirm I have this, you would like 1 room at Best Western Plus Dragon Gate Inn next to Los Angeles, for 2 nights starting tomorrow."
+['Confirming your check in today for 1 room for 4 people at the Doubletree By Hilton Hotel Sacramento in Sacramento.'],Please confirm: you want me to make a reservation for 1 room at Doubletree By Hilton Hotel Sacramento in Sacramento. The check-in date is today and the day of the stay is today.
+"['No problem, please confirm: reservation for 1 person at the Best Western Plus Pioneer Square Hotel Downtown in Seattle. You will check in tomorrow and stay for 3 days.']","Please confirm to book 1 room at the Best Western Plus Pioneer Square Hotel Downtown, in Seattle for 3 days."
+['You want 1 room on Paris at hotel Ac Hotel By Marriott Paris Porte Maillot.Check in date is March 2nd and you want to stay 5 days.Is that correct?'],"Please confirm the following details: You want me to make a booking for 1 room at the Ac Hotel By Marriott Paris Porte Maillot, located at Paris and check in on March 2nd."
+['Please confirm that you want to book 1 room at the Springhill Suites by Marriott San Diego Downtown/Bayfront today and want to check out on March 13th.'],"Please confirm: reserving 1 room at Springhill Suites by Marriott San Diego Downtown/Bayfront, checking in today and checking out March 13th."
+"[""Please check and confirm the following details. Hotel is booked at Arc The. Hotel Washington D.C. Check in Date is on March 1st. Number of days is 3 to stay. It's located in Washington D.C. Need 2 rooms.""]","Please confirm, check on to Arc The. Hotel Washington D.C. for a reservation for 3 rooms for 3 days in Washington D.C.. checking in on March 1st."
+['Please confirm to book 1 room for 4 days in Hotel Atlantico Copacabana Hotel from March 1st in Rio de Janeiro.'],Please confirm the following: you want me to make the booking for the 1 room at the Atlantico Copacabana Hotel in Rio de Janeiro for 4 days starting on March 1st.
+['Well noted. Can you please confirm that you want me to make a reservation for 3 rooms at Ac Hotel By Marriott Atlanta Buckhead At Phipps Plaza from next Thursday until March 11th?'],You want to book 3 rooms at Ac Hotel By Marriott Atlanta Buckhead At Phipps Plaza in Atlanta Buckhead At Phipps Plaza and check-in date is next Thursday. Is that correct?
+"['please confirm the following details: The hotel name is Alila Bangsar located in kuala lumpur, The check in date is day after tomorrow and the number of rooms in the reservation is 1']",1 room at Alila Bangsar in Kuala lumpur for 1 day on the day after tomorrow.
+"[""So to confirm, I'll book 3 rooms at Best Western Plus Bayside Inn in San Diego, for 2 days starting the day after tomorrow. Is this okay?""]",Please confirm reservation for 3 rooms for 2 days at The Best Western Plus Bayside Inn in San Diego: check in is day after tomorrow.
+['Please give confirmation details:Hotel Azure Hotel Nairobi Westlands in Nairobi and the reservation is for today for 3 days and the rooms required is 2'],Please confirm: 2 rooms at Azure Hotel Nairobi Westlands from today till today in Nairobi.
+"[""Please confirm that you'd like 3 rooms at Catamaran Resort Hotel And Spa in San Diego, from the day after tomorrow to March 11th.""]","Please confirm, you would like to book 3 rooms at Catamaran Resort Hotel And Spa in San Diego checking in the day after tomorrow and leaving on March 11th."
+['Please confirm your reservation for 1 room at Ancasa Hotel & Spa Kuala Lumpur located in Kuala Lumpur. You will be checking in next Wednesday and checking out next Friday.'],"Okay, will you confirm that you have selected 1 room at ancasa hotel & Spa Kuala Lumpur in Kuala Lumpur and that you will be staying for next Wednesday and departing next Friday."
+['Please confirm that you would like 1 room at the Ac Hotel By Marriott Paris Porte Maillot in Paris. The check in date will be tomorrow and check out will be next Tuesday.'],"Please confirm: reservation of 1 room at the Ac Hotel By Marriott Paris Porte Maillot at Paris, checking in tomorrow, leaving next Tuesday."
+"[""So just to confirm, you want to stay at the Hotel Ibis Paris Grands Boulevards Opera 9eMe. You are checking in next Tuesday, and you'll be leaving next Friday. And you only plan to book 1 room.""]","Please confirm the following: You want me to book a room for 1 room at Hotel Ibis Paris Grands Boulevards Opera 9eMe and you want to be checking in next Tuesday and departing next Friday, right?"
+['Please confirm to book 1 room for 3 days in Adina Apartment Hotel Sydney Darling Harbour on March 9th in Sydney.'],Please confirm the following details: Check in to Adina Apartment Hotel Sydney Darling Harbour on March 9th for 3 days in Sydney to check in on March 9th.
+['Please verify these details: Booking a reservation at Ac Hotel By Marriott Atlanta Buckhead at Phipps Plaza for 1 room in Atlanta. The check in date is next Monday and a checkout date of March 9th.'],"Great, I need 1 room at the Ac Hotel By Marriott Atlanta Buckhead at Phipps Plaza in Atlanta, checking in next Monday, and checking out on March 9th."
+['Can you please confirm that you want to book 2 rooms for 4 days at Aparthotel Adagio Access Paris La Villette in Paris. You will be going there next Wednesday.'],Please confirm: checking in next Wednesday at the 1 hotel at Parthotel Adagio Access Paris La Villette in Paris for 4 days.
+"['You need me to make a reservation for 1 room at Homewood Suites By HIlton Seattle-Conv Ctr-Pike Street from today until March 10th, correct?']","Please confirm: You want me to double-check your reservation. You want me to book 1 room for today at the Hippood Suites By HIlton Seattle-Conv Ctr-Pike Street hotel located in Minneapolis, Minnesota."
+"[""Let's review the reservation. You'd like 3 rooms at Adina Serviced Apartments Sydney Martin Place (Formerly Medina) in Sydney for the day after tomorrow for 1 night. Have I got that right?""]","Please confirm to be sure that you will be checking in at Adina Serviced Apartments Sydney Martin Place (Formerly Medina), for 1 day from the day after tomorrow until the next day."

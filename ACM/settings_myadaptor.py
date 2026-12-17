@@ -380,6 +380,13 @@ TASK_DICT = {
                "test":os.path.join(args.data_dir,"rnnlg.rest_to_squad-test-v2.0.json"),
                "n_train_epochs": args.n_train_epochs 
     },
+    # Added for the paper's Order 1 (same paths as the SAFM code; data built with runs/make_sgd_nlg.py)
+    "SGD.hotel.nlg": {
+               "train":os.path.join(args.data_dir,'nlg_data',"SGD-['sgd_hotels']-NLG-train.json"),
+               "eval":os.path.join(args.data_dir,'nlg_data',"SGD-['sgd_hotels']-NLG-dev.json"),
+               "test":os.path.join(args.data_dir,'nlg_data',"SGD-['sgd_hotels']-NLG-test.json"),
+               "n_train_epochs": args.n_train_epochs
+    },
     "rnnlg.laptop": {
                "train":os.path.join(args.data_dir,"rnnlg.laptop_to_squad-train-v2.0.json"),
                "eval":os.path.join(args.data_dir,"rnnlg.laptop_to_squad-test-v2.0.json"),

@@ -8,5 +8,6 @@
 "rnnlg.tv": {"train": {"data_size": 8442, "max_a_len": 100}, "eval": {"data_size": 1407, "max_a_len": 100}, "test": {"data_size": 1407, "max_a_len": 100}},
 "rnnlg.hotel": {"train": {"data_size": 6446, "max_a_len": 100}, "eval": {"data_size": 1075, "max_a_len": 100}, "test": {"data_size": 1075, "max_a_len": 100}},
 "rnnlg.rest": {"train": {"data_size": 6228, "max_a_len": 100}, "eval": {"data_size": 1039, "max_a_len": 100}, "test": {"data_size": 1039, "max_a_len": 100}},
-"rnnlg.laptop": {"train": {"data_size": 7944, "max_a_len": 100}, "eval": {"data_size": 2649, "max_a_len": 100}, "test": {"data_size": 2649, "max_a_len": 100}}
+"rnnlg.laptop": {"train": {"data_size": 7944, "max_a_len": 100}, "eval": {"data_size": 2649, "max_a_len": 100}, "test": {"data_size": 2649, "max_a_len": 100}},
+"SGD.hotel.nlg": {"train": {"data_size": 1997, "max_a_len": 100}, "eval": {"data_size": 243, "max_a_len": 100}, "test": {"data_size": 597, "max_a_len": 100}}
 }
