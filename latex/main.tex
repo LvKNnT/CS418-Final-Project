@@ -32,8 +32,10 @@
 \definecolor{c2}{HTML}{fdae6b}
 \definecolor{c3}{HTML}{a1d99b}
 \definecolor{c4}{HTML}{bcbddc}
+\setlength{\emergencystretch}{1.5em}
 \newcommand{\safm}{\textsc{Safm}}
 \newcommand{\acm}{\textsc{Acm}}
+\newcommand{\acmre}{\textsc{Acm}\textsubscript{re}}
 
 \title{Does Sparse Adapter Fusion Pay Off on a Short Task Sequence?\\
 A Small-Scale Replication on Continual Data-to-Text Generation}
@@ -48,11 +50,13 @@ A Small-Scale Replication on Continual Data-to-Text Generation}
 \begin{abstract}
 Continual learning (CL) asks a single model to learn a stream of tasks without forgetting earlier ones.
 Sparse Adapter Fusion (\safm{}; \citealp{zeng2026safm}) extends adaptive adapter reuse (\acm{}; \citealp{zhang2022acm}) with two ideas: a layer may receive \emph{no} adapter, and a layer-wise loss pushes adjacent adapters apart.
-We re-run \safm{} with the authors' code on a four-task data-to-text sequence (E2E, then the restaurant, hotel and laptop domains of RNNLG) using GPT-2 on a single 8\,GB consumer GPU, and compare it with \acm{} re-implemented inside the same code base under identical seeds and hyperparameters.
-\safm{} reaches an average BLEU of 68.11 with 2.98M adapter parameters, against 69.19 for \acm{} with 3.58M, so it saves 17\% of the parameters at a cost of about one BLEU point; both methods show slightly positive backward transfer.
-We do not reproduce the paper's claim that \safm{} also outperforms \acm{}, although our single seed and short sequence cannot rule it out.
-A slot-level error analysis shows where the two systems differ.
-We also contribute exact-resume checkpointing that made the 8--9 hour runs feasible on a laptop.
+We re-run \safm{} with the authors' code on a four-task data-to-text sequence (E2E, then the restaurant, hotel and laptop domains of RNNLG) using GPT-2 on a single 8\,GB consumer GPU, and compare it with \acm{} run twice: with its official code and settings, and re-implemented inside the \safm{} code under identical hyperparameters.
+\safm{} reaches an average BLEU of 68.11 with 2.98M adapter parameters.
+Official \acm{} reaches 68.95 with only 2.09M, because it reuses the first task's adapters almost everywhere; the re-implementation reaches 69.19 with 3.58M.
+All three show slightly positive backward transfer.
+On this short sequence we therefore reproduce neither of the paper's claims over \acm{}, higher accuracy or fewer parameters, although a single seed cannot rule them out.
+Reading the outputs reveals a difference BLEU hides: both \acm{} runs, which give hotel and restaurant the same adapters, mention the wrong domain in 2.4--2.8\% of restaurant outputs, against 0.1\% for \safm{}.
+We also contribute exact-resume checkpointing that made 8--13 hour runs feasible on a laptop.
 \end{abstract}
 
 \section{Introduction}
@@ -63,9 +67,9 @@ Architecture-based CL methods freeze a pretrained language model and add small a
 
 Our goal is to check these claims in a setting a student team can afford: a short sequence of four similar generation tasks, one GPU with 8\,GB of memory, and the official code.
 Our contributions are:
-(1) a controlled comparison of \safm{} and \acm{} that differs only in \safm{}'s two additions;
+(1) a comparison of \safm{} with \acm{} both as released and as a controlled variant that differs only in \safm{}'s two additions;
 (2) an analysis of per-task BLEU, transfer, parameter use, adapter allocation and slot errors;
-(3) engineering fixes to the released code (Windows support, a resume bug, and per-epoch checkpointing with exact resumption) that we release with the report.
+(3) engineering fixes to both released code bases (Windows and 8\,GB-GPU support, a resume bug, and per-epoch checkpointing with exact resumption) that we release with the report.
 
 \section{Problem Description}
 \label{sec:problem}
@@ -119,11 +123,13 @@ The paper uses $\alpha=0.11$ and $\beta=0.08$, so the empty adapter starts as th
 \paragraph{Tuning stage.} The chosen architecture is trained for 12 epochs on the new data plus LAMOL pseudo-samples (20\% of the task size) of every earlier task that shares at least one adapter with the new task; each pseudo-sample is routed through, and updates, its own task's adapter path.
 \safm{} adds a layer-wise loss, the cosine similarity between the hidden states of adjacent adapters, weighted by 0.4, to make adjacent adapters learn different things.
 
-\paragraph{\acm{} baseline.} To make the comparison controlled, we obtain \acm{} by switching off \safm{}'s two additions in the same code instead of running \acm{}'s separate release:
-we set the empty adapter's logit to $-20$ (its weight is then about $10^{-9}$ and it is never chosen; a value such as $-10^4$ underflows to exactly 0 and makes the entropy term NaN), drop the layer-wise loss, and drop \safm{}'s rule that forces a new adapter in layer 5.
-Everything else (data order, seed 777, learning rate $1.75\times10^{-4}$, batch size 8, epochs, replay ratio) is identical, so any difference comes only from the two components under study.
+\paragraph{\acm{} baselines.} We run \acm{} in two ways.
+\textbf{\acm{}} uses the authors' release \citep{zhang2022acm} with their recommended mixing initialisation for similar tasks (0.15, which favours reuse).
+\textbf{\acmre{}} is a controlled variant: \safm{}'s code with its two additions switched off.
+We set the empty adapter's logit to $-20$ (weight about $10^{-9}$; $-10^4$ underflows to 0 and makes the entropy term NaN), drop the layer-wise loss and drop \safm{}'s rule that forces a new adapter in layer 5, so \acmre{} keeps \safm{}'s initial logits.
+Both share data order, seed 777, learning rate $1.75\times10^{-4}$, batch size 8, epochs and replay ratio with \safm{}.
 
-\paragraph{Changes to the released code.} (i) Data loading uses 0 workers on Windows. (ii) Resuming from a later task skipped the decision stage of \emph{every} later task instead of only the first; we fixed the condition. (iii) We added per-epoch checkpoints of model, optimiser, scheduler, all random-number-generator states and the generated pseudo-samples, written atomically, so a run can be paused and resumed with bit-identical results (verified: a run paused 10 times matched an uninterrupted run with a maximum weight difference of 0.0).
+\paragraph{Changes to the released code.} (i) Data loading uses 0 workers on Windows; for \acm{} we also fixed the batch token budget to \safm{}'s value, used the GPU although the display occupies part of it, and scored NLG tasks with BLEU instead of ROUGE (training unchanged). (ii) Resuming from a later task skipped the decision stage of \emph{every} later task instead of only the first; we fixed the condition. (iii) We added per-epoch checkpoints of model, optimiser, scheduler, all random-number-generator states and the generated pseudo-samples, written atomically, so a run can be paused and resumed with bit-identical results (verified: a run paused 10 times matched an uninterrupted run with a maximum weight difference of 0.0).
 
 \section{Experimental Setup}
 \paragraph{Data.} We use the preprocessed E2E \citep{novikova2017e2e} and RNNLG \citep{wen2015sclstm,wen2016multidomain} files released with L2KD \citep{chuang2020l2kd}.
@@ -150,7 +156,7 @@ Following \citet{zeng2026safm}, the \textbf{average score} is $\mathrm{AVE}=\fra
 The code also reports $\mathrm{FWT}=\frac1{N-1}\sum_{i<N}R_{i,i+1}$, the zero-shot score on the next task (with no random-model baseline subtracted).
 We report the number of adapter parameters after the last task.
 
-\paragraph{Hardware.} One NVIDIA RTX 4060 Laptop GPU (8\,GB), PyTorch 2.2. One run (training and evaluation) takes about 8--9 hours.
+\paragraph{Hardware.} One NVIDIA RTX 4060 Laptop GPU (8\,GB), PyTorch 2.2. One run (training and evaluation) takes 8--9 hours (13.5 for official \acm{}).
 
 \section{Results and Analysis}
 \begin{table}[t]
@@ -160,81 +166,116 @@ We report the number of adapter parameters after the last task.
 \toprule
 After & & E2E & Rest. & Hotel & Laptop \\
 \midrule
-\multirow{2}{*}{E2E} & \safm{} & 22.08 & \textit{4.96} & -- & -- \\
- & \acm{} & 23.03 & \textit{5.37} & -- & -- \\
-\multirow{2}{*}{Rest.} & \safm{} & 24.18 & 82.06 & \textit{66.10} & -- \\
- & \acm{} & 24.35 & 82.42 & \textit{66.54} & -- \\
-\multirow{2}{*}{Hotel} & \safm{} & 24.41 & 83.33 & 84.28 & \textit{17.31} \\
- & \acm{} & 25.47 & 82.89 & 84.07 & \textit{22.96} \\
-\multirow{2}{*}{Laptop} & \safm{} & 24.18 & 81.17 & \textbf{85.32} & \textbf{81.79} \\
- & \acm{} & \textbf{26.30} & \textbf{85.07} & 84.95 & 80.45 \\
+\multirow{3}{*}{E2E} & \safm{} & 22.08 & \textit{4.96} & -- & -- \\
+ & \acmre{} & 23.03 & \textit{5.37} & -- & -- \\
+ & \acm{} & 23.02 & -- & -- & -- \\
+\multirow{3}{*}{Rest.} & \safm{} & 24.18 & 82.06 & \textit{66.10} & -- \\
+ & \acmre{} & 24.35 & 82.42 & \textit{66.54} & -- \\
+ & \acm{} & 23.11 & 81.17 & -- & -- \\
+\multirow{3}{*}{Hotel} & \safm{} & 24.41 & 83.33 & 84.28 & \textit{17.31} \\
+ & \acmre{} & 25.47 & 82.89 & 84.07 & \textit{22.96} \\
+ & \acm{} & 24.24 & 81.83 & 83.66 & -- \\
+\multirow{3}{*}{Laptop} & \safm{} & 24.18 & 81.17 & 85.32 & \textbf{81.79} \\
+ & \acmre{} & \textbf{26.30} & \textbf{85.07} & 84.95 & 80.45 \\
+ & \acm{} & 25.97 & 83.81 & \textbf{86.70} & 79.30 \\
 \bottomrule
 \end{tabular}
-\caption{BLEU $R_{i,j}$ of the model after task $i$ (rows) on task $j$ (columns). Italic: zero-shot score on the next, not yet trained, task. Bold: better final score.}
+\caption{BLEU $R_{i,j}$ of the model after task $i$ (rows) on task $j$ (columns). Italic: zero-shot score on the next, not yet trained, task (not computed by the official \acm{} code). Bold: best final score.}
 \label{tab:matrix}
 \end{table}
 
 \begin{table}[t]
 \centering\small
+\setlength{\tabcolsep}{2.5pt}
 \begin{tabular}{lcccc}
 \toprule
-Method & AVE$\uparrow$ & BWT$\uparrow$ & FWT$\uparrow$ & Adapter params$\downarrow$ \\
+Method & AVE$\uparrow$ & BWT$\uparrow$ & FWT$\uparrow$ & Params$\downarrow$ \\
 \midrule
-\acm{} & \textbf{69.19} & \textbf{+2.27} & \textbf{31.62} & 3.58M (24 layers) \\
-\safm{} & 68.11 & +0.75 & 29.46 & \textbf{2.98M} (20 layers) \\
+\acm{} (official) & 68.95 & \textbf{+2.87} & -- & \textbf{2.09M} (14) \\
+\acmre{} & \textbf{69.19} & +2.27 & \textbf{31.62} & 3.58M (24) \\
+\safm{} & 68.11 & +0.75 & 29.46 & 2.98M (20) \\
 \bottomrule
 \end{tabular}
-\caption{Final results after the four tasks (seed 777). The frozen GPT-2 backbone (124M) is shared and not counted.}
+\caption{Final results after the four tasks (seed 777). Params: adapter parameters (number of layer-adapters); the frozen GPT-2 backbone (124M) is not counted.}
 \label{tab:main}
 \end{table}
 
 \begin{figure}[t]
 \centering
 \resizebox{\columnwidth}{!}{\input{figures/adapters.tex}}
-\caption{Adapter chosen in each GPT-2 layer for each task. A number is an adapter ID (the task that created it); \textbf{bold} means a new adapter for this task, plain means reused, white means empty (no adapter).}
+\caption{Adapter chosen in each GPT-2 layer for each task. A number is an adapter ID (the task that created it); \textbf{bold} means a new adapter for this task, plain means reused, white means empty (no adapter, \safm{} only).}
 \label{fig:adapters}
 \end{figure}
 
 \paragraph{Quantitative comparison.}
-Table~\ref{tab:main} shows that \safm{} delivers the parameter saving it promises: 20 layer-adapters instead of 24, i.e.\ 83\% of \acm{}'s adapter parameters.
-It does not deliver higher accuracy here: its average BLEU is 1.08 points lower than \acm{}'s.
-The paper reports the opposite ordering (44.55 vs.\ 41.84 average score on 14 similar tasks) with 59\% of \acm{}'s parameters \citep[Tables 1--2]{zeng2026safm}.
-Table~\ref{tab:matrix} locates the gap: \safm{} is better on the two newest tasks (+0.37 hotel, +1.34 laptop) but worse on the oldest two (E2E $-$2.12, restaurant $-$3.90).
-Its restaurant score \emph{drops} from 83.33 to 81.17 while learning laptop, whereas \acm{}'s rises from 82.89 to 85.07, which is why \safm{}'s BWT (+0.75) is a third of \acm{}'s (+2.27).
-Neither method forgets in the usual sense: all BWT values are positive, as expected for frozen adapters plus replay on closely related tasks.
+Table~\ref{tab:main} gives a different picture from the paper, which reports \safm{} ahead of \acm{} (44.55 vs.\ 41.84 average score on 14 similar tasks) with 59\% of its parameters \citep[Tables 1--2]{zeng2026safm}.
+Against the controlled \acmre{}, \safm{} saves parameters (20 layer-adapters instead of 24) but loses 1.08 average BLEU.
+Against official \acm{} it loses on both counts: 0.84 BLEU lower and 43\% \emph{more} parameters, because official \acm{} shares almost everything (Figure~\ref{fig:adapters}).
+Table~\ref{tab:matrix} locates \safm{}'s gap: it is best on the newest task (laptop) but worst on the oldest two.
+Its restaurant score \emph{drops} from 83.33 to 81.17 while learning laptop, whereas both \acm{} runs gain about 2 points there, which is why \safm{}'s BWT (+0.75) is the lowest.
+No method forgets in the usual sense: all BWT values are positive, as expected for replay on closely related tasks.
 Because this is a single seed and a single task order, differences of 1--2 BLEU should be read as indicative only.
 
 \paragraph{Where the parameters go.}
-Figure~\ref{fig:adapters} shows that \safm{} never placed an adapter in layers 1--3 and created 6, 5, 3 and 6 new layer-adapters for the four tasks, while \acm{} created 12, 4, 0 and 8: it put adapter 1 in every layer for E2E, reused it in the lower layers afterwards, and gave hotel exactly the same adapter path as restaurant.
+Figure~\ref{fig:adapters} shows that \safm{} never placed an adapter in layers 1--3 and created 6, 5, 3 and 6 new layer-adapters for the four tasks, while \acmre{} created 12, 4, 0 and 8 and gave hotel exactly the same path as restaurant.
+Official \acm{} created 12, 0, 0 and 2: restaurant and hotel reuse E2E's adapters in all 12 layers, and laptop adds only layers 9--10.
+That such heavy sharing still scores well shows how similar the four tasks are; the decision is driven largely by the initial logits (0.15 favours reuse), which also limits what \safm{}'s empty option can save here.
 Both methods add new adapters mostly in the upper layers (8--12), which suggests that domain-specific wording is handled there while lower layers can be shared or left out.
 Reading the code clarifies why BWT is positive for both: an old task is replayed when it shares at least one adapter with the new task, and a replay batch then updates \emph{every} adapter on that old task's path, not only the shared ones.
-For laptop, both methods share something with all three earlier tasks, so all old tasks keep training on pseudo-samples during 12 more epochs.
+For laptop, every method shares something with all three earlier tasks, so all old tasks keep training on pseudo-samples during 12 more epochs.
 Why \safm{}'s restaurant score still drops by 2.2 BLEU is not settled by one run.
 Two candidates are that restaurant's path in \safm{} has no adapters in layers 1--4, leaving less capacity to absorb replay that is mixed with laptop data, and that the layer-wise loss, which is applied to the new task's batches only, reshapes adapters shared with restaurant (layers 6--7).
 The ablation in Section~\ref{sec:conclusion} would separate the two.
-Overall, with four similar tasks there is little redundancy to remove, so the empty option saves parameters mainly by leaving the bottom layers unadapted.
+Overall, the empty option saves parameters mainly by leaving the bottom layers unadapted, while aggressive reuse saves more on four similar tasks.
 
-\paragraph{E2E scores are low for both methods.}
+\paragraph{E2E scores are low for all methods.}
 E2E BLEU stays near 22--26 while RNNLG reaches 80--85.
 Table~\ref{tab:data} explains most of this: every RNNLG input has two references, but each E2E test row has one reference, and the same MR appears about 3.4 times with a different reference each time.
 A system that produces one good sentence per MR is therefore scored against references it cannot all match; the E2E challenge itself evaluates against all references of an MR together \citep{dusek2020e2e}.
 
 \paragraph{Qualitative and error analysis.}
-\textit{[Pending: filled in from the prediction dump.]}
+We checked the test outputs of the final models automatically and by hand (Table~\ref{tab:errors}).
+A slot value counts as \emph{missing} when it appears verbatim in a reference but not in the output; \emph{leakage} counts outputs that name another RNNLG domain.
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{lcccc}
+\toprule
+ & E2E & Rest. & Hotel & Laptop \\
+\midrule
+Missing (\%), \safm{} & 9.6 & 5.8 & 5.3 & 3.7 \\
+Missing (\%), \acmre{} & 8.3 & 5.7 & 4.3 & 2.2 \\
+Missing (\%), \acm{} & 5.8 & 6.4 & 3.9 & 2.2 \\
+Leakage, \safm{} & -- & 1 & 0 & 0 \\
+Leakage, \acmre{} & -- & 29 & 3 & 0 \\
+Leakage, \acm{} & -- & 25 & 2 & 0 \\
+\bottomrule
+\end{tabular}
+\caption{Error analysis of the final models. Leakage: outputs that mention another domain (e.g.\ ``hotel'' on the restaurant test set, 1{,}039 outputs); the references do so twice.}
+\label{tab:errors}
+\end{table}
+\safm{} misses more values than \acmre{} on every task, consistent with its lower BLEU; official \acm{} misses fewest on E2E and hotel.
+The clearest qualitative difference is leakage: on the restaurant test set \acmre{} and \acm{} talk about a hotel in 29 and 25 outputs (2.8\% and 2.4\%), e.g.\ \texttt{?confirm(near=potrero hill)} $\rightarrow$ ``did you say you are looking for a \emph{hotel} near potrero hill'' (both), or ``let me confirm you are looking for a \emph{hotel} that serves comfort food'' (\acm{}), while \safm{} does so once.
+This matches Figure~\ref{fig:adapters}: both \acm{} runs serve hotel with exactly restaurant's adapters, so only the task token separates the two domains, whereas \safm{} keeps separate adapters in four layers.
+All systems also hallucinate in ways BLEU does not punish.
+On E2E they add attributes absent from the MR (\texttt{name[Blue Spice], eatType[coffee shop], area[city centre]} $\rightarrow$ \acmre{}: ``\dots has Japanese food'') or contradict it (\texttt{area[riverside]} $\rightarrow$ \safm{}: ``Loch Fyne is a pub in the city centre'').
+Other failures are a flipped negation (\texttt{?confirm(kidsallowed=no)} $\rightarrow$ \acmre{}: ``\dots where children are allowed'', followed by repetition), a wrong dialogue act (an \texttt{inform} act for the good hotel with internet $\rightarrow$ \safm{}: ``thank you and have a nice day'') and a corrupted rare name (``hayuga terrace'' for ``cayuga terrace'').
+Inventing a venue name that is not in the MR is rare (0.46\% of \safm{}'s E2E outputs, 0.11\% of \acm{}'s restaurant outputs, none elsewhere).
 
 \section{Conclusion and Future Work}
 \label{sec:conclusion}
-On a four-task data-to-text sequence, \safm{} reproduced its efficiency claim (17\% fewer adapter parameters than \acm{}, no adapters in the bottom three layers) but not its accuracy claim (68.11 vs.\ 69.19 average BLEU), and both methods avoided forgetting.
-The main limitations are a single seed, a short sequence of very similar tasks, and an \acm{} baseline re-implemented inside the \safm{} code rather than taken from its own release.
+On a four-task data-to-text sequence, \safm{} used 17\% fewer adapter parameters than \acmre{}, but official \acm{}, which reuses aggressively, used 30\% fewer than \safm{}, and both \acm{} runs scored higher (68.95 and 69.19 vs.\ 68.11 average BLEU); no method forgot.
+\safm{}'s less shared adapter paths did however avoid the cross-domain leakage that both \acm{} runs showed when two domains shared one path.
+The main limitations are a single seed and a short sequence of very similar tasks, which favours sharing.
 Future work follows from these observations:
-(1) run 3--5 seeds and the paper's 14-task orders to test whether the gap is noise;
+(1) run 3--5 seeds and the paper's 14-task orders, where tasks differ more and sharing is riskier, to test whether the gap is noise;
 (2) evaluate E2E against all references per MR and add a slot error rate as a second metric, since BLEU hides missing or invented values;
 (3) ablate the layer-wise loss alone (\safm{} without it), which the paper reports as a separate gain;
 (4) apply the setup to Vietnamese data-to-text or dialogue data, where a backbone such as a Vietnamese GPT-2 would replace English GPT-2.
 
 \section{Summary of Our Changes}
 We do not propose a new CL method.
-Our additions are the controlled \acm{} baseline inside the \safm{} code (Section~\ref{sec:method}), a fix for resuming from a later task, and exact-resume per-epoch checkpointing, which make the method usable on consumer hardware.
+Our additions are the controlled \acmre{} baseline inside the \safm{} code (Section~\ref{sec:method}), patches that run the official \acm{} code on Windows with 8\,GB, a fix for resuming from a later task, and exact-resume per-epoch checkpointing, which make the methods usable on consumer hardware.
 
 \section{Data, Source Code and Notebook}
 Code, run scripts, logs and result files: \url{https://drive.google.com/PLACEHOLDER}.

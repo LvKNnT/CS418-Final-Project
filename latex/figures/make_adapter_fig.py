@@ -1,4 +1,4 @@
-"""Generate latex/figures/adapters.tex (TikZ) from the saved adapter_list.npy of runs 101 (SAFM) and 102 (ACM).
+"""Generate latex/figures/adapters.tex (TikZ) from the saved adapter_list.npy of runs 101 (SAFM), 102 (ACM re-implemented in the SAFM code) and 103 (official ACM code).
 Run from the project root with the conda env: .conda-safm/python.exe latex/figures/make_adapter_fig.py"""
 import glob, numpy as np
 TASKS = ["e2enlg", "rnnlg.rest", "rnnlg.hotel", "rnnlg.laptop"]
@@ -6,8 +6,11 @@ SHORT = ["E2E", "Rest.", "Hotel", "Laptop"]
 COL = {"0": "white", "1": "c1", "2": "c2", "3": "c3", "4": "c4"}
 out = [r"\begin{tikzpicture}[x=0.52cm,y=0.42cm,font=\scriptsize]"]
 y0 = 0
-for name, rid in [("SAFM", "101"), ("ACM", "102")]:
-    lst = np.load(glob.glob(f"runs/models/gpt2/lll/{rid}_*/rnnlg.laptop/adapter_list.npy")[0])
+RUNS = [(r"SAFM", "models", "101"), (r"ACM\textsubscript{re}", "models", "102"), (r"ACM", "models_acm_official", "103")]
+for name, mdir, rid in RUNS:
+    lst = np.load(glob.glob(f"runs/{mdir}/gpt2/lll/{rid}_*/rnnlg.laptop/adapter_list.npy")[0])
+    if rid == "103":   # official code: no leading column and 0-based adapter IDs (no empty adapter exists)
+        lst = np.array([["0"] + [str(int(a) + 1) for a in row] for row in lst])
     out.append(rf"\node[anchor=east,font=\scriptsize\bfseries] at (-1.3,{y0+0.5}) {{{name}}};")
     for t in range(4):
         y = y0 - t

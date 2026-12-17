@@ -28,6 +28,16 @@ Not in the repo: model weights, the dataset, and the conda env.
 | 102 | `runs/run_acm_4task.sh` | ACM re-implemented inside the SAFM code (SAFM with the empty adapter and the layer-wise loss off) |
 | 103 | `runs/run_acm_official_4task.sh` | ACM with the official code |
 
+Results (seed 777, BLEU after the 4th task):
+
+| Run | AVE | BWT | Layer adapters | Adapter params |
+|---|---|---|---|---|
+| 101 SAFM | 68.11 | +0.75 | 20 | 2.98M |
+| 102 ACM-re | 69.19 | +2.27 | 24 | 3.58M |
+| 103 ACM (official) | 68.95 | +2.87 | 14 | 2.09M |
+
+Run 103 took about 13.5 hours and is not resumable. Its tester writes `metrics.json` and `qa_<task>_15.csv` (predictions) into each task folder under `runs/models_acm_official/`.
+
 Runs 101 and 102 can be resumed: run the same script again after a crash, or create the `PAUSE` file named in the script to stop cleanly after the current epoch.
 
 ## Our changes to the SAFM code

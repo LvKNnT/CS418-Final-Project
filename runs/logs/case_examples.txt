@@ -1,0 +1,367 @@
+===== e2enlg: 1955/2000 outputs differ between SAFM and ACM
+MR  : name[Wildwood], eatType[pub], area[riverside]
+REF : A pub named Wildwood is located at  the riverside.
+SAFM: Wildwood is a pub located in the riverside area with a low price range   [missing / +invented: []]
+ACM: There is a pub called Wildwood that offers food.   [missing / +invented: ['riverside']]
+
+MR  : name[Wildwood], eatType[pub], area[riverside]
+REF : Wildwood is a pub located in riverside
+SAFM: Wildwood is a pub located near the river.   [missing / +invented: ['riverside']]
+ACM: Wildwood pub in Riverside area offers pub food.   [missing / +invented: []]
+
+MR  : name[Blue Spice], eatType[coffee shop], area[city centre]
+REF : Blue Spice is a coffee shop in city centre.
+SAFM: Blue Spice is a coffee shop in the city centre with a cheap price range.   [missing / +invented: []]
+ACM: Blue Spice in the city centre area has Japanese food.   [missing / +invented: ['coffee shop']]
+
+MR  : name[Loch Fyne], eatType[pub], area[riverside]
+REF : The Loch Fyne is a pub at the riverside.
+SAFM: Loch Fyne is a pub in the city centre with a low customer rating   [missing / +invented: ['riverside']]
+ACM: There is a pub called Loch Fyne in the riverside area.   [missing / +invented: []]
+
+MR  : name[Loch Fyne], eatType[coffee shop], area[riverside]
+REF : The Loch Fyne is a coffee shop at the riverside.
+SAFM: A coffee shop name of Loch Fyne is believed to be in the city centre.   [missing / +invented: ['riverside']]
+ACM: There is an expensive, family friendly coffee shop near Loch Fyne in the riverside area.   [missing / +invented: []]
+
+MR  : name[Blue Spice], eatType[coffee shop], customer rating[average], near[Burger King]
+REF : Near Burger King is a coffee shop called Blue Spice which has an average customer rating.
+SAFM: If you are looking for an average rating and Blue Spice is your coffee shop, it's probably not really family-friendly. It's near Burger King and is rated average.   [missing / +invented: []]
+ACM: Blue Spice near Burger King is a three star coffee shop.   [missing / +invented: ['average']]
+
+MR  : name[The Punter], eatType[restaurant], food[Indian], priceRange[more than £30], customer rating[high], area[city centre], familyFriendly[yes], near[Express by Holiday Inn]
+REF : The Punter is a restaurant providing Indian food in the more than £30 price range. It is located in the city centre. It is near Express by Holiday Inn. Its customer rating is high.
+SAFM: The Punter is a restaurant offering Indian food in a price range above  £30. It has a high customer rating and is located near Express by Holiday Inn in the city centre.   [missing / +invented: ['more than £30']]
+ACM: The Punter is an Indian restaurant that has average food, price range, high customer rating, is child friendly and can be found in the city centre near Express by Holiday Inn.   [missing / +invented: ['more than £30']]
+
+MR  : name[The Waterman], eatType[pub], food[Italian], priceRange[high], area[riverside], familyFriendly[no], near[Raja Indian Cuisine]
+REF : There is a high price pub, The Waterman, located in the riverside near Raja Indian Cuisine that serves Italian but is not children friendly.
+SAFM: The Waterman at Riverside serves Italian food. It is not children friendly and has a high price Range.   [missing / +invented: ['pub', 'raja indian cuisine']]
+ACM: The Waterman is a pub that serves Italian food. They are located near Raja Indian Cuisine in riverside and are not children friendly. Their price range is high and they have a high customer rating.   [missing / +invented: []]
+
+MR  : name[The Punter], eatType[restaurant], food[Italian], priceRange[cheap], customer rating[average], area[city centre], familyFriendly[no], near[Rainbow Vegetarian Café]
+REF : For cheap Italian food at a place that isn't family-friendly and has an average customer rating, visit The Punter restaurant. It is located in the city centre near Rainbow Vegetarian Café.
+SAFM: An Italian restaurant near Rainbow Vegetarian Café in the city centre called The Punter, is family friendly and cheap.   [missing / +invented: ['average']]
+ACM: The Punter is an Italian restaurant. It is not family-friendly, has average food, and is near Rainbow Vegetarian Café in the city centre. Its price range is cheap.   [missing / +invented: []]
+
+===== e2enlg: 1955/2000 outputs differ between SAFM and ACM-off
+MR  : name[Wildwood], eatType[pub], area[riverside]
+REF : Wildwood is a pub located in riverside
+SAFM: Wildwood is a pub located near the river.   [missing / +invented: ['riverside']]
+ACM-off: Wildwood is a riverside pub serving pub food   [missing / +invented: []]
+
+MR  : name[Cocum], eatType[pub], near[The Rice Boat]
+REF : For a pub near The Rice Boat, try Cocum.
+SAFM: Cocum is a pub located near The Rice Boat that offers pub style food   [missing / +invented: []]
+ACM-off: Cocum is a pub which serves fresh food   [missing / +invented: ['the rice boat']]
+
+MR  : name[Loch Fyne], eatType[pub], area[riverside]
+REF : The Loch Fyne is a pub at the riverside.
+SAFM: Loch Fyne is a pub in the city centre with a low customer rating   [missing / +invented: ['riverside']]
+ACM-off: In riverside, there is an old pub  called Loch Fyne.   [missing / +invented: []]
+
+MR  : name[Giraffe], eatType[coffee shop], near[The Rice Boat]
+REF : Near The Rice Boat you can visit coffee shop called Giraffe.
+SAFM: Giraffe is a coffee shop near The Rice Boat that welcomes food   [missing / +invented: []]
+ACM-off: The Rice Boat is a nice coffee shop near The Rice Boat.   [missing / +invented: ['giraffe']]
+
+MR  : name[Loch Fyne], eatType[coffee shop], area[riverside]
+REF : The Loch Fyne is a coffee shop at the riverside.
+SAFM: A coffee shop name of Loch Fyne is believed to be in the city centre.   [missing / +invented: ['riverside']]
+ACM-off: In riverside, there is an Italian coffee shop called Loch Fyne.   [missing / +invented: []]
+
+MR  : name[Blue Spice], eatType[pub], customer rating[average], near[Burger King]
+REF : Burger King is near the pub Blue Spice which has an average customer rating.
+SAFM: Blue Spice is a pub near Burger King that has a positive customer rating.   [missing / +invented: ['average']]
+ACM-off: Blue Spice is a pub which has an average rating and is located near Burger King in the city centre.   [missing / +invented: []]
+
+MR  : name[The Cricketers], eatType[restaurant], food[Chinese], priceRange[high], customer rating[1 out of 5], area[riverside], familyFriendly[yes], near[All Bar One]
+REF : A child friendly Chinese restaurant called The Cricketers, has a rating of 1 out of 5, with a high price range and is located riverside, near All Bar One.
+SAFM: The Cricketers is a restaurant that provides Chinese food in the high price range. It has a low customer rating and is located in Riverside near All Bar One.   [missing / +invented: ['1 out of 5']]
+ACM-off: The Cricketers is a restaurant that provides Chinese food in the high price range. It is located in riverside near All Bar One in the city centre. Its customer rating is 1 out of 5.   [missing / +invented: []]
+
+MR  : name[The Plough], eatType[restaurant], food[Chinese], priceRange[high], area[city centre], familyFriendly[no], near[Raja Indian Cuisine]
+REF : The Chinese restaurant, The Plough, is located in the city centre near Raja Indian Cuisine. The price range is high and isn't children friendly.
+SAFM: There is a high priced restaurant named The Plough located near Raja Indian Cuisine that is not child friendly with a high price range. This restaurant serves Chinese food.  They also have a high price range.   [missing / +invented: ['city centre']]
+ACM-off: The Plough is a restaurant that is not child friendly and offers Chinese food. It is located in the city centre near Raja Indian Cuisine. High prices.   [missing / +invented: []]
+
+MR  : name[Clowns], eatType[coffee shop], customer rating[3 out of 5], near[All Bar One]
+REF : Good customer score of 3 out of 5 Clowns  coffee shop is a recommended place to eat. Located near the All Bar One.
+SAFM: Clowns is a coffee shop with a customer rating of of 3 out of 5. It is near All Bar One.   [missing / +invented: []]
+ACM-off: Near All Bar One is a cheap coffee shop named Clowns.  It has a 3 out of 5 customer rating.   [missing / +invented: []]
+
+===== rnnlg.rest: 437/1039 outputs differ between SAFM and ACM
+MR  : ?confirm(kidsallowed=no)
+REF : can i confirm that you want a restaurant that does not allow child -s
+SAFM: ok. you want a restaurant that does not allow child -s at the right place right   [missing / +invented: []]
+ACM: let me confirm you want a restaurant where child -s are allowed and you want it to confirm you want it to allow child -s   [missing / +invented: ['no']]
+
+MR  : ?confirm(food='comfort food')
+REF : just to double check, you would like a restaurant that serves comfort food
+SAFM: let me confirm, you are looking for a convenience food right   [missing / +invented: ['comfort food']]
+ACM: comfort food is a nice place it serves comfort food   [missing / +invented: []]
+
+MR  : ?confirm(kidsallowed=no)
+REF : can i confirm that you are looking for a restaurant that does not allow kid -s
+SAFM: let me confirm you do not care what is legal and where no child -s are allowed   [missing / +invented: []]
+ACM: let me confirm you want a restaurant where kid -s are allowed and you want it to confirm you want it to allow child -s   [missing / +invented: ['no']]
+
+MR  : ?confirm(near='potrero hill')
+REF : are you wondering if it is near potrero hill
+SAFM: ok. what is it near by   [missing / +invented: ['potrero hill']]
+ACM: did you say you are looking for a hotel near potrero hill   [missing / +invented: []]
+
+MR  : ?select(food='chinese or singaporean')
+REF : do you prefer chinese or singaporean
+SAFM: sorry would you like a chinese or singaporean restaurant   [missing / +invented: []]
+ACM: what food would you like   [missing / +invented: ['chinese or singaporean']]
+
+MR  : ?select(goodformeal='lunch or dinner')
+REF : would you like a restaurant that is good for lunch or dinner
+SAFM: sorry would you like to know if lunch or dinner are allowed   [missing / +invented: []]
+ACM: what meal are you looking for   [missing / +invented: ['lunch or dinner']]
+
+MR  : inform(name=marlowe;near='mission bay')
+REF : marlowe is near mission bay
+SAFM: marlowe is a nice place it is near mission bay   [missing / +invented: []]
+ACM: there is the marlowe near mission bay   [missing / +invented: []]
+
+MR  : inform(name=sanjalisco;address='901 s van ness avenue')
+REF : the address for sanjalisco is 901 s van ness avenue
+SAFM: sanjalisco's address is 901 s van ness avenue   [missing / +invented: []]
+ACM: sanjalisco is at 901 s van ness avenue   [missing / +invented: []]
+
+MR  : inform_no_match(goodformeal=lunch;food=afghan)
+REF : there are no restaurant -s good for lunch that serve afghan food
+SAFM: i am sorry but there is no place, good for lunch and serving afghan food   [missing / +invented: []]
+ACM: there are 0 restaurant -s good for lunch and servingafghan food   [missing / +invented: []]
+
+===== rnnlg.rest: 439/1039 outputs differ between SAFM and ACM-off
+MR  : ?confirm(food='comfort food')
+REF : just to double check, you would like a restaurant that serves comfort food
+SAFM: let me confirm, you are looking for a convenience food right   [missing / +invented: ['comfort food']]
+ACM-off: let me confirm you are looking for a hotel that serves comfort food   [missing / +invented: []]
+
+MR  : ?confirm(near='potrero hill')
+REF : are you wondering if it is near potrero hill
+SAFM: ok. what is it near by   [missing / +invented: ['potrero hill']]
+ACM-off: did you say you are looking for a hotel near potrero hill   [missing / +invented: []]
+
+MR  : ?select(pricerange='expensive or cheap')
+REF : are you looking for and expensive or cheap restaurant
+SAFM: would you like something in the expensive or expensive price range   [missing / +invented: ['expensive or cheap']]
+ACM-off: sorry would you like something in the expensive or cheap price range   [missing / +invented: []]
+
+MR  : inform_no_match(area='bayview heights')
+REF : there are no restaurant -s in bayview heights. please try another location
+SAFM: there are no restaurant -s in bayes valley   [missing / +invented: ['bayview heights']]
+ACM-off: i am sorry but there is no place in the area of bayview heights   [missing / +invented: []]
+
+MR  : inform_no_match(area='bayview heights')
+REF : i am sorry, but there are no restaurant -s in bayview heights
+SAFM: there are 0 restaurant -s in bayes valley heights   [missing / +invented: ['bayview heights']]
+ACM-off: i am sorry but there is no place in the area of bayview heights   [missing / +invented: []]
+
+MR  : inform(name='kiss seafood';area='little osaka')
+REF : kiss seafood is a nice restaurant in the little osaka area
+SAFM: kiss seafood is in the tiny osaka area   [missing / +invented: ['little osaka']]
+ACM-off: kiss seafood is a nice place it is in the area of little osaka   [missing / +invented: []]
+
+MR  : inform(name='ristorante ideale';pricerange=moderate)
+REF : there is a nice restaurant named ristorante ideale. it is moderate price good restaurant
+SAFM: ristorante ideale is in the moderate price range   [missing / +invented: []]
+ACM-off: ristorante ideale is a nice place it is in the moderate price range   [missing / +invented: []]
+
+MR  : inform_count(type=restaurant;count='36';goodformeal=lunch;food=dont_care)
+REF : there are 36 restaurant -s that are good for lunch with any kind of food
+SAFM: there are 36 restaurant -s good for lunch and serving dont care food   [missing / +invented: []]
+ACM-off: there are 36 restaurant -s good for lunch and if you do not care about the food   [missing / +invented: []]
+
+MR  : inform(name='kappa japanese restaurant';goodformeal=dinner;area='lower pacific heights';pricerange=moderate)
+REF : i have found the kappa japanese restaurant that is good for dinner and is located in the lower pacific heights as well as being priced moderate -ly
+SAFM: kappa japanese restaurant is a nice place, it is in the area of lower pacific heights, it is in the moderate price range and it is good for dinner   [missing / +invented: []]
+ACM-off: kappa japanese restaurant is a nice place, it is in the moderate price range, it is in the area of lower pacific heights, it is good for dinner and it is good for dinner   [missing / +invented: []]
+
+===== rnnlg.hotel: 448/1075 outputs differ between SAFM and ACM
+MR  : ?confirm(near='haight')
+REF : are you looking near haight
+SAFM: what is the area you are looking for   [missing / +invented: ['haight']]
+ACM: please confirm, it is near haight   [missing / +invented: []]
+
+MR  : inform_no_match(area='marina district')
+REF : no hotel in the marina district
+SAFM: there are no hotel -s in the marina district   [missing / +invented: []]
+ACM: there are no hotel -s in that area   [missing / +invented: ['marina district']]
+
+MR  : ?select(dogsallowed='yes';dogsallowed='no')
+REF : are you looking for a hotel that allows dogs
+SAFM: sorry would you like a hotel that allows dogs   [missing / +invented: ['no']]
+ACM: sorry, do you want to know if dogs are allowed   [missing / +invented: []]
+
+MR  : inform(name='the good hotel';hasinternet='yes')
+REF : the good hotel has internet
+SAFM: thank you and have a nice day   [missing / +invented: ['the good hotel']]
+ACM: the good hotel has internet   [missing / +invented: []]
+
+MR  : inform_no_match(area='cayuga terrace')
+REF : i am sorry but there are no hotel -s in the cayuga terrace area
+SAFM: there are no hotel -s in the hayuga terrace area   [missing / +invented: ['cayuga terrace']]
+ACM: i am sorry but there is no place in the area of cayuga terrace   [missing / +invented: []]
+
+MR  : inform(name='metro hotel';area='alamo square')
+REF : metro hotel is in the area of alamo square
+SAFM: metro hotel is near alamo square   [missing / +invented: []]
+ACM: alamo square is a nice place it is in the area of alamo square   [missing / +invented: ['metro hotel']]
+
+MR  : inform_no_match(area='thomas paine square')
+REF : there is no hotel in the area of thomas paine square
+SAFM: there are no hotel -s in the thomas paine square area   [missing / +invented: []]
+ACM: there are no hotel -s near thomas paine square   [missing / +invented: []]
+
+MR  : inform(name='casa melissa';phone='4152257377')
+REF : the phone number for casa melissa is 4152257377
+SAFM: casa melissa phone number is 4152257377   [missing / +invented: []]
+ACM: casa melissa is a nice place their phone number is 4152257377   [missing / +invented: []]
+
+MR  : inform(name='taj campton place';dogsallowed='yes')
+REF : the taj campton place allows dogs
+SAFM: taj campton place allows dogs   [missing / +invented: []]
+ACM: taj campton place is a nice place where dogs are allowed   [missing / +invented: []]
+
+===== rnnlg.hotel: 494/1075 outputs differ between SAFM and ACM-off
+MR  : ?confirm(near='haight')
+REF : are you looking near haight
+SAFM: what is the area you are looking for   [missing / +invented: ['haight']]
+ACM-off: did you say you are looking for a hotel near haight   [missing / +invented: []]
+
+MR  : inform_no_match(area='upper market')
+REF : sorry, the term upper market does not match any searches
+SAFM: sorry but there is no place in the area of upper market   [missing / +invented: []]
+ACM-off: i am sorry but there is no place in the area of lower market   [missing / +invented: ['upper market']]
+
+MR  : ?select(pricerange='pricey or inexpensive')
+REF : are you looking for a pricey or inexpensive hotel
+SAFM: sorry would you like a hotel in the pricey price range or in the inexpensive price range   [missing / +invented: ['pricey or inexpensive']]
+ACM-off: sorry would you like something in the pricey or inexpensive price range   [missing / +invented: []]
+
+MR  : ?select(dogsallowed='yes';dogsallowed='no')
+REF : would you like a hotel that allows dogs or not
+SAFM: would you like the hotel to allow dogs   [missing / +invented: ['no']]
+ACM-off: would you like to know if dogs are allowed   [missing / +invented: []]
+
+MR  : inform(name='the good hotel';hasinternet='yes')
+REF : the good hotel has internet
+SAFM: thank you and have a nice day   [missing / +invented: ['the good hotel']]
+ACM-off: the good hotel is a nice place it has internet   [missing / +invented: []]
+
+MR  : inform_no_match(area='cayuga terrace')
+REF : i am sorry but there are no hotel -s in the cayuga terrace area
+SAFM: there are no hotel -s in the hayuga terrace area   [missing / +invented: ['cayuga terrace']]
+ACM-off: i am sorry but there is no place in the area of cayuga terrace   [missing / +invented: []]
+
+MR  : inform(name='winsor hotel';pricerange='inexpensive')
+REF : winsor hotel is an inexpensive one as you wish
+SAFM: the bucksor hotel is located in the inexpensive price range   [missing / +invented: ['winsor hotel']]
+ACM-off: the winsor hotel in pricey   [missing / +invented: ['inexpensive']]
+
+MR  : inform(name='the westin street francis san francisco on union square';address='335 powell street')
+REF : the westin street francis san francisco on union square is located at 335 powell st
+SAFM: the address, the westin street francis san francisco on union square is 335 powell st   [missing / +invented: []]
+ACM-off: the westin street francis san francisco on union square is located at 335 powell st   [missing / +invented: []]
+
+MR  : inform(name='red victorian bed breakfast and arts cafe';acceptscreditcards='yes';near='haight')
+REF : the red victorian bed breakfast and arts cafe accepts credit card -s and is also near the haight area
+SAFM: red victorian bed breakfast and arts cafe is a nice place, it accepts credit card -s and it is near haight   [missing / +invented: []]
+ACM-off: the red victorian bed breakfast and arts cafe accepts credit card -s and is near haight   [missing / +invented: []]
+
+===== rnnlg.laptop: 625/2649 outputs differ between SAFM and ACM
+MR  : inform_no_info(platform=none;design=none)
+REF : the information i have about the platform and design is none
+SAFM: none information available   [missing / +invented: []]
+ACM: there is no information available about this platform   [missing / +invented: ['none', 'none']]
+
+MR  : inform_no_info(utility=none;price=none)
+REF : my search for utility and price has turned up a value of none
+SAFM: unfortunately, there is no information available regarding utility and price   [missing / +invented: ['none', 'none']]
+ACM: unfortunately there is none available for purchase. i can confirm your queries   [missing / +invented: []]
+
+MR  : inform_no_info(dimension=none;warranty=none)
+REF : none of the information about the computer's style, dimension or warranty are available now
+SAFM: i am sorry but there is none available   [missing / +invented: []]
+ACM: i have no information about its dimension and warranty   [missing / +invented: ['none', 'none']]
+
+MR  : inform_all(type=laptop;batteryrating=exceptional)
+REF : this laptop has an exceptional battery rating
+SAFM: if you are concerned about battery rating and a laptop with an exceptional battery rating   [missing / +invented: []]
+ACM: sorry for all the questions about battery rating and any other kind of laptop   [missing / +invented: ['exceptional']]
+
+MR  : inform_no_match(type=laptop;weightrange=mid weight)
+REF : no match found for a laptop in the mid weight range
+SAFM: the satellite no mid weight laptop   [missing / +invented: []]
+ACM: the computer -s are mid weight, however, there are no match -s   [missing / +invented: ['laptop']]
+
+MR  : inform(name=satellite eurus 65;type=laptop;price=479 dollars)
+REF : this particular laptop is called a satellite eurus 65 and it costs 479 dollars
+SAFM: a slot at the price of 379 dollars it is the satellite eurus 65 laptop   [missing / +invented: ['479 dollars']]
+ACM: satellite eurus 65 laptop is good for 479 dollars   [missing / +invented: []]
+
+MR  : inform(name=satellite pollux 92;type=laptop;drive=1 tb;memory=8 gb;driverange=large)
+REF : the 8 gb satellite pollux 92 laptop has a 1 tb drive and a large drive range
+SAFM: satellite pollux 92 is a laptop with a large drive range while a 1 tb memory   [missing / +invented: ['8 gb']]
+ACM: satellite pollux 92 is a laptop which has a 1 tb drive, has a 8 gb memory, and is in the large drive range   [missing / +invented: []]
+
+MR  : inform(name=satellite attis 48;type=laptop;processor=intel core i3;utility=everyday computing;isforbusinesscomputing=true)
+REF : the satellite attis 48 is an everyday computing laptop that can also be used for business computing and runs on the intel core i3 processor
+SAFM: satellite attis 48 is a laptop which uses intel core i3 processor, is used for everyday computing, and is for business computing   [missing / +invented: []]
+ACM: the satellite attis 48 laptop uses intel core i3 processor and can handle everyday computing, while being used for business computing   [missing / +invented: []]
+
+MR  : recommend(name=satellite heracles 45;type=laptop;family=satellite;price=279 dollars;processor=amd essentials)
+REF : the 279 dollars satellite heracles 45 has a amd essentials processor and is another great laptop from the satellite family
+SAFM: satellite heracles 45 is a nice laptop. it is in the satellite product family, its price is 279 dollars, and it uses amd essentials processor   [missing / +invented: []]
+ACM: the satellite heracles 45 laptop from satellite is a good buy with an amd essentials processor and a price of 279 dollars   [missing / +invented: []]
+
+===== rnnlg.laptop: 617/2649 outputs differ between SAFM and ACM-off
+MR  : ?select(weightrange=heavy;weightrange=light weight)
+REF : sorry, your option -s are heavy or light weight range. which would you prefer
+SAFM: for example, do you want a heavy weight range   [missing / +invented: ['light weight']]
+ACM-off: sorry would you like to select a heavy or light weight range   [missing / +invented: []]
+
+MR  : inform_no_info(platform=none;design=none)
+REF : the information i have about the platform and design is none
+SAFM: none information available   [missing / +invented: []]
+ACM-off: i have no information about its platform and design   [missing / +invented: ['none', 'none']]
+
+MR  : inform_no_info(memory=none;battery=none)
+REF : the information about memory and battery is none
+SAFM: in any drive range, please do not have info on its memory size   [missing / +invented: ['none', 'none']]
+ACM-off: i have none information about its memory and battery   [missing / +invented: []]
+
+MR  : inform_no_info(dimension=none;warranty=none)
+REF : none of the information about the computer's style, dimension or warranty are available now
+SAFM: i am sorry but there is none available   [missing / +invented: []]
+ACM-off: information regarding your request for your information -s about the dimension and warranty of any product or product   [missing / +invented: ['none', 'none']]
+
+MR  : inform_all(type=laptop;batteryrating=exceptional)
+REF : this laptop has an exceptional battery rating
+SAFM: if you are concerned about battery rating and a laptop with an exceptional battery rating   [missing / +invented: []]
+ACM-off: all product -s meet your requirement -s for exceptional battery rating. what else can i help you with   [missing / +invented: ['laptop']]
+
+MR  : inform_all(type=laptop;driverange=small;weightrange=light weight)
+REF : all laptop -s in the light weight range are also inthe small drive range
+SAFM: all are laptop -s in the light weight weight range   [missing / +invented: ['small']]
+ACM-off: all light weight laptop -s have a small drive range   [missing / +invented: []]
+
+MR  : inform(name=satellite typhon 51;type=laptop;processor=intel pentium;driverange=medium;battery=3.5 hour)
+REF : satellite typhon 51 laptop has an intel pentium processor is of the medium drive range and has a battery usage of 3.5 hour
+SAFM: the satellite typhon 51 laptop has a medium drive range, 3.5 hour battery life, and an intel pentium processor   [missing / +invented: []]
+ACM-off: satellite typhon 51 is a laptop which uses intel pentium processor, is in the medium drive range, and can last 3.5 hour   [missing / +invented: []]
+
+MR  : recommend(name=tecra pan 29;type=laptop;family=tecra;price=1000 dollars;platform=windows 7 pro)
+REF : a nice windows 7 pro laptop is the tecra pan 29 in the tecra family that costs 1000 dollars
+SAFM: tecra pan 29 is a nice laptop. it is in the tecra product family, its price is 1050 dollars, and it operates on windows 7 pro   [missing / +invented: ['1000 dollars']]
+ACM-off: tecra pan 29 is a nice laptop. it is in the tecra product family, its price is 1000 dollars, and it operates on windows 7 pro   [missing / +invented: []]
+
+MR  : inform(name=satellite poseidon 60;type=laptop;battery=4 hour;dimension=33.35 inch)
+REF : the satellite poseidon 60 laptop is 33.35 inch and has a battery that lasts 4 hour -s
+SAFM: satellite poseidon 60 is a laptop which can last 4 hour, are 33.35 inch   [missing / +invented: []]
+ACM-off: the satellite poseidon 60 laptop is classified as a 33.35 inch and has 4 hour battery life   [missing / +invented: []]
