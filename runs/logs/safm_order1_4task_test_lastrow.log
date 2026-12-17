@@ -1,0 +1,123 @@
+2026-12-17 18:32:35,628 - 0:00:04 - 0.0s - INFO - __main__ - args = Namespace(adam_epsilon=0.0001, add_task_tokens=True, use_eos_as_sos=False, data_dir='E:/APCS/sem7/[CS418] Introduction to Natural Language Processing/Final_Project/data/l2kd_data', debug=False, decay_style='linear', fp32=True, real_sample=False, unbound=0, gen_lm_sample_percentage=0.2, distil=False, learning_rate=0.0001, logging_steps=100, qa_theta=1.0, lm_lambda=0.25, lr_schedule='warmup_linear', max_grad_norm=1, max_n_epochs=9, min_batch_size=4, min_n_steps=1500, model_dir_root='E:/APCS/sem7/[CS418] Introduction to Natural Language Processing/Final_Project/runs/models\\gpt2\\lll\\104_e2enlg_rnnlg.rest_rnnlg.hotel_SGD.hotel.nlg_0.2_777', model_name='gpt2', n_gpus=1, n_train_epochs={'e2enlg': 1, 'rnnlg.rest': 1, 'rnnlg.hotel': 1, 'SGD.hotel.nlg': 1}, dynamic_epochs=False, n_warmup_ratio=0.005, n_workers=1, use_sep=False, reg_lambda=1.0, seed=777, test_all=False, test_training_set=False, round_robin=False, upsample_data=None, seq_distil=False, extra_e2e=False, ref1=False, multitask_specific=False, seq_train_type='lll', tasks=['NULL_task', 'e2enlg', 'rnnlg.rest', 'rnnlg.hotel', 'SGD.hotel.nlg'], skip_tasks=None, temperature_kd=2.0, temperature_lm=1.0, temperature_qa=1.0, test_batch_size=[28437], tokens_weight=5, top_k_lm=20, top_k_qa=20, top_p_lm=0.0, top_p_qa=0.0, train_batch_size=[28437], weight_decay=0.01, qp_margin=0.5, z_debug=False, z_debug_tsk_num=0, z_debug_dir='None', z_debug_model='None', ppl_thr=100.0, z_learning_rate=0.001, z_warmup_step=1000, z_step=300, preseqlen=10, mid_dim=256, gradient_block=False, mom=0.1, no_repara=False, imp_p=0.9, first_only=False, lamaml=False, second_order=False, learn_lr=False, sync_update=False, grad_clip_norm=1.0, opt_lr=0.001, opt_wt=0.001, alpha_init=0.001, glances=[1, 1, 1, 1, 1], pre_learning_rate=0.0001, pre_warmup_step=100, pre_start_from='None', pretrained_prefix='None', dump=False, z_max_batch_size=32, test_skip=0, meta_last=False, observe_type=1, rep_beta=0.1, half_assert=False, thr=[0, 0, 0, 0, 0], random_batch=False, replay_first=False, random_first=False, grad_coe=[1.0, 1.0], return_m_grads=False, last_half_is_whole=False, first_half_is_old=False, maml_qalm=False, block_first_meta=False, sync_dropout=False, same_pass=False, task_test=[5], grad_ob=False, z_debug_noshuff=False, mask_neg=False, mask_pos=False, tanh_trans=False, alpha_temp=1e-08, alpha_b=0.0, meta_block_emb=False, no_refresh=False, use_momentum=False, learn_lr_with_nomul=False, alpha_dropout=0.0, smooth=False, pretraining=False, prefix_dropout=0.0, set_p_drop=[0, 1, 0], use_autoM=False, lr_epoch=1, single_alpha=False, rev_gradient=False, lr_grad_norm=1.0, wt_op=[True, False, False, True], id=104, adapt_type='houlsby', constant_sch=False, top_two=False, entropy_coe=0.01, load_old=False, mix_ini=0.2, gradient_debug=False, whole_optim=False, clear_model=False, whole_mix_step=6, warm_mix_step=1, fit_epoch=0, last_dim_coe=0.0, select_temp=1.0, pretrain_adapter=False, mix_loss_norm=False, random_replay_batch=False, z_debug_start_from_trans=False, load_model_for_stage=False, fake_mix_debug=False, generate_after=False, mix_loss_coe=1.0, partial_transfer=False, z_train_epochs=[0, 9, 9, 9, 9, 9], z_train_lrs=[0, 0.000175, 0.000175, 0.000175, 0.000175, 0.000175], layer_debug=False, layer_debug_cnt=-1, adapterdrop=False, partial_learn=False, pseudo_ablation=False, deactivate_reuse_adapter=False, cm_lamol_flag=False, cm_unshared_adapter_layer_list=[], cm_mu=0.08, cm_drop_layers=[], cm_kd=False, cm_kd_term=0.5, cm_kd_temperature=2, cm_kl_v_flag=False, cm_v_kl_lambda=0.3, cm_v_kl_ep=0, cm_v_kl_typ=0, cm_kl_h_flag=False, cm_h_kl_lambda=0.3, cm_h_kl_ep=0, cm_continue_from_task=None, cm_ct_n_skip_Mix=False, cm_epoch_ckpt=False, cm_auto_resume=False, cm_bleu_for_nlg=True, cm_test_tasks=['SGD.hotel.nlg'], cm_debug=False, cm_test_batch_size=8, cm_fwt_dwt_flag=False, cm_case_study_flag=False, cm_case_study_test_task=[], max_len=1014)
+2026-12-17 18:32:35,628 - 0:00:04 - 0.0s - INFO - __main__ - {'ans_token': 50257, 'pad_token': 50258, 'unk_token': 50259, 'eos_token': 50256, 'NULL_task': 50260, 'e2enlg': 50261, 'rnnlg.rest': 50262, 'rnnlg.hotel': 50263, 'SGD.hotel.nlg': 50264}
+2026-12-17 18:32:35,628 - 0:00:04 - 0.0s - INFO - __main__ - Calculating a[T, i] for evaluation
+2026-12-17 18:32:35,628 - 0:00:04 - 0.0s - INFO - __main__ - Calculating rows===========
+2026-12-17 18:32:38,084 - 0:00:07 - 2.5s - INFO - __main__ - Missing : [], Unexpected: []
+2026-12-17 18:32:38,096 - 0:00:07 - 0.0s - INFO - __main__ - task: SGD.hotel.nlg, epoch: 1
+2026-12-17 18:32:38,173 - 0:00:07 - 0.1s - INFO - __main__ - start to test { task: SGD.hotel.nlg (load) e2enlg (eval), seq train type: lll }
+2026-12-17 18:32:43,722 - 0:00:12 - 5.5s - INFO - __main__ - max_a_len: 81
+2026-12-17 18:32:43,722 - 0:00:12 - 0.0s - INFO - utils_myadaptor - Attention, no extra data detected by sampler
+2026-12-17 18:32:43,722 - 0:00:12 - 0.0s - INFO - utils_myadaptor - Dynamic sampler and collate for test
+2026-12-17 18:32:43,722 - 0:00:12 - 0.0s - INFO - __main__ - len of test dataset: 2000
+2026-12-17 18:32:43,723 - 0:00:12 - 0.0s - INFO - __main__ - 1
+2026-12-17 18:43:57,696 - 0:11:26 - 674.0s - INFO - __main__ - score: {'NULL_task': None, 'e2enlg': OrderedDict([('bleu', 23.37)]), 'rnnlg.rest': None, 'rnnlg.hotel': None, 'SGD.hotel.nlg': None}
+2026-12-17 18:43:57,705 - 0:11:26 - 0.0s - INFO - __main__ - start to test { task: SGD.hotel.nlg (load) rnnlg.rest (eval), seq train type: lll }
+2026-12-17 18:44:10,771 - 0:11:39 - 13.1s - INFO - __main__ - max_a_len: 83
+2026-12-17 18:44:10,772 - 0:11:39 - 0.0s - INFO - utils_myadaptor - Attention, no extra data detected by sampler
+2026-12-17 18:44:10,772 - 0:11:39 - 0.0s - INFO - utils_myadaptor - Dynamic sampler and collate for test
+2026-12-17 18:44:10,772 - 0:11:39 - 0.0s - INFO - __main__ - len of test dataset: 1039
+2026-12-17 18:44:10,774 - 0:11:39 - 0.0s - INFO - __main__ - 2
+2026-12-17 18:45:51,886 - 0:13:20 - 101.1s - INFO - __main__ - score: {'NULL_task': None, 'e2enlg': OrderedDict([('bleu', 23.37)]), 'rnnlg.rest': OrderedDict([('bleu', 83.4)]), 'rnnlg.hotel': None, 'SGD.hotel.nlg': None}
+2026-12-17 18:45:51,886 - 0:13:20 - 0.0s - INFO - __main__ - start to test { task: SGD.hotel.nlg (load) rnnlg.hotel (eval), seq train type: lll }
+2026-12-17 18:46:03,391 - 0:13:32 - 11.5s - INFO - __main__ - max_a_len: 74
+2026-12-17 18:46:03,391 - 0:13:32 - 0.0s - INFO - utils_myadaptor - Attention, no extra data detected by sampler
+2026-12-17 18:46:03,391 - 0:13:32 - 0.0s - INFO - utils_myadaptor - Dynamic sampler and collate for test
+2026-12-17 18:46:03,391 - 0:13:32 - 0.0s - INFO - __main__ - len of test dataset: 1075
+2026-12-17 18:46:03,391 - 0:13:32 - 0.0s - INFO - __main__ - 3
+2026-12-17 18:47:21,123 - 0:14:50 - 77.7s - INFO - __main__ - score: {'NULL_task': None, 'e2enlg': OrderedDict([('bleu', 23.37)]), 'rnnlg.rest': OrderedDict([('bleu', 83.4)]), 'rnnlg.hotel': OrderedDict([('bleu', 87.14)]), 'SGD.hotel.nlg': None}
+2026-12-17 18:47:21,124 - 0:14:50 - 0.0s - INFO - __main__ - start to test { task: SGD.hotel.nlg (load) SGD.hotel.nlg (eval), seq train type: lll }
+2026-12-17 18:47:33,941 - 0:15:02 - 12.8s - INFO - __main__ - max_a_len: 54
+2026-12-17 18:47:33,941 - 0:15:02 - 0.0s - INFO - utils_myadaptor - Attention, no extra data detected by sampler
+2026-12-17 18:47:33,941 - 0:15:02 - 0.0s - INFO - utils_myadaptor - Dynamic sampler and collate for test
+2026-12-17 18:47:33,941 - 0:15:02 - 0.0s - INFO - __main__ - len of test dataset: 597
+2026-12-17 18:47:33,944 - 0:15:02 - 0.0s - INFO - __main__ - 4
+2026-12-17 18:49:06,868 - 0:16:35 - 92.9s - INFO - __main__ - score: {'NULL_task': None, 'e2enlg': OrderedDict([('bleu', 23.37)]), 'rnnlg.rest': OrderedDict([('bleu', 83.4)]), 'rnnlg.hotel': OrderedDict([('bleu', 87.14)]), 'SGD.hotel.nlg': OrderedDict([('bleu', 22.14)])}
+2026-12-17 18:49:06,869 - 0:16:35 - 0.0s - INFO - __main__ - score: {'NULL_task': None, 'e2enlg': OrderedDict([('bleu', 23.37)]), 'rnnlg.rest': OrderedDict([('bleu', 83.4)]), 'rnnlg.hotel': OrderedDict([('bleu', 87.14)]), 'SGD.hotel.nlg': OrderedDict([('bleu', 22.14)])}
+2026-12-17 18:49:06,874 - 0:16:35 - 0.0s - INFO - __main__ - printing metric matrix
+2026-12-17 18:49:06,875 - 0:16:35 - 0.0s - INFO - __main__ - OrderedDict([('NULL_task', OrderedDict([('NULL_task', OrderedDict()), ('e2enlg', OrderedDict()), ('rnnlg.rest', OrderedDict()), ('rnnlg.hotel', OrderedDict()), ('SGD.hotel.nlg', OrderedDict())])), ('e2enlg', OrderedDict([('NULL_task', OrderedDict()), ('e2enlg', OrderedDict()), ('rnnlg.rest', OrderedDict()), ('rnnlg.hotel', OrderedDict()), ('SGD.hotel.nlg', OrderedDict())])), ('rnnlg.rest', OrderedDict([('NULL_task', OrderedDict()), ('e2enlg', OrderedDict()), ('rnnlg.rest', OrderedDict()), ('rnnlg.hotel', OrderedDict()), ('SGD.hotel.nlg', OrderedDict())])), ('rnnlg.hotel', OrderedDict([('NULL_task', OrderedDict()), ('e2enlg', OrderedDict()), ('rnnlg.rest', OrderedDict()), ('rnnlg.hotel', OrderedDict()), ('SGD.hotel.nlg', OrderedDict())])), ('SGD.hotel.nlg', OrderedDict([('NULL_task', OrderedDict()), ('e2enlg', OrderedDict([('bleu', 23.37)])), ('rnnlg.rest', OrderedDict([('bleu', 83.4)])), ('rnnlg.hotel', OrderedDict([('bleu', 87.14)])), ('SGD.hotel.nlg', OrderedDict([('bleu', 22.14)]))]))])
+2026-12-17 18:49:06,877 - 0:16:35 - 0.0s - INFO - __main__ - print adapter list ===================
+2026-12-17 18:49:06,896 - 0:16:35 - 0.0s - INFO - __main__ - [['0' '0' '0' '0' '0']
+ ['0' '0' '0' '0' '0']
+ ['0' '0' '0' '0' '0']
+ ['0' '0' '0' '3' '0']
+ ['0' '1' '2' '3' '4']
+ ['0' '1' '1' '1' '1']
+ ['0' '0' '2' '2' '0']
+ ['0' '1' '2' '2' '0']
+ ['0' '1' '1' '1' '0']
+ ['0' '1' '2' '2' '0']
+ ['0' '1' '2' '2' '0']
+ ['0' '0' '0' '3' '0']]
+2026-12-17 18:49:06,897 - 0:16:35 - 0.0s - INFO - __main__ - Calcualting all metrcis for model-[SGD.hotel.nlg]============
+2026-12-17 18:49:06,897 - 0:16:35 - 0.0s - INFO - __main__ - Calculating metrics for each specific task**********************
+2026-12-17 18:49:06,899 - 0:16:35 - 0.0s - INFO - __main__ - model-[       SGD.hotel.nlg] tesing on [              e2enlg]: {"bleu": 23.37}
+2026-12-17 18:49:06,899 - 0:16:35 - 0.0s - INFO - __main__ - model-[       SGD.hotel.nlg] tesing on [          rnnlg.rest]: {"bleu": 83.4}
+2026-12-17 18:49:06,899 - 0:16:35 - 0.0s - INFO - __main__ - model-[       SGD.hotel.nlg] tesing on [         rnnlg.hotel]: {"bleu": 87.14}
+2026-12-17 18:49:06,899 - 0:16:35 - 0.0s - INFO - __main__ - model-[       SGD.hotel.nlg] tesing on [       SGD.hotel.nlg]: {"bleu": 22.14}
+2026-12-17 18:49:06,899 - 0:16:35 - 0.0s - INFO - __main__ - model-[       SGD.hotel.nlg] AVE: 54.01
+OrderedDict([('NULL_task', OrderedDict([('NULL_task', OrderedDict()), ('e2enlg', OrderedDict()), ('rnnlg.rest', OrderedDict()), ('rnnlg.hotel', OrderedDict()), ('SGD.hotel.nlg', OrderedDict())])), ('e2enlg', OrderedDict([('NULL_task', OrderedDict()), ('e2enlg', OrderedDict()), ('rnnlg.rest', OrderedDict()), ('rnnlg.hotel', OrderedDict()), ('SGD.hotel.nlg', OrderedDict())])), ('rnnlg.rest', OrderedDict([('NULL_task', OrderedDict()), ('e2enlg', OrderedDict()), ('rnnlg.rest', OrderedDict()), ('rnnlg.hotel', OrderedDict()), ('SGD.hotel.nlg', OrderedDict())])), ('rnnlg.hotel', OrderedDict([('NULL_task', OrderedDict()), ('e2enlg', OrderedDict()), ('rnnlg.rest', OrderedDict()), ('rnnlg.hotel', OrderedDict()), ('SGD.hotel.nlg', OrderedDict())])), ('SGD.hotel.nlg', OrderedDict([('NULL_task', OrderedDict()), ('e2enlg', OrderedDict()), ('rnnlg.rest', OrderedDict()), ('rnnlg.hotel', OrderedDict()), ('SGD.hotel.nlg', OrderedDict())]))])
+adapter_name[line63]: adding NULL layer : 0 0
+Layer:0
+['0', '0', '0', '0', '0']
+adapter_name[line63]: adding NULL layer : 0 1
+Layer:1
+['0', '0', '0', '0', '0']
+adapter_name[line63]: adding NULL layer : 0 2
+Layer:2
+['0', '0', '0', '0', '0']
+adapter_name[line63]: adding NULL layer : 0 3
+adapter_name[line63]: adding MLP layer : 3 3
+Layer:3
+['0', '0', '0', '3', '0']
+adapter_name[line63]: adding NULL layer : 0 4
+adapter_name[line63]: adding MLP layer : 1 4
+adapter_name[line63]: adding MLP layer : 2 4
+adapter_name[line63]: adding MLP layer : 3 4
+adapter_name[line63]: adding MLP layer : 4 4
+Layer:4
+['0', '1', '2', '3', '4']
+adapter_name[line63]: adding NULL layer : 0 5
+adapter_name[line63]: adding MLP layer : 1 5
+Layer:5
+['0', '1', '1', '1', '1']
+adapter_name[line63]: adding NULL layer : 0 6
+adapter_name[line63]: adding MLP layer : 2 6
+Layer:6
+['0', '0', '2', '2', '0']
+adapter_name[line63]: adding NULL layer : 0 7
+adapter_name[line63]: adding MLP layer : 1 7
+adapter_name[line63]: adding MLP layer : 2 7
+Layer:7
+['0', '1', '2', '2', '0']
+adapter_name[line63]: adding NULL layer : 0 8
+adapter_name[line63]: adding MLP layer : 1 8
+Layer:8
+['0', '1', '1', '1', '0']
+adapter_name[line63]: adding NULL layer : 0 9
+adapter_name[line63]: adding MLP layer : 1 9
+adapter_name[line63]: adding MLP layer : 2 9
+Layer:9
+['0', '1', '2', '2', '0']
+adapter_name[line63]: adding NULL layer : 0 10
+adapter_name[line63]: adding MLP layer : 1 10
+adapter_name[line63]: adding MLP layer : 2 10
+Layer:10
+['0', '1', '2', '2', '0']
+adapter_name[line63]: adding NULL layer : 0 11
+adapter_name[line63]: adding MLP layer : 3 11
+Layer:11
+['0', '0', '0', '3', '0']
+[['0' '0' '0' '0' '0']
+ ['0' '0' '0' '0' '0']
+ ['0' '0' '0' '0' '0']
+ ['0' '0' '0' '3' '0']
+ ['0' '1' '2' '3' '4']
+ ['0' '1' '1' '1' '1']
+ ['0' '0' '2' '2' '0']
+ ['0' '1' '2' '2' '0']
+ ['0' '1' '1' '1' '0']
+ ['0' '1' '2' '2' '0']
+ ['0' '1' '2' '2' '0']
+ ['0' '0' '0' '3' '0']]
+adapter_setup: Stack[0, 1, 2, 3, 4]
+adapter_setup[line179]: Stack[0, 1, 2, 3, 4]
