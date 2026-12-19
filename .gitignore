@@ -37,7 +37,6 @@ latex/*.log
 latex/*.out
 latex/*.synctex.gz
 latex/build.log
-latex/main.pdf
 
 # Local / OS
 .claude/settings.local.json
